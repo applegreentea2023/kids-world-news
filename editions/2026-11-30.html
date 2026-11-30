@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-11-30</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Four true stories from around the world</div>
+    <div class="datepill">Monday, 30 November 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Brand New Kind of Cat!. A tiny wild cat lives in Bolivia. Bolivia is a country in South America. It is called a tiger cat. It is very small, and it has a long tail. Scientists looked at its genes. Genes are the little instructions inside your body. They tell your body how to grow. The tests showed something big. This cat is a brand new species! That means it is a new kind of animal. Nobody knew about it before. Now the cat family tree has one more branch. How exciting!">
+      <div class="photo">
+        <img src="../assets/2026-11-30/1-a-brand-new-kind-of-cat.jpg" alt="A Brand New Kind of Cat!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇧🇴</span><span>Bolivia</span></div>
+      </div>
+      <div class="body">
+        <h2>🐱 A Brand New Kind of Cat!</h2>
+        <p class="txt">A tiny wild cat lives in <span class="word" data-w="Bolivia">Bolivia</span>. Bolivia is a country in South America.</p><p class="txt">It is called a tiger cat. It is very small, and it has a long tail.</p><p class="txt"><span class="word" data-w="scientists">Scientists</span> looked at its <span class="word" data-w="genes">genes</span>. Genes are the little instructions inside your body. They tell your body how to grow.</p><p class="txt">The tests showed something big. This cat is a brand new <span class="word" data-w="species">species</span>! That means it is a new kind of animal. Nobody knew about it before.</p><p class="txt">Now the cat family tree has one more <span class="word" data-w="branch">branch</span>. How exciting!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This is the first new kind of living wild cat found in more than 100 years!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/new-living-cat-species" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Earth Has a Mini-Moon. Earth has a little friend in space right now. It is a small rock called an asteroid. The rock is about two metres wide. That is as long as a bicycle! Earth&#x27;s gravity pulls the rock, so it goes around and around our planet. Gravity is the invisible pull that keeps your feet on the ground. A small rock that goes around Earth is called a mini-moon. But it will not stay. In December or January, the rock will fly away into space. Bye-bye, little moon!">
+      <div class="photo">
+        <img src="../assets/2026-11-30/2-earth-has-a-mini-moon.jpg" alt="Earth Has a Mini-Moon" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🌙 Earth Has a Mini-Moon</h2>
+        <p class="txt">Earth has a little friend in space right now. It is a small rock called an <span class="word" data-w="asteroid">asteroid</span>.</p><p class="txt">The rock is about two metres wide. That is as long as a bicycle!</p><p class="txt">Earth&#x27;s <span class="word" data-w="gravity">gravity</span> pulls the rock, so it goes around and around our <span class="word" data-w="planet">planet</span>. Gravity is the invisible pull that keeps your feet on the ground.</p><p class="txt">A small rock that goes around Earth is called a mini-moon.</p><p class="txt">But it will not stay. In December or January, the rock will fly away into space. Bye-bye, little moon!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The rock is named 2026 QQ8. A scientist first saw it in August.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="One Girl, One Big Change. Skye is a girl in England. She was ten years old. She saw free plastic toys on the front of comic books. She did not like it. The toys are fun for a minute. Then they become rubbish. Rubbish is stuff we throw away. It can hurt animals and pollute the sea. So Skye wrote letters. She asked the companies to stop putting plastic toys on comics. Companies are the businesses that make and sell things. Many people agreed with her. Now some companies have stopped. Skye showed us something important. You do not have to be big to make a big change!">
+      <div class="photo">
+        <img src="../assets/2026-11-30/3-one-girl-one-big-change.jpg" alt="One Girl, One Big Change" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇬🇧</span><span>England</span></div>
+      </div>
+      <div class="body">
+        <h2>🌱 One Girl, One Big Change</h2>
+        <p class="txt">Skye is a girl in England. She was ten years old. She saw free <span class="word" data-w="plastic">plastic</span> toys on the front of comic books. She did not like it.</p><p class="txt">The toys are fun for a minute. Then they become <span class="word" data-w="rubbish">rubbish</span>. Rubbish is stuff we throw away. It can hurt animals and <span class="word" data-w="pollute">pollute</span> the sea.</p><p class="txt">So Skye wrote letters. She asked the <span class="word" data-w="companies">companies</span> to stop putting <span class="word" data-w="plastic">plastic</span> toys on comics. Companies are the businesses that make and sell things.</p><p class="txt">Many people agreed with her. Now some <span class="word" data-w="companies">companies</span> have stopped.</p><p class="txt">Skye showed us something important. You do not have to be big to make a big change!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Skye started her campaign when she was only 10 years old.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/c9p83xpeegz8o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Salad in Space?. On Sunday, a rocket from NASA flew up into the sky. A rocket is a tall machine that pushes itself into space. The rocket carried food and science tools for the astronauts. Astronauts are people who travel and work in space. The astronauts live on a space station. A space station is a big home in the sky that goes around Earth. One special box on the rocket will help astronauts grow plants in space. Plants give us food and fresh air. If astronauts can grow plants up there, they can stay in space much longer. Maybe one day kids will eat space salad!">
+      <div class="photo">
+        <img src="../assets/2026-11-30/4-salad-in-space.jpg" alt="Salad in Space?" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>Florida, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 Salad in Space?</h2>
+        <p class="txt">On Sunday, a <span class="word" data-w="rocket">rocket</span> from <span class="word" data-w="NASA">NASA</span> flew up into the sky. A rocket is a tall machine that pushes itself into space.</p><p class="txt">The <span class="word" data-w="rocket">rocket</span> carried food and science tools for the <span class="word" data-w="astronauts">astronauts</span>. Astronauts are people who travel and work in space.</p><p class="txt">The <span class="word" data-w="astronauts">astronauts</span> live on a space station. A space station is a big home in the sky that goes around Earth.</p><p class="txt">One special box on the <span class="word" data-w="rocket">rocket</span> will help <span class="word" data-w="astronauts">astronauts</span> grow plants in space.</p><p class="txt">Plants give us food and fresh air. If <span class="word" data-w="astronauts">astronauts</span> can grow plants up there, they can stay in space much longer.</p><p class="txt">Maybe one day kids will eat space salad!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The rocket carried about 11,000 pounds of things — as heavy as three small cars!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from BBC, NASA, Science News Explores, Smithsonian<br>
+    Made for a six-year-old reader · Monday, 30 November 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <h3 id="wWord">word</h3>
+  <div class="say" id="wSay"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<script>
+const GLOSSARY = {"bolivia": {"say": "boh-LEE-vee-ah", "def": "A country in South America.", "zh": "玻利維亞（南美洲國家）"}, "scientists": {"say": "SY-en-tists", "def": "People who study the world and find out how things work.", "zh": "科學家"}, "genes": {"say": "jeens", "def": "Tiny instructions inside your body. They decide your hair colour, your height, and more.", "zh": "基因"}, "species": {"say": "SPEE-sheez", "def": "A group of animals that are the same kind and can have babies together.", "zh": "品種"}, "branch": {"say": "brahnch", "def": "One arm of a tree. Here it means one new part of the cat family.", "zh": "樹枝；分支"}, "asteroid": {"say": "AS-ter-oid", "def": "A rock that floats in space.", "zh": "小行星"}, "gravity": {"say": "GRAV-ih-tee", "def": "The invisible pull that holds things down and keeps planets moving around the Sun.", "zh": "引力"}, "mini-moon": {"say": "MIN-ee moon", "def": "A very small rock that circles Earth for a short time, like a tiny moon.", "zh": "迷你月亮"}, "planet": {"say": "PLAN-it", "def": "A big round world in space, like Earth or Mars.", "zh": "行星"}, "plastic": {"say": "PLAS-tik", "def": "A light, cheap material made in factories. It lasts a very long time and can pollute the sea.", "zh": "塑膠"}, "rubbish": {"say": "RUB-ish", "def": "Things we do not want any more, so we throw them away.", "zh": "垃圾"}, "companies": {"say": "KUM-puh-neez", "def": "Businesses that make or sell things.", "zh": "公司"}, "pollute": {"say": "puh-LOOT", "def": "To make air, water or land dirty and harmful.", "zh": "污染"}, "rocket": {"say": "ROK-it", "def": "A tall machine that burns fuel to push itself up into space.", "zh": "火箭"}, "astronauts": {"say": "AS-tro-nawts", "def": "People who are trained to travel and work in space.", "zh": "太空人"}, "space station": {"say": "SPAYS STAY-shun", "def": "A big home in space where astronauts live and do science.", "zh": "太空站"}, "nasa": {"say": "NAH-sah", "def": "The space agency of the United States. It sends rockets and people into space.", "zh": "美國太空總署"}};
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+let lastFocus = null;
+
+function openWord(word){
+  const g = GLOSSARY[word] || GLOSSARY[String(word).toLowerCase()];
+  if(!g) return;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speak(word);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud ---------- */
+let utter = null;
+function pickVoice(){
+  const vs = speechSynthesis.getVoices() || [];
+  const prefer = ['Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function stopSpeak(){
+  try{ speechSynthesis.cancel(); }catch(e){}
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function speak(text){
+  try{
+    stopSpeak();
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.86;
+    utter.pitch = 1.05;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    speechSynthesis.speak(utter);
+  }catch(e){}
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    stopSpeak();
+    btn.classList.add('on');
+    btn.textContent = '⏹ Stop';
+    const t = card.dataset.read || card.innerText;
+    speak(t);
+    utter.onend = stopSpeak;
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

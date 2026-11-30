@@ -1,0 +1,170 @@
+{
+ "date": "2026-11-30",
+ "h1": "News for Me!",
+ "sub": "Four true stories from around the world",
+ "credits": "BBC, NASA, Science News Explores, Smithsonian",
+ "stories": [
+  {
+   "headline": "A Brand New Kind of Cat!",
+   "emoji": "🐱",
+   "place": "Bolivia",
+   "flag": "🇧🇴",
+   "article_url": "https://www.snexplores.org/article/new-living-cat-species",
+   "image_query": "tiger cat Bolivia",
+   "body": [
+    "A tiny wild cat lives in Bolivia. Bolivia is a country in South America.",
+    "It is called a tiger cat. It is very small, and it has a long tail.",
+    "Scientists looked at its genes. Genes are the little instructions inside your body. They tell your body how to grow.",
+    "The tests showed something big. This cat is a brand new species! That means it is a new kind of animal. Nobody knew about it before.",
+    "Now the cat family tree has one more branch. How exciting!"
+   ],
+   "glossary": {
+    "Bolivia": {
+     "say": "boh-LEE-vee-ah",
+     "def": "A country in South America.",
+     "zh": "玻利維亞（南美洲國家）"
+    },
+    "scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study the world and find out how things work.",
+     "zh": "科學家"
+    },
+    "genes": {
+     "say": "jeens",
+     "def": "Tiny instructions inside your body. They decide your hair colour, your height, and more.",
+     "zh": "基因"
+    },
+    "species": {
+     "say": "SPEE-sheez",
+     "def": "A group of animals that are the same kind and can have babies together.",
+     "zh": "品種"
+    },
+    "branch": {
+     "say": "brahnch",
+     "def": "One arm of a tree. Here it means one new part of the cat family.",
+     "zh": "樹枝；分支"
+    }
+   },
+   "fun_fact": "This is the first new kind of living wild cat found in more than 100 years!",
+   "image": "assets/2026-11-30/1-a-brand-new-kind-of-cat.jpg"
+  },
+  {
+   "headline": "Earth Has a Mini-Moon",
+   "emoji": "🌙",
+   "place": "Space",
+   "flag": "🪐",
+   "article_url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+   "image_query": "asteroid space rock",
+   "body": [
+    "Earth has a little friend in space right now. It is a small rock called an asteroid.",
+    "The rock is about two metres wide. That is as long as a bicycle!",
+    "Earth's gravity pulls the rock, so it goes around and around our planet. Gravity is the invisible pull that keeps your feet on the ground.",
+    "A small rock that goes around Earth is called a mini-moon.",
+    "But it will not stay. In December or January, the rock will fly away into space. Bye-bye, little moon!"
+   ],
+   "glossary": {
+    "asteroid": {
+     "say": "AS-ter-oid",
+     "def": "A rock that floats in space.",
+     "zh": "小行星"
+    },
+    "gravity": {
+     "say": "GRAV-ih-tee",
+     "def": "The invisible pull that holds things down and keeps planets moving around the Sun.",
+     "zh": "引力"
+    },
+    "mini-moon": {
+     "say": "MIN-ee moon",
+     "def": "A very small rock that circles Earth for a short time, like a tiny moon.",
+     "zh": "迷你月亮"
+    },
+    "planet": {
+     "say": "PLAN-it",
+     "def": "A big round world in space, like Earth or Mars.",
+     "zh": "行星"
+    }
+   },
+   "fun_fact": "The rock is named 2026 QQ8. A scientist first saw it in August.",
+   "image": "assets/2026-11-30/2-earth-has-a-mini-moon.jpg"
+  },
+  {
+   "headline": "One Girl, One Big Change",
+   "emoji": "🌱",
+   "place": "England",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o",
+   "image_query": "plastic toys magazines",
+   "body": [
+    "Skye is a girl in England. She was ten years old. She saw free plastic toys on the front of comic books. She did not like it.",
+    "The toys are fun for a minute. Then they become rubbish. Rubbish is stuff we throw away. It can hurt animals and pollute the sea.",
+    "So Skye wrote letters. She asked the companies to stop putting plastic toys on comics. Companies are the businesses that make and sell things.",
+    "Many people agreed with her. Now some companies have stopped.",
+    "Skye showed us something important. You do not have to be big to make a big change!"
+   ],
+   "glossary": {
+    "plastic": {
+     "say": "PLAS-tik",
+     "def": "A light, cheap material made in factories. It lasts a very long time and can pollute the sea.",
+     "zh": "塑膠"
+    },
+    "rubbish": {
+     "say": "RUB-ish",
+     "def": "Things we do not want any more, so we throw them away.",
+     "zh": "垃圾"
+    },
+    "companies": {
+     "say": "KUM-puh-neez",
+     "def": "Businesses that make or sell things.",
+     "zh": "公司"
+    },
+    "pollute": {
+     "say": "puh-LOOT",
+     "def": "To make air, water or land dirty and harmful.",
+     "zh": "污染"
+    }
+   },
+   "fun_fact": "Skye started her campaign when she was only 10 years old.",
+   "image": "assets/2026-11-30/3-one-girl-one-big-change.jpg"
+  },
+  {
+   "headline": "Salad in Space?",
+   "emoji": "🚀",
+   "place": "Florida, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+   "image_query": "International Space Station",
+   "body": [
+    "On Sunday, a rocket from NASA flew up into the sky. A rocket is a tall machine that pushes itself into space.",
+    "The rocket carried food and science tools for the astronauts. Astronauts are people who travel and work in space.",
+    "The astronauts live on a space station. A space station is a big home in the sky that goes around Earth.",
+    "One special box on the rocket will help astronauts grow plants in space.",
+    "Plants give us food and fresh air. If astronauts can grow plants up there, they can stay in space much longer.",
+    "Maybe one day kids will eat space salad!"
+   ],
+   "glossary": {
+    "rocket": {
+     "say": "ROK-it",
+     "def": "A tall machine that burns fuel to push itself up into space.",
+     "zh": "火箭"
+    },
+    "astronauts": {
+     "say": "AS-tro-nawts",
+     "def": "People who are trained to travel and work in space.",
+     "zh": "太空人"
+    },
+    "space station": {
+     "say": "SPAYS STAY-shun",
+     "def": "A big home in space where astronauts live and do science.",
+     "zh": "太空站"
+    },
+    "NASA": {
+     "say": "NAH-sah",
+     "def": "The space agency of the United States. It sends rockets and people into space.",
+     "zh": "美國太空總署"
+    }
+   },
+   "fun_fact": "The rocket carried about 11,000 pounds of things — as heavy as three small cars!",
+   "image": "assets/2026-11-30/4-salad-in-space.jpg"
+  }
+ ]
+}
