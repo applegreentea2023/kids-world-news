@@ -1,247 +1,270 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, CNA, BBC, NASA, Science News Explores, Smithsonian",
+ "credits": "SCMP, ESA, Science News Explores, Good News Network, BBC",
  "stories": [
   {
-   "headline": "A Hong Kong Hero Returns from Space!",
-   "emoji": "👩‍🚀",
+   "headline": "Cruise Ships Are Back in Hong Kong!",
+   "emoji": "🚢",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1879782-20261130.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1879782_2_L_20261130154840.jpg",
-   "image_query": "space capsule landing",
+   "article_url": "https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/ff54e693-6703-4896-b9ac-a099478cf61d_27c8602b.jpg?itok=q09zdxM0&v=1796099822",
+   "image_query": "cruise ship Hong Kong",
    "body": [
-    "A space hero from Hong Kong just came home to Earth! Her name is Lai Ka-ying.",
-    "She flew on a spaceship called Shenzhou-23.",
-    "In space, she did science work and used a special camera to check Earth's air.",
-    "Students in Hong Kong watched her capsule land safely on the ground. Everyone felt very proud!"
+    "Big cruise ships are coming back to Hong Kong!",
+    "In nine months, more than 210,000 passengers sailed in on ships. That is 50 per cent more than last year.",
+    "The ships stop at Ocean Terminal by the sea.",
+    "It is an exciting day when a big ship visits. Some ships are as long as three school playgrounds!"
    ],
    "glossary": {
+    "cruise": {
+     "say": "krooz",
+     "def": "A fun trip on a big ship. You can sleep, eat and play on it.",
+     "zh": "郵輪旅遊"
+    },
+    "passengers": {
+     "say": "PAS-in-jers",
+     "def": "People who ride on a ship, bus or plane.",
+     "zh": "乘客"
+    },
+    "Ocean Terminal": {
+     "say": "OH-shun TER-min-ul",
+     "def": "A big place by the sea in Hong Kong where ships stop.",
+     "zh": "海運碼頭（尖沙咀）"
+    },
     "Hong Kong": {
      "say": "hong kong",
      "def": "Our home city by the sea in southern China.",
      "zh": "香港"
-    },
-    "Lai Ka-ying": {
-     "say": "ly kah-ying",
-     "def": "A scientist from Hong Kong who went to work in space.",
-     "zh": "黎家盈（香港載荷專家）"
-    },
-    "Shenzhou-23": {
-     "say": "shun-joh 23",
-     "def": "The name of the Chinese spaceship that carried astronauts into space.",
-     "zh": "神舟二十三號"
-    },
-    "capsule": {
-     "say": "KAP-syool",
-     "def": "The small part of a spaceship that brings astronauts safely back to Earth.",
-     "zh": "返回艙"
     }
    },
-   "fun_fact": "Lai Ka-ying used a camera in space to watch gases that warm up the Earth.",
-   "image": "assets/2026-11-30/1-a-hong-kong-hero-returns-from-space.jpg"
+   "fun_fact": "In 2026, more than 100 cruise ships will visit Hong Kong. That is about 15 per cent more than last year!",
+   "image": "assets/2026-12-01/1-cruise-ships-are-back-in-hong-kong.jpg"
   },
   {
-   "headline": "Osaka's Running Man Takes a Rest",
-   "emoji": "🏃",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.channelnewsasia.com/east-asia/osaka-iconic-glico-man-billboard-things-know-6592106",
-   "image_query": "Osaka Glico sign",
-   "body": [
-    "In Osaka, there is a giant sign of a happy runner with his arms up high.",
-    "The sign is 20 metres tall. That is as tall as a six-floor building!",
-    "It uses 140,000 tiny LED lights to shine above the water every night.",
-    "Now the Glico Man is taking a break for a new look. He will shine again in 2027!"
-   ],
-   "glossary": {
-    "Osaka": {
-     "say": "oh-SAH-kah",
-     "def": "A big, lively city in Japan famous for yummy food and bright lights.",
-     "zh": "大阪（日本城市）"
-    },
-    "LED": {
-     "say": "el-ee-dee",
-     "def": "Very bright, tiny lights that save lots of energy.",
-     "zh": "發光二極管（慳電小燈泡）"
-    },
-    "Glico Man": {
-     "say": "GLEE-koh man",
-     "def": "A famous runner picture made by a Japanese snack company.",
-     "zh": "固力果跑跑人"
-    },
-    "giant": {
-     "say": "JY-unt",
-     "def": "Very, very big!",
-     "zh": "巨大的"
-    }
-   },
-   "fun_fact": "The first Glico running man sign went up more than 90 years ago, in 1935!",
-   "image": "assets/2026-11-30/2-osaka-s-running-man-takes-a-rest.jpg"
-  },
-  {
-   "headline": "A Brand New Kind of Cat!",
-   "emoji": "🐱",
-   "place": "Bolivia",
-   "flag": "🇧🇴",
-   "article_url": "https://www.snexplores.org/article/new-living-cat-species",
-   "image_query": "tiger cat Bolivia",
-   "body": [
-    "A tiny wild cat lives in Bolivia. Bolivia is a country in South America.",
-    "It is called a tiger cat. It is very small, and it has a long tail.",
-    "Scientists looked at its genes. Genes are the little instructions inside your body. They tell your body how to grow.",
-    "The tests showed something big. This cat is a brand new species! That means it is a new kind of animal. Nobody knew about it before.",
-    "Now the cat family tree has one more branch. How exciting!"
-   ],
-   "glossary": {
-    "Bolivia": {
-     "say": "boh-LEE-vee-ah",
-     "def": "A country in South America.",
-     "zh": "玻利維亞（南美洲國家）"
-    },
-    "scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study the world and find out how things work.",
-     "zh": "科學家"
-    },
-    "genes": {
-     "say": "jeens",
-     "def": "Tiny instructions inside your body. They decide your hair colour, your height, and more.",
-     "zh": "基因"
-    },
-    "species": {
-     "say": "SPEE-sheez",
-     "def": "A group of animals that are the same kind and can have babies together.",
-     "zh": "品種"
-    },
-    "branch": {
-     "say": "brahnch",
-     "def": "One arm of a tree. Here it means one new part of the cat family.",
-     "zh": "樹枝；分支"
-    }
-   },
-   "fun_fact": "This is the first new kind of living wild cat found in more than 100 years!",
-   "image": "assets/2026-11-30/3-a-brand-new-kind-of-cat.jpg"
-  },
-  {
-   "headline": "Earth Has a Mini-Moon",
-   "emoji": "🌙",
+   "headline": "A Spaceship Made a Giant Crater!",
+   "emoji": "🪐",
    "place": "Space",
    "flag": "🪐",
-   "article_url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
-   "image_query": "asteroid space rock",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+   "image_query": "Dimorphos asteroid crater",
    "body": [
-    "Earth has a little friend in space right now. It is a small rock called an asteroid.",
-    "The rock is about two metres wide. That is as long as a bicycle!",
-    "Earth's gravity pulls the rock, so it goes around and around our planet. Gravity is the invisible pull that keeps your feet on the ground.",
-    "A small rock that goes around Earth is called a mini-moon.",
-    "But it will not stay. In December or January, the rock will fly away into space. Bye-bye, little moon!"
+    "A spaceship bumped an asteroid in space. Now we can see the big crater it made!",
+    "The crater is as big as a sports stadium.",
+    "In 2022, NASA's DART spaceship hit the small asteroid called Dimorphos.",
+    "This year, ESA's Hera spaceship went to look at it. The bump changed how the asteroid moves.",
+    "This helps us learn how to keep Earth safe from space rocks."
    ],
    "glossary": {
     "asteroid": {
      "say": "AS-ter-oid",
-     "def": "A rock that floats in space.",
+     "def": "A rock that flies around in space.",
      "zh": "小行星"
     },
-    "gravity": {
-     "say": "GRAV-ih-tee",
-     "def": "The invisible pull that holds things down and keeps planets moving around the Sun.",
-     "zh": "引力"
+    "crater": {
+     "say": "KRAY-ter",
+     "def": "A big bowl-shaped hole in the ground.",
+     "zh": "撞擊坑"
     },
-    "mini-moon": {
-     "say": "MIN-ee moon",
-     "def": "A very small rock that circles Earth for a short time, like a tiny moon.",
-     "zh": "迷你月亮"
+    "stadium": {
+     "say": "STAY-dee-um",
+     "def": "A big building where people watch sports, like football.",
+     "zh": "體育場"
     },
-    "planet": {
-     "say": "PLAN-it",
-     "def": "A big round world in space, like Earth or Mars.",
-     "zh": "行星"
+    "DART": {
+     "say": "dart",
+     "def": "The NASA spaceship that bumped into the asteroid.",
+     "zh": "DART（美國太空船）"
+    },
+    "ESA": {
+     "say": "ee-ess-ay",
+     "def": "The space agency of Europe. It sent the Hera spaceship.",
+     "zh": "歐洲太空總署"
     }
    },
-   "fun_fact": "The rock is named 2026 QQ8. A scientist first saw it in August.",
-   "image": "assets/2026-11-30/4-earth-has-a-mini-moon.jpg"
+   "fun_fact": "The DART bump made the asteroid's trip around its friend 33 minutes faster. That is time for a whole cartoon!",
+   "image": "assets/2026-12-01/2-a-spaceship-made-a-giant-crater.jpg"
   },
   {
-   "headline": "One Girl, One Big Change",
-   "emoji": "🌱",
-   "place": "England",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o",
-   "image_query": "plastic toys magazines",
-   "body": [
-    "Skye is a girl in England. She was ten years old. She saw free plastic toys on the front of comic books. She did not like it.",
-    "The toys are fun for a minute. Then they become rubbish. Rubbish is stuff we throw away. It can hurt animals and pollute the sea.",
-    "So Skye wrote letters. She asked the companies to stop putting plastic toys on comics. Companies are the businesses that make and sell things.",
-    "Many people agreed with her. Now some companies have stopped.",
-    "Skye showed us something important. You do not have to be big to make a big change!"
-   ],
-   "glossary": {
-    "plastic": {
-     "say": "PLAS-tik",
-     "def": "A light, cheap material made in factories. It lasts a very long time and can pollute the sea.",
-     "zh": "塑膠"
-    },
-    "rubbish": {
-     "say": "RUB-ish",
-     "def": "Things we do not want any more, so we throw them away.",
-     "zh": "垃圾"
-    },
-    "companies": {
-     "say": "KUM-puh-neez",
-     "def": "Businesses that make or sell things.",
-     "zh": "公司"
-    },
-    "pollute": {
-     "say": "puh-LOOT",
-     "def": "To make air, water or land dirty and harmful.",
-     "zh": "污染"
-    }
-   },
-   "fun_fact": "Skye started her campaign when she was only 10 years old.",
-   "image": "assets/2026-11-30/5-one-girl-one-big-change.jpg"
-  },
-  {
-   "headline": "Salad in Space?",
-   "emoji": "🚀",
-   "place": "Florida, USA",
+   "headline": "Bugs Once Had 24 Legs!",
+   "emoji": "🐛",
+   "place": "United States",
    "flag": "🇺🇸",
-   "article_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "image_query": "International Space Station",
+   "article_url": "https://www.snexplores.org/article/insects-had-24-legs",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/082526_ED_insectfossil_main.jpg?w=800",
+   "image_query": "ancient insect fossil",
    "body": [
-    "On Sunday, a rocket from NASA flew up into the sky. A rocket is a tall machine that pushes itself into space.",
-    "The rocket carried food and science tools for the astronauts. Astronauts are people who travel and work in space.",
-    "The astronauts live on a space station. A space station is a big home in the sky that goes around Earth.",
-    "One special box on the rocket will help astronauts grow plants in space.",
-    "Plants give us food and fresh air. If astronauts can grow plants up there, they can stay in space much longer.",
-    "Maybe one day kids will eat space salad!"
+    "Bugs did not always have six legs!",
+    "A very old fossil from Texas has 24 legs. It is 324 million years old. That is older than any dinosaur!",
+    "Scientists kept it in a drawer for years. They thought it was a shrimp.",
+    "Now they know it is an old, old cousin of today's bugs."
    ],
    "glossary": {
-    "rocket": {
-     "say": "ROK-it",
-     "def": "A tall machine that burns fuel to push itself up into space.",
-     "zh": "火箭"
+    "fossil": {
+     "say": "FOS-il",
+     "def": "The hard shape of an animal from long ago, pressed into rock.",
+     "zh": "化石"
     },
-    "astronauts": {
-     "say": "AS-tro-nawts",
-     "def": "People who are trained to travel and work in space.",
-     "zh": "太空人"
+    "Texas": {
+     "say": "TEK-sus",
+     "def": "A big state in the United States of America.",
+     "zh": "德州（美國）"
     },
-    "space station": {
-     "say": "SPAYS STAY-shun",
-     "def": "A big home in space where astronauts live and do science.",
-     "zh": "太空站"
+    "million": {
+     "say": "MIL-yun",
+     "def": "A very big number. One million is one thousand thousands.",
+     "zh": "一百萬"
     },
-    "NASA": {
-     "say": "NAH-sah",
-     "def": "The space agency of the United States. It sends rockets and people into space.",
-     "zh": "美國太空總署"
+    "shrimp": {
+     "say": "shrimp",
+     "def": "A small sea animal with many little legs.",
+     "zh": "蝦"
+    },
+    "scientist": {
+     "say": "SY-en-tist",
+     "def": "A person who studies the world and asks questions.",
+     "zh": "科學家"
     }
    },
-   "fun_fact": "The rocket carried about 11,000 pounds of things — as heavy as three small cars!",
-   "image": "assets/2026-11-30/6-salad-in-space.jpg"
+   "fun_fact": "The ancient insect's name mixes a Navajo word for 'bug' with a Latin word that means 'coming before'.",
+   "image": "assets/2026-12-01/3-bugs-once-had-24-legs.jpg"
+  },
+  {
+   "headline": "Treasure from a Very Old Tomb!",
+   "emoji": "🏺",
+   "place": "Mongolia",
+   "flag": "🇲🇳",
+   "article_url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea-1024x683.jpg",
+   "image_query": "Silk Road ancient treasure",
+   "body": [
+    "In Mongolia, diggers found a very old tomb. A tomb is a room under the ground for an important person.",
+    "It held 413 treasures! There was a glass cup all the way from Rome.",
+    "Rome is a city in Italy, very far away.",
+    "Long ago, traders carried goods along the Silk Road. The Silk Road is a very old trading path.",
+    "Now museums share the treasure with everyone."
+   ],
+   "glossary": {
+    "Mongolia": {
+     "say": "mong-GOH-lee-ah",
+     "def": "A country in Asia with big open lands.",
+     "zh": "蒙古"
+    },
+    "tomb": {
+     "say": "toom",
+     "def": "A special room under the ground for an important person.",
+     "zh": "陵墓"
+    },
+    "treasure": {
+     "say": "TREZH-er",
+     "def": "Very special and valuable things, like gold and jewels.",
+     "zh": "寶藏"
+    },
+    "Rome": {
+     "say": "rohm",
+     "def": "A very famous, very old city in Italy.",
+     "zh": "羅馬"
+    },
+    "Silk Road": {
+     "say": "silk rohd",
+     "def": "A very old road for trade that joined Asia and Europe.",
+     "zh": "絲綢之路"
+    }
+   },
+   "fun_fact": "The tomb is very big. It is nearly 240 feet long, which is about as long as a whole football pitch!",
+   "image": "assets/2026-12-01/4-treasure-from-a-very-old-tomb.jpg"
+  },
+  {
+   "headline": "Time for Advent Calendars!",
+   "emoji": "🎄",
+   "place": "United Kingdom",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cqvg2dg1j4n8o",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/724/cpsprodpb/6b86/live/7fa486e0-e807-11f1-95bb-3f37d3e026b0.jpg",
+   "image_query": "advent calendar",
+   "body": [
+    "December is here! It is time for Advent calendars.",
+    "An Advent calendar counts the days until Christmas. Every day, you open one little door.",
+    "Inside, there is a treat. It might be chocolate, a toy or a picture.",
+    "Advent means 'coming'. It is the special time of waiting before Christmas Day.",
+    "Some people light a candle for each week of waiting."
+   ],
+   "glossary": {
+    "Advent": {
+     "say": "AD-vent",
+     "def": "The special weeks before Christmas. The name means 'coming'.",
+     "zh": "將臨期（聖誕前嘅日子）"
+    },
+    "calendar": {
+     "say": "KAL-en-der",
+     "def": "A thing that shows the days of the year, month by month.",
+     "zh": "日曆"
+    },
+    "Christmas": {
+     "say": "KRIS-mus",
+     "def": "A happy holiday in December when people give presents.",
+     "zh": "聖誕節"
+    },
+    "chocolate": {
+     "say": "CHOK-let",
+     "def": "A sweet, brown treat made from cocoa beans.",
+     "zh": "朱古力"
+    },
+    "candle": {
+     "say": "KAN-dul",
+     "def": "A stick of wax with a flame that gives light.",
+     "zh": "蠟燭"
+    }
+   },
+   "fun_fact": "Advent starts on the Sunday nearest to 30 November, which is four weekends before Christmas. This year it began on 29 November!",
+   "image": "assets/2026-12-01/5-time-for-advent-calendars.jpg"
+  },
+  {
+   "headline": "Twin Boys Beat Wildfires!",
+   "emoji": "🧯",
+   "place": "United States",
+   "flag": "🇺🇸",
+   "article_url": "https://www.snexplores.org/article/hydrogels-stop-wildfire-reigniting-jic",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/1440_Jack-and-Henry_feat.png?w=780",
+   "image_query": "teenager science experiment",
+   "body": [
+    "Jack and Henry are 14-year-old twins. They have a clever idea to stop wildfires.",
+    "Wildfires are big fires in the country that are hard to stop.",
+    "The boys spray a special gel on burnt ground. The gel holds water like a sponge.",
+    "Fire that is sprayed with gel stays out much longer than fire sprayed with water.",
+    "This could help keep people and forests safe!"
+   ],
+   "glossary": {
+    "twins": {
+     "say": "twinz",
+     "def": "Two babies born at the same time from the same mum.",
+     "zh": "孖生兄弟"
+    },
+    "wildfires": {
+     "say": "WILD-fy-ers",
+     "def": "Big fires that burn trees and grass outdoors.",
+     "zh": "山火（野火）"
+    },
+    "gel": {
+     "say": "jel",
+     "def": "A thick, soft material, like jelly.",
+     "zh": "凝膠"
+    },
+    "sponge": {
+     "say": "spunje",
+     "def": "A soft thing that soaks up water.",
+     "zh": "海綿"
+    },
+    "spray": {
+     "say": "spray",
+     "def": "To push out liquid in tiny drops.",
+     "zh": "噴灑"
+    }
+   },
+   "fun_fact": "Their super-soaking gel is the same stuff used in baby diapers! On hot charcoal, it stopped the fire from coming back about 10 times longer than water.",
+   "image": "assets/2026-12-01/6-twin-boys-beat-wildfires.jpg"
   }
  ]
 }

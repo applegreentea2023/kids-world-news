@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-01</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Tuesday, 1 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Cruise Ships Are Back in Hong Kong!. Big cruise ships are coming back to Hong Kong! In nine months, more than 210,000 passengers sailed in on ships. That is 50 per cent more than last year. The ships stop at Ocean Terminal by the sea. It is an exciting day when a big ship visits. Some ships are as long as three school playgrounds!" data-audio="assets/2026-12-01/audio/s1-eae7b12e.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/1-cruise-ships-are-back-in-hong-kong.jpg" alt="Cruise Ships Are Back in Hong Kong!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🚢 Cruise Ships Are Back in Hong Kong!</h2>
+        <p class="txt">Big <span class="word" data-w="cruise">cruise</span> ships are coming back to <span class="word" data-w="Hong Kong">Hong Kong</span>!</p><p class="txt">In nine months, more than 210,000 <span class="word" data-w="passengers">passengers</span> sailed in on ships. That is 50 per cent more than last year.</p><p class="txt">The ships stop at <span class="word" data-w="Ocean Terminal">Ocean Terminal</span> by the sea.</p><p class="txt">It is an exciting day when a big ship visits. Some ships are as long as three school playgrounds!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In 2026, more than 100 cruise ships will visit Hong Kong. That is about 15 per cent more than last year!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Spaceship Made a Giant Crater!. A spaceship bumped an asteroid in space. Now we can see the big crater it made! The crater is as big as a sports stadium. In 2022, NASA&#x27;s DART spaceship hit the small asteroid called Dimorphos. This year, ESA&#x27;s Hera spaceship went to look at it. The bump changed how the asteroid moves. This helps us learn how to keep Earth safe from space rocks." data-audio="assets/2026-12-01/audio/s2-3c4b3ada.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/2-a-spaceship-made-a-giant-crater.jpg" alt="A Spaceship Made a Giant Crater!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 A Spaceship Made a Giant Crater!</h2>
+        <p class="txt">A spaceship bumped an <span class="word" data-w="asteroid">asteroid</span> in space. Now we can see the big <span class="word" data-w="crater">crater</span> it made!</p><p class="txt">The crater is as big as a sports <span class="word" data-w="stadium">stadium</span>.</p><p class="txt">In 2022, NASA&#x27;s <span class="word" data-w="DART">DART</span> spaceship hit the small asteroid called Dimorphos.</p><p class="txt">This year, ESA&#x27;s Hera spaceship went to look at it. The bump changed how the asteroid moves.</p><p class="txt">This helps us learn how to keep Earth safe from space rocks.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The DART bump made the asteroid&#x27;s trip around its friend 33 minutes faster. That is time for a whole cartoon!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Bugs Once Had 24 Legs!. Bugs did not always have six legs! A very old fossil from Texas has 24 legs. It is 324 million years old. That is older than any dinosaur! Scientists kept it in a drawer for years. They thought it was a shrimp. Now they know it is an old, old cousin of today&#x27;s bugs." data-audio="assets/2026-12-01/audio/s3-d2b72568.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/3-bugs-once-had-24-legs.jpg" alt="Bugs Once Had 24 Legs!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇺🇸</span><span>United States</span></div>
+      </div>
+      <div class="body">
+        <h2>🐛 Bugs Once Had 24 Legs!</h2>
+        <p class="txt">Bugs did not always have six legs!</p><p class="txt">A very old <span class="word" data-w="fossil">fossil</span> from <span class="word" data-w="Texas">Texas</span> has 24 legs. It is 324 <span class="word" data-w="million">million</span> years old. That is older than any dinosaur!</p><p class="txt">Scientists kept it in a drawer for years. They thought it was a <span class="word" data-w="shrimp">shrimp</span>.</p><p class="txt">Now they know it is an old, old cousin of today&#x27;s bugs.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The ancient insect&#x27;s name mixes a Navajo word for &#x27;bug&#x27; with a Latin word that means &#x27;coming before&#x27;.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/insects-had-24-legs" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Treasure from a Very Old Tomb!. In Mongolia, diggers found a very old tomb. A tomb is a room under the ground for an important person. It held 413 treasures! There was a glass cup all the way from Rome. Rome is a city in Italy, very far away. Long ago, traders carried goods along the Silk Road. The Silk Road is a very old trading path. Now museums share the treasure with everyone." data-audio="assets/2026-12-01/audio/s4-8e652bb0.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/4-treasure-from-a-very-old-tomb.jpg" alt="Treasure from a Very Old Tomb!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇲🇳</span><span>Mongolia</span></div>
+      </div>
+      <div class="body">
+        <h2>🏺 Treasure from a Very Old Tomb!</h2>
+        <p class="txt">In <span class="word" data-w="Mongolia">Mongolia</span>, diggers found a very old <span class="word" data-w="tomb">tomb</span>. A tomb is a room under the ground for an important person.</p><p class="txt">It held 413 treasures! There was a glass cup all the way from <span class="word" data-w="Rome">Rome</span>.</p><p class="txt">Rome is a city in Italy, very far away.</p><p class="txt">Long ago, traders carried goods along the <span class="word" data-w="Silk Road">Silk Road</span>. The Silk Road is a very old trading path.</p><p class="txt">Now museums share the <span class="word" data-w="treasure">treasure</span> with everyone.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The tomb is very big. It is nearly 240 feet long, which is about as long as a whole football pitch!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Time for Advent Calendars!. December is here! It is time for Advent calendars. An Advent calendar counts the days until Christmas. Every day, you open one little door. Inside, there is a treat. It might be chocolate, a toy or a picture. Advent means &#x27;coming&#x27;. It is the special time of waiting before Christmas Day. Some people light a candle for each week of waiting." data-audio="assets/2026-12-01/audio/s5-3fe9075e.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/5-time-for-advent-calendars.jpg" alt="Time for Advent Calendars!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇬🇧</span><span>United Kingdom</span></div>
+      </div>
+      <div class="body">
+        <h2>🎄 Time for Advent Calendars!</h2>
+        <p class="txt">December is here! It is time for <span class="word" data-w="Advent">Advent</span> calendars.</p><p class="txt">An Advent <span class="word" data-w="calendar">calendar</span> counts the days until <span class="word" data-w="Christmas">Christmas</span>. Every day, you open one little door.</p><p class="txt">Inside, there is a treat. It might be <span class="word" data-w="chocolate">chocolate</span>, a toy or a picture.</p><p class="txt">Advent means &#x27;coming&#x27;. It is the special time of waiting before Christmas Day.</p><p class="txt">Some people light a <span class="word" data-w="candle">candle</span> for each week of waiting.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Advent starts on the Sunday nearest to 30 November, which is four weekends before Christmas. This year it began on 29 November!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cqvg2dg1j4n8o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Twin Boys Beat Wildfires!. Jack and Henry are 14-year-old twins. They have a clever idea to stop wildfires. Wildfires are big fires in the country that are hard to stop. The boys spray a special gel on burnt ground. The gel holds water like a sponge. Fire that is sprayed with gel stays out much longer than fire sprayed with water. This could help keep people and forests safe!" data-audio="assets/2026-12-01/audio/s6-b86694d5.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-01/6-twin-boys-beat-wildfires.jpg" alt="Twin Boys Beat Wildfires!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇺🇸</span><span>United States</span></div>
+      </div>
+      <div class="body">
+        <h2>🧯 Twin Boys Beat Wildfires!</h2>
+        <p class="txt">Jack and Henry are 14-year-old <span class="word" data-w="twins">twins</span>. They have a clever idea to stop <span class="word" data-w="wildfires">wildfires</span>.</p><p class="txt">Wildfires are big fires in the country that are hard to stop.</p><p class="txt">The boys <span class="word" data-w="spray">spray</span> a special <span class="word" data-w="gel">gel</span> on burnt ground. The gel holds water like a <span class="word" data-w="sponge">sponge</span>.</p><p class="txt">Fire that is sprayed with gel stays out much longer than fire sprayed with water.</p><p class="txt">This could help keep people and forests safe!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Their super-soaking gel is the same stuff used in baby diapers! On hot charcoal, it stopped the fire from coming back about 10 times longer than water.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/hydrogels-stop-wildfire-reigniting-jic" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from SCMP, ESA, Science News Explores, Good News Network, BBC<br>
+    Made for a six-year-old reader · Tuesday, 1 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"cruise": {"say": "krooz", "def": "A fun trip on a big ship. You can sleep, eat and play on it.", "zh": "郵輪旅遊", "audio": "assets/2026-12-01/audio/w-cruise-8172802d.mp3"}, "passengers": {"say": "PAS-in-jers", "def": "People who ride on a ship, bus or plane.", "zh": "乘客", "audio": "assets/2026-12-01/audio/w-passengers-cd5f35ed.mp3"}, "ocean terminal": {"say": "OH-shun TER-min-ul", "def": "A big place by the sea in Hong Kong where ships stop.", "zh": "海運碼頭（尖沙咀）", "audio": "assets/2026-12-01/audio/w-ocean-terminal-5655c08c.mp3"}, "hong kong": {"say": "hong kong", "def": "Our home city by the sea in southern China.", "zh": "香港", "audio": "assets/2026-12-01/audio/w-hong-kong-0c3f0c08.mp3"}, "asteroid": {"say": "AS-ter-oid", "def": "A rock that flies around in space.", "zh": "小行星", "audio": "assets/2026-12-01/audio/w-asteroid-38e4ad1b.mp3"}, "crater": {"say": "KRAY-ter", "def": "A big bowl-shaped hole in the ground.", "zh": "撞擊坑", "audio": "assets/2026-12-01/audio/w-crater-3132edb0.mp3"}, "stadium": {"say": "STAY-dee-um", "def": "A big building where people watch sports, like football.", "zh": "體育場", "audio": "assets/2026-12-01/audio/w-stadium-c08fadca.mp3"}, "dart": {"say": "dart", "def": "The NASA spaceship that bumped into the asteroid.", "zh": "DART（美國太空船）", "audio": "assets/2026-12-01/audio/w-dart-df4a3a66.mp3"}, "esa": {"say": "ee-ess-ay", "def": "The space agency of Europe. It sent the Hera spaceship.", "zh": "歐洲太空總署", "audio": "assets/2026-12-01/audio/w-esa-117aa77d.mp3"}, "fossil": {"say": "FOS-il", "def": "The hard shape of an animal from long ago, pressed into rock.", "zh": "化石", "audio": "assets/2026-12-01/audio/w-fossil-8a60901f.mp3"}, "texas": {"say": "TEK-sus", "def": "A big state in the United States of America.", "zh": "德州（美國）", "audio": "assets/2026-12-01/audio/w-texas-6b419ec5.mp3"}, "million": {"say": "MIL-yun", "def": "A very big number. One million is one thousand thousands.", "zh": "一百萬", "audio": "assets/2026-12-01/audio/w-million-1aecca01.mp3"}, "shrimp": {"say": "shrimp", "def": "A small sea animal with many little legs.", "zh": "蝦", "audio": "assets/2026-12-01/audio/w-shrimp-cde36add.mp3"}, "scientist": {"say": "SY-en-tist", "def": "A person who studies the world and asks questions.", "zh": "科學家", "audio": "assets/2026-12-01/audio/w-scientist-c8c8f972.mp3"}, "mongolia": {"say": "mong-GOH-lee-ah", "def": "A country in Asia with big open lands.", "zh": "蒙古", "audio": "assets/2026-12-01/audio/w-mongolia-f5b85f18.mp3"}, "tomb": {"say": "toom", "def": "A special room under the ground for an important person.", "zh": "陵墓", "audio": "assets/2026-12-01/audio/w-tomb-e7062969.mp3"}, "treasure": {"say": "TREZH-er", "def": "Very special and valuable things, like gold and jewels.", "zh": "寶藏", "audio": "assets/2026-12-01/audio/w-treasure-a8847d2f.mp3"}, "rome": {"say": "rohm", "def": "A very famous, very old city in Italy.", "zh": "羅馬", "audio": "assets/2026-12-01/audio/w-rome-0ee4a421.mp3"}, "silk road": {"say": "silk rohd", "def": "A very old road for trade that joined Asia and Europe.", "zh": "絲綢之路", "audio": "assets/2026-12-01/audio/w-silk-road-29b2e964.mp3"}, "advent": {"say": "AD-vent", "def": "The special weeks before Christmas. The name means 'coming'.", "zh": "將臨期（聖誕前嘅日子）", "audio": "assets/2026-12-01/audio/w-advent-6db81ea5.mp3"}, "calendar": {"say": "KAL-en-der", "def": "A thing that shows the days of the year, month by month.", "zh": "日曆", "audio": "assets/2026-12-01/audio/w-calendar-8a08bc17.mp3"}, "christmas": {"say": "KRIS-mus", "def": "A happy holiday in December when people give presents.", "zh": "聖誕節", "audio": "assets/2026-12-01/audio/w-christmas-f2f92b77.mp3"}, "chocolate": {"say": "CHOK-let", "def": "A sweet, brown treat made from cocoa beans.", "zh": "朱古力", "audio": "assets/2026-12-01/audio/w-chocolate-2e2cf446.mp3"}, "candle": {"say": "KAN-dul", "def": "A stick of wax with a flame that gives light.", "zh": "蠟燭", "audio": "assets/2026-12-01/audio/w-candle-65f1a9f3.mp3"}, "twins": {"say": "twinz", "def": "Two babies born at the same time from the same mum.", "zh": "孖生兄弟", "audio": "assets/2026-12-01/audio/w-twins-236fe720.mp3"}, "wildfires": {"say": "WILD-fy-ers", "def": "Big fires that burn trees and grass outdoors.", "zh": "山火（野火）", "audio": "assets/2026-12-01/audio/w-wildfires-c4f803d2.mp3"}, "gel": {"say": "jel", "def": "A thick, soft material, like jelly.", "zh": "凝膠", "audio": "assets/2026-12-01/audio/w-gel-7697ba0c.mp3"}, "sponge": {"say": "spunje", "def": "A soft thing that soaks up water.", "zh": "海綿", "audio": "assets/2026-12-01/audio/w-sponge-187f17e4.mp3"}, "spray": {"say": "spray", "def": "To push out liquid in tiny drops.", "zh": "噴灑", "audio": "assets/2026-12-01/audio/w-spray-84fc19b1.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-01",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Cruise Ships Are Back in Hong Kong!",
+   "A Spaceship Made a Giant Crater!",
+   "Bugs Once Had 24 Legs!",
+   "Treasure from a Very Old Tomb!",
+   "Time for Advent Calendars!",
+   "Twin Boys Beat Wildfires!"
+  ],
+  "emoji": [
+   "🚢",
+   "🪐",
+   "🐛",
+   "🏺",
+   "🎄",
+   "🧯"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
