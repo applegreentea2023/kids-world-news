@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-02",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Chinese Food Joins a World Treasure List!",
+   "Tiny World Wins a Big Photo Prize!",
+   "Hubble Spots a Sea of Stars!",
+   "A One-in-a-Million Yellow Fish!",
+   "Cabbies Give Kids a Lights Tour!",
+   "Snow Meets Fall Colors in Japan!"
+  ],
+  "emoji": [
+   "🍜",
+   "🔬",
+   "🔭",
+   "🐟",
+   "🚕",
+   "⛄"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",

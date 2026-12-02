@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-02</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Wednesday, 2 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Chinese Food Joins a World Treasure List!. Chinese food is now on a special world list. UNESCO picked it as a great treasure of culture. This group protects special things from around the world. Chinese people make food with care and love. People everywhere enjoy eating it!" data-audio="assets/2026-12-02/audio/s1-7a799c06.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-02/1-chinese-food-joins-a-world-treasure-list.jpg" alt="Chinese Food Joins a World Treasure List!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>🍜 Chinese Food Joins a World Treasure List!</h2>
+        <p class="txt">Chinese food is now on a special world list.</p><p class="txt"><span class="word" data-w="UNESCO">UNESCO</span> picked it as a great <span class="word" data-w="treasure">treasure</span> of <span class="word" data-w="culture">culture</span>.</p><p class="txt">This group <span class="word" data-w="protects">protects</span> special things from around the world.</p><p class="txt">Chinese people make food with care and love.</p><p class="txt">People everywhere enjoy eating it!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Chinese food is called a &#x27;living expression of culture.&#x27;</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1879930-20261201.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Tiny World Wins a Big Photo Prize!. Invisible worlds won a big photo prize. A microscope lets us see them. One winning photo shows ink drops frozen in the air. Another shows a tiny jumping spider covered in pollen. A photographer in Germany took the top picture." data-audio="assets/2026-12-02/audio/s2-7e82538c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-02/2-tiny-world-wins-a-big-photo-prize.jpg" alt="Tiny World Wins a Big Photo Prize!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🌍</span><span>Earth</span></div>
+      </div>
+      <div class="body">
+        <h2>🔬 Tiny World Wins a Big Photo Prize!</h2>
+        <p class="txt"><span class="word" data-w="invisible">Invisible</span> worlds won a big photo prize.</p><p class="txt">A <span class="word" data-w="microscope">microscope</span> lets us see them.</p><p class="txt">One winning photo shows ink drops frozen in the air.</p><p class="txt">Another shows a tiny jumping spider covered in <span class="word" data-w="pollen">pollen</span>.</p><p class="txt">A photographer in <span class="word" data-w="Germany">Germany</span> took the top picture.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The winner built a special printer that moves the paper instead of the ink.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/dazzling-science-photos-nikon-2026" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Hubble Spots a Sea of Stars!. A space telescope called Hubble took a wonderful picture. It shows many stars in space. The stars shine in red, blue, orange, and white. They look like a rainbow sea. Many stars sit in the middle of our galaxy. Hubble flies high above the Earth." data-audio="assets/2026-12-02/audio/s3-dbe6b41a.mp3">
+      <div class="photo">
+        <img src="../assets/placeholder.svg" alt="Hubble Spots a Sea of Stars!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🔭 Hubble Spots a Sea of Stars!</h2>
+        <p class="txt">A space <span class="word" data-w="telescope">telescope</span> called <span class="word" data-w="Hubble">Hubble</span> took a wonderful picture.</p><p class="txt">It shows many stars in space.</p><p class="txt">The stars shine in red, blue, orange, and white.</p><p class="txt">They look like a <span class="word" data-w="rainbow">rainbow</span> sea.</p><p class="txt">Many stars sit in the middle of our <span class="word" data-w="galaxy">galaxy</span>.</p><p class="txt">Hubble flies high above the Earth.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This picture will help NASA plan for a new telescope called Roman.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A One-in-a-Million Yellow Fish!. A very rare yellow fish was caught in a big lake. It is called a burbot. Burbot fish are usually brown or green. This one has bright yellow skin. Scientists say the change is one in a million. It may help us learn about fish." data-audio="assets/2026-12-02/audio/s4-fb40de78.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-02/4-a-one-in-a-million-yellow-fish.jpg" alt="A One-in-a-Million Yellow Fish!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>United States</span></div>
+      </div>
+      <div class="body">
+        <h2>🐟 A One-in-a-Million Yellow Fish!</h2>
+        <p class="txt">A very <span class="word" data-w="rare">rare</span> yellow fish was caught in a big <span class="word" data-w="lake">lake</span>.</p><p class="txt">It is called a <span class="word" data-w="burbot">burbot</span>.</p><p class="txt">Burbot fish are usually brown or green.</p><p class="txt">This one has bright yellow <span class="word" data-w="skin">skin</span>.</p><p class="txt">Scientists say the change is one in a million.</p><p class="txt">It may help us learn about fish.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Its meat tastes a little bit like lobster.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Cabbies Give Kids a Lights Tour!. Taxi drivers in London gave sick children a special ride. The drivers volunteered for a kind job. They turned their cabs into festive sleighs. They took the children to see bright Christmas lights. The children smiled a lot." data-audio="assets/2026-12-02/audio/s5-d5cb4599.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-02/5-cabbies-give-kids-a-lights-tour.jpg" alt="Cabbies Give Kids a Lights Tour!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇬🇧</span><span>United Kingdom</span></div>
+      </div>
+      <div class="body">
+        <h2>🚕 Cabbies Give Kids a Lights Tour!</h2>
+        <p class="txt"><span class="word" data-w="taxi">Taxi</span> drivers in London gave sick children a special ride.</p><p class="txt">The drivers <span class="word" data-w="volunteered">volunteered</span> for a kind job.</p><p class="txt">They turned their cabs into <span class="word" data-w="festive">festive</span> sleighs.</p><p class="txt">They took the children to see bright Christmas lights.</p><p class="txt">The children smiled a lot.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Each of the 28 drivers gave their cab to one family for the evening.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Snow Meets Fall Colors in Japan!. Snow fell on the tall mountains of Japan. Below, the trees still glowed red and gold. Mount Fuji got a white snow cap. A satellite in space took the picture. Autumn and winter met on the same day." data-audio="assets/2026-12-02/audio/s6-46c1a8b1.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-02/6-snow-meets-fall-colors-in-japan.jpg" alt="Snow Meets Fall Colors in Japan!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇯🇵</span><span>Japan</span></div>
+      </div>
+      <div class="body">
+        <h2>⛄ Snow Meets Fall Colors in Japan!</h2>
+        <p class="txt">Snow fell on the tall <span class="word" data-w="mountains">mountains</span> of <span class="word" data-w="Japan">Japan</span>.</p><p class="txt">Below, the trees still <span class="word" data-w="glowed">glowed</span> red and gold.</p><p class="txt">Mount <span class="word" data-w="Fuji">Fuji</span> got a white snow cap.</p><p class="txt">A <span class="word" data-w="satellite">satellite</span> in space took the picture.</p><p class="txt">Autumn and winter met on the same day.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This year, Mount Fuji got its first snow about four weeks later than usual.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, NASA, Science News Explores, Good News Network<br>
+    Made for a six-year-old reader · Wednesday, 2 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"unesco": {"say": "yoo-NES-koh", "def": "A group that picks special things to protect. It keeps world treasures safe.", "zh": "聯合國教科文組織，專門揀同保護世界各地珍貴文化嘅組織", "audio": "assets/2026-12-02/audio/w-unesco-5a15a69e.mp3"}, "culture": {"say": "KUL-chur", "def": "The food, art, and ways of a group of people.", "zh": "文化，一個民族嘅飲食、藝術同生活方式", "audio": "assets/2026-12-02/audio/w-culture-ebbda9cf.mp3"}, "treasure": {"say": "TREH-zur", "def": "Something very special and precious.", "zh": "寶藏，好珍貴、好特別嘅嘢", "audio": "assets/2026-12-02/audio/w-treasure-a8847d2f.mp3"}, "protects": {"say": "proh-TEKTS", "def": "Keeps something safe from harm.", "zh": "保護，令一樣嘢安全", "audio": "assets/2026-12-02/audio/w-protects-f3f41090.mp3"}, "microscope": {"say": "MY-kroh-skohp", "def": "A tool that makes tiny things look big.", "zh": "顯微鏡，用嚟放大細小嘢俾人睇", "audio": "assets/2026-12-02/audio/w-microscope-f58157ac.mp3"}, "invisible": {"say": "in-VIZ-ih-bul", "def": "Too small or hidden to see with your eyes.", "zh": "睇唔到嘅、隱形嘅", "audio": "assets/2026-12-02/audio/w-invisible-eada1573.mp3"}, "pollen": {"say": "POL-en", "def": "Fine yellow dust that flowers make.", "zh": "花粉，花整出嚟嘅黃色幼粉", "audio": "assets/2026-12-02/audio/w-pollen-01fb63e4.mp3"}, "germany": {"say": "JUR-muh-nee", "def": "A country in Europe.", "zh": "德國，一個歐洲國家", "audio": "assets/2026-12-02/audio/w-germany-081f3703.mp3"}, "hubble": {"say": "HUB-ul", "def": "A big telescope that flies in space and takes pictures of stars.", "zh": "哈勃太空望遠鏡，喺太空影星體嘅巨型望遠鏡", "audio": "assets/2026-12-02/audio/w-hubble-fbcaa310.mp3"}, "telescope": {"say": "TEH-leh-skohp", "def": "A tube with lenses that makes far things look close.", "zh": "望遠鏡，用嚟睇遠嘢嘅儀器", "audio": "assets/2026-12-02/audio/w-telescope-ec4898fd.mp3"}, "galaxy": {"say": "GAL-ak-see", "def": "A huge group of stars in space.", "zh": "星系，太空入面一大群恆星", "audio": "assets/2026-12-02/audio/w-galaxy-486f077c.mp3"}, "rainbow": {"say": "RAYN-boh", "def": "An arch of many colors that can appear in the sky.", "zh": "彩虹，天空出現嘅七彩拱形", "audio": "assets/2026-12-02/audio/w-rainbow-f7a5d690.mp3"}, "burbot": {"say": "BUR-bot", "def": "A fish that lives in big cold lakes. It is usually brown.", "zh": "江鱈魚，一種住喺大凍湖、通常係啡色嘅魚", "audio": "assets/2026-12-02/audio/w-burbot-6d3c7228.mp3"}, "rare": {"say": "rair", "def": "Not common. You do not see it often.", "zh": "罕有，好少見到", "audio": "assets/2026-12-02/audio/w-rare-2977bd75.mp3"}, "lake": {"say": "layk", "def": "A big area of water with land all around it.", "zh": "湖，四面俾陸地圍住嘅大片水", "audio": "assets/2026-12-02/audio/w-lake-dc26bc43.mp3"}, "skin": {"say": "skin", "def": "The outside covering of an animal's body.", "zh": "皮膚，動物身體外面嘅一層", "audio": "assets/2026-12-02/audio/w-skin-6642acf8.mp3"}, "taxi": {"say": "TAK-see", "def": "A car you pay to ride in.", "zh": "的士，俾錢搭嘅車", "audio": "assets/2026-12-02/audio/w-taxi-adece76a.mp3"}, "volunteered": {"say": "vol-un-TEERD", "def": "Did a job for free, to help others.", "zh": "自願做，唔收錢去幫人", "audio": "assets/2026-12-02/audio/w-volunteered-b3d507a9.mp3"}, "festive": {"say": "FES-tiv", "def": "Full of joy, like a holiday or party.", "zh": "節日嘅、喜慶嘅", "audio": "assets/2026-12-02/audio/w-festive-1c5d6bcd.mp3"}, "sleigh": {"say": "slay", "def": "A sled that slides on snow, pulled by animals.", "zh": "雪橇，喺雪上滑行嘅車", "audio": "assets/2026-12-02/audio/w-sleigh-187bdbc2.mp3"}, "japan": {"say": "juh-PAN", "def": "A country in Asia.", "zh": "日本，一個亞洲國家", "audio": "assets/2026-12-02/audio/w-japan-63570896.mp3"}, "mountains": {"say": "MOUN-tinz", "def": "Very tall hills of rock.", "zh": "山，好高嘅大石山", "audio": "assets/2026-12-02/audio/w-mountains-7961bcdc.mp3"}, "satellite": {"say": "SAT-uh-lyte", "def": "A machine that circles the Earth and takes pictures.", "zh": "衛星，圍住地球轉、會影相嘅太空機器", "audio": "assets/2026-12-02/audio/w-satellite-5f39fb91.mp3"}, "glowed": {"say": "glohd", "def": "Shone with a warm light.", "zh": "發光、閃耀住溫暖嘅光", "audio": "assets/2026-12-02/audio/w-glowed-4f85e3ce.mp3"}, "fuji": {"say": "FOO-jee", "def": "The tallest mountain in Japan.", "zh": "富士山，日本最高嘅山", "audio": "assets/2026-12-02/audio/w-fuji-9227f42f.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

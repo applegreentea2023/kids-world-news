@@ -1,270 +1,249 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "SCMP, ESA, Science News Explores, Good News Network, BBC",
+ "credits": "RTHK, NASA, Science News Explores, Good News Network",
  "stories": [
   {
-   "headline": "Cruise Ships Are Back in Hong Kong!",
-   "emoji": "🚢",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery",
-   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/ff54e693-6703-4896-b9ac-a099478cf61d_27c8602b.jpg?itok=q09zdxM0&v=1796099822",
-   "image_query": "cruise ship Hong Kong",
+   "headline": "Chinese Food Joins a World Treasure List!",
+   "emoji": "🍜",
+   "place": "China",
+   "flag": "🇨🇳",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1879930-20261201.htm",
+   "image_query": "chinese food noodles",
    "body": [
-    "Big cruise ships are coming back to Hong Kong!",
-    "In nine months, more than 210,000 passengers sailed in on ships. That is 50 per cent more than last year.",
-    "The ships stop at Ocean Terminal by the sea.",
-    "It is an exciting day when a big ship visits. Some ships are as long as three school playgrounds!"
+    "Chinese food is now on a special world list.",
+    "UNESCO picked it as a great treasure of culture.",
+    "This group protects special things from around the world.",
+    "Chinese people make food with care and love.",
+    "People everywhere enjoy eating it!"
    ],
    "glossary": {
-    "cruise": {
-     "say": "krooz",
-     "def": "A fun trip on a big ship. You can sleep, eat and play on it.",
-     "zh": "郵輪旅遊"
+    "UNESCO": {
+     "say": "yoo-NES-koh",
+     "def": "A group that picks special things to protect. It keeps world treasures safe.",
+     "zh": "聯合國教科文組織，專門揀同保護世界各地珍貴文化嘅組織"
     },
-    "passengers": {
-     "say": "PAS-in-jers",
-     "def": "People who ride on a ship, bus or plane.",
-     "zh": "乘客"
-    },
-    "Ocean Terminal": {
-     "say": "OH-shun TER-min-ul",
-     "def": "A big place by the sea in Hong Kong where ships stop.",
-     "zh": "海運碼頭（尖沙咀）"
-    },
-    "Hong Kong": {
-     "say": "hong kong",
-     "def": "Our home city by the sea in southern China.",
-     "zh": "香港"
-    }
-   },
-   "fun_fact": "In 2026, more than 100 cruise ships will visit Hong Kong. That is about 15 per cent more than last year!",
-   "image": "assets/2026-12-01/1-cruise-ships-are-back-in-hong-kong.jpg"
-  },
-  {
-   "headline": "A Spaceship Made a Giant Crater!",
-   "emoji": "🪐",
-   "place": "Space",
-   "flag": "🪐",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
-   "image_query": "Dimorphos asteroid crater",
-   "body": [
-    "A spaceship bumped an asteroid in space. Now we can see the big crater it made!",
-    "The crater is as big as a sports stadium.",
-    "In 2022, NASA's DART spaceship hit the small asteroid called Dimorphos.",
-    "This year, ESA's Hera spaceship went to look at it. The bump changed how the asteroid moves.",
-    "This helps us learn how to keep Earth safe from space rocks."
-   ],
-   "glossary": {
-    "asteroid": {
-     "say": "AS-ter-oid",
-     "def": "A rock that flies around in space.",
-     "zh": "小行星"
-    },
-    "crater": {
-     "say": "KRAY-ter",
-     "def": "A big bowl-shaped hole in the ground.",
-     "zh": "撞擊坑"
-    },
-    "stadium": {
-     "say": "STAY-dee-um",
-     "def": "A big building where people watch sports, like football.",
-     "zh": "體育場"
-    },
-    "DART": {
-     "say": "dart",
-     "def": "The NASA spaceship that bumped into the asteroid.",
-     "zh": "DART（美國太空船）"
-    },
-    "ESA": {
-     "say": "ee-ess-ay",
-     "def": "The space agency of Europe. It sent the Hera spaceship.",
-     "zh": "歐洲太空總署"
-    }
-   },
-   "fun_fact": "The DART bump made the asteroid's trip around its friend 33 minutes faster. That is time for a whole cartoon!",
-   "image": "assets/2026-12-01/2-a-spaceship-made-a-giant-crater.jpg"
-  },
-  {
-   "headline": "Bugs Once Had 24 Legs!",
-   "emoji": "🐛",
-   "place": "United States",
-   "flag": "🇺🇸",
-   "article_url": "https://www.snexplores.org/article/insects-had-24-legs",
-   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/082526_ED_insectfossil_main.jpg?w=800",
-   "image_query": "ancient insect fossil",
-   "body": [
-    "Bugs did not always have six legs!",
-    "A very old fossil from Texas has 24 legs. It is 324 million years old. That is older than any dinosaur!",
-    "Scientists kept it in a drawer for years. They thought it was a shrimp.",
-    "Now they know it is an old, old cousin of today's bugs."
-   ],
-   "glossary": {
-    "fossil": {
-     "say": "FOS-il",
-     "def": "The hard shape of an animal from long ago, pressed into rock.",
-     "zh": "化石"
-    },
-    "Texas": {
-     "say": "TEK-sus",
-     "def": "A big state in the United States of America.",
-     "zh": "德州（美國）"
-    },
-    "million": {
-     "say": "MIL-yun",
-     "def": "A very big number. One million is one thousand thousands.",
-     "zh": "一百萬"
-    },
-    "shrimp": {
-     "say": "shrimp",
-     "def": "A small sea animal with many little legs.",
-     "zh": "蝦"
-    },
-    "scientist": {
-     "say": "SY-en-tist",
-     "def": "A person who studies the world and asks questions.",
-     "zh": "科學家"
-    }
-   },
-   "fun_fact": "The ancient insect's name mixes a Navajo word for 'bug' with a Latin word that means 'coming before'.",
-   "image": "assets/2026-12-01/3-bugs-once-had-24-legs.jpg"
-  },
-  {
-   "headline": "Treasure from a Very Old Tomb!",
-   "emoji": "🏺",
-   "place": "Mongolia",
-   "flag": "🇲🇳",
-   "article_url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea-1024x683.jpg",
-   "image_query": "Silk Road ancient treasure",
-   "body": [
-    "In Mongolia, diggers found a very old tomb. A tomb is a room under the ground for an important person.",
-    "It held 413 treasures! There was a glass cup all the way from Rome.",
-    "Rome is a city in Italy, very far away.",
-    "Long ago, traders carried goods along the Silk Road. The Silk Road is a very old trading path.",
-    "Now museums share the treasure with everyone."
-   ],
-   "glossary": {
-    "Mongolia": {
-     "say": "mong-GOH-lee-ah",
-     "def": "A country in Asia with big open lands.",
-     "zh": "蒙古"
-    },
-    "tomb": {
-     "say": "toom",
-     "def": "A special room under the ground for an important person.",
-     "zh": "陵墓"
+    "culture": {
+     "say": "KUL-chur",
+     "def": "The food, art, and ways of a group of people.",
+     "zh": "文化，一個民族嘅飲食、藝術同生活方式"
     },
     "treasure": {
-     "say": "TREZH-er",
-     "def": "Very special and valuable things, like gold and jewels.",
-     "zh": "寶藏"
+     "say": "TREH-zur",
+     "def": "Something very special and precious.",
+     "zh": "寶藏，好珍貴、好特別嘅嘢"
     },
-    "Rome": {
-     "say": "rohm",
-     "def": "A very famous, very old city in Italy.",
-     "zh": "羅馬"
-    },
-    "Silk Road": {
-     "say": "silk rohd",
-     "def": "A very old road for trade that joined Asia and Europe.",
-     "zh": "絲綢之路"
+    "protects": {
+     "say": "proh-TEKTS",
+     "def": "Keeps something safe from harm.",
+     "zh": "保護，令一樣嘢安全"
     }
    },
-   "fun_fact": "The tomb is very big. It is nearly 240 feet long, which is about as long as a whole football pitch!",
-   "image": "assets/2026-12-01/4-treasure-from-a-very-old-tomb.jpg"
+   "fun_fact": "Chinese food is called a 'living expression of culture.'",
+   "image": "assets/2026-12-02/1-chinese-food-joins-a-world-treasure-list.jpg"
   },
   {
-   "headline": "Time for Advent Calendars!",
-   "emoji": "🎄",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/cqvg2dg1j4n8o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/724/cpsprodpb/6b86/live/7fa486e0-e807-11f1-95bb-3f37d3e026b0.jpg",
-   "image_query": "advent calendar",
+   "headline": "Tiny World Wins a Big Photo Prize!",
+   "emoji": "🔬",
+   "place": "Earth",
+   "flag": "🌍",
+   "article_url": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
+   "image_query": "microscope ink droplets macro",
    "body": [
-    "December is here! It is time for Advent calendars.",
-    "An Advent calendar counts the days until Christmas. Every day, you open one little door.",
-    "Inside, there is a treat. It might be chocolate, a toy or a picture.",
-    "Advent means 'coming'. It is the special time of waiting before Christmas Day.",
-    "Some people light a candle for each week of waiting."
+    "Invisible worlds won a big photo prize.",
+    "A microscope lets us see them.",
+    "One winning photo shows ink drops frozen in the air.",
+    "Another shows a tiny jumping spider covered in pollen.",
+    "A photographer in Germany took the top picture."
    ],
    "glossary": {
-    "Advent": {
-     "say": "AD-vent",
-     "def": "The special weeks before Christmas. The name means 'coming'.",
-     "zh": "將臨期（聖誕前嘅日子）"
+    "microscope": {
+     "say": "MY-kroh-skohp",
+     "def": "A tool that makes tiny things look big.",
+     "zh": "顯微鏡，用嚟放大細小嘢俾人睇"
     },
-    "calendar": {
-     "say": "KAL-en-der",
-     "def": "A thing that shows the days of the year, month by month.",
-     "zh": "日曆"
+    "invisible": {
+     "say": "in-VIZ-ih-bul",
+     "def": "Too small or hidden to see with your eyes.",
+     "zh": "睇唔到嘅、隱形嘅"
     },
-    "Christmas": {
-     "say": "KRIS-mus",
-     "def": "A happy holiday in December when people give presents.",
-     "zh": "聖誕節"
+    "pollen": {
+     "say": "POL-en",
+     "def": "Fine yellow dust that flowers make.",
+     "zh": "花粉，花整出嚟嘅黃色幼粉"
     },
-    "chocolate": {
-     "say": "CHOK-let",
-     "def": "A sweet, brown treat made from cocoa beans.",
-     "zh": "朱古力"
-    },
-    "candle": {
-     "say": "KAN-dul",
-     "def": "A stick of wax with a flame that gives light.",
-     "zh": "蠟燭"
+    "Germany": {
+     "say": "JUR-muh-nee",
+     "def": "A country in Europe.",
+     "zh": "德國，一個歐洲國家"
     }
    },
-   "fun_fact": "Advent starts on the Sunday nearest to 30 November, which is four weekends before Christmas. This year it began on 29 November!",
-   "image": "assets/2026-12-01/5-time-for-advent-calendars.jpg"
+   "fun_fact": "The winner built a special printer that moves the paper instead of the ink.",
+   "image": "assets/2026-12-02/2-tiny-world-wins-a-big-photo-prize.jpg"
   },
   {
-   "headline": "Twin Boys Beat Wildfires!",
-   "emoji": "🧯",
+   "headline": "Hubble Spots a Sea of Stars!",
+   "emoji": "🔭",
+   "place": "Space",
+   "flag": "🪐",
+   "article_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "image_query": "hubble stars galaxy rainbow",
+   "body": [
+    "A space telescope called Hubble took a wonderful picture.",
+    "It shows many stars in space.",
+    "The stars shine in red, blue, orange, and white.",
+    "They look like a rainbow sea.",
+    "Many stars sit in the middle of our galaxy.",
+    "Hubble flies high above the Earth."
+   ],
+   "glossary": {
+    "Hubble": {
+     "say": "HUB-ul",
+     "def": "A big telescope that flies in space and takes pictures of stars.",
+     "zh": "哈勃太空望遠鏡，喺太空影星體嘅巨型望遠鏡"
+    },
+    "telescope": {
+     "say": "TEH-leh-skohp",
+     "def": "A tube with lenses that makes far things look close.",
+     "zh": "望遠鏡，用嚟睇遠嘢嘅儀器"
+    },
+    "galaxy": {
+     "say": "GAL-ak-see",
+     "def": "A huge group of stars in space.",
+     "zh": "星系，太空入面一大群恆星"
+    },
+    "rainbow": {
+     "say": "RAYN-boh",
+     "def": "An arch of many colors that can appear in the sky.",
+     "zh": "彩虹，天空出現嘅七彩拱形"
+    }
+   },
+   "fun_fact": "This picture will help NASA plan for a new telescope called Roman.",
+   "image": "assets/placeholder.svg"
+  },
+  {
+   "headline": "A One-in-a-Million Yellow Fish!",
+   "emoji": "🐟",
    "place": "United States",
    "flag": "🇺🇸",
-   "article_url": "https://www.snexplores.org/article/hydrogels-stop-wildfire-reigniting-jic",
-   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/1440_Jack-and-Henry_feat.png?w=780",
-   "image_query": "teenager science experiment",
+   "article_url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+   "image_query": "yellow fish burbot",
    "body": [
-    "Jack and Henry are 14-year-old twins. They have a clever idea to stop wildfires.",
-    "Wildfires are big fires in the country that are hard to stop.",
-    "The boys spray a special gel on burnt ground. The gel holds water like a sponge.",
-    "Fire that is sprayed with gel stays out much longer than fire sprayed with water.",
-    "This could help keep people and forests safe!"
+    "A very rare yellow fish was caught in a big lake.",
+    "It is called a burbot.",
+    "Burbot fish are usually brown or green.",
+    "This one has bright yellow skin.",
+    "Scientists say the change is one in a million.",
+    "It may help us learn about fish."
    ],
    "glossary": {
-    "twins": {
-     "say": "twinz",
-     "def": "Two babies born at the same time from the same mum.",
-     "zh": "孖生兄弟"
+    "burbot": {
+     "say": "BUR-bot",
+     "def": "A fish that lives in big cold lakes. It is usually brown.",
+     "zh": "江鱈魚，一種住喺大凍湖、通常係啡色嘅魚"
     },
-    "wildfires": {
-     "say": "WILD-fy-ers",
-     "def": "Big fires that burn trees and grass outdoors.",
-     "zh": "山火（野火）"
+    "rare": {
+     "say": "rair",
+     "def": "Not common. You do not see it often.",
+     "zh": "罕有，好少見到"
     },
-    "gel": {
-     "say": "jel",
-     "def": "A thick, soft material, like jelly.",
-     "zh": "凝膠"
+    "lake": {
+     "say": "layk",
+     "def": "A big area of water with land all around it.",
+     "zh": "湖，四面俾陸地圍住嘅大片水"
     },
-    "sponge": {
-     "say": "spunje",
-     "def": "A soft thing that soaks up water.",
-     "zh": "海綿"
-    },
-    "spray": {
-     "say": "spray",
-     "def": "To push out liquid in tiny drops.",
-     "zh": "噴灑"
+    "skin": {
+     "say": "skin",
+     "def": "The outside covering of an animal's body.",
+     "zh": "皮膚，動物身體外面嘅一層"
     }
    },
-   "fun_fact": "Their super-soaking gel is the same stuff used in baby diapers! On hot charcoal, it stopped the fire from coming back about 10 times longer than water.",
-   "image": "assets/2026-12-01/6-twin-boys-beat-wildfires.jpg"
+   "fun_fact": "Its meat tastes a little bit like lobster.",
+   "image": "assets/2026-12-02/4-a-one-in-a-million-yellow-fish.jpg"
+  },
+  {
+   "headline": "Cabbies Give Kids a Lights Tour!",
+   "emoji": "🚕",
+   "place": "United Kingdom",
+   "flag": "🇬🇧",
+   "article_url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+   "image_query": "london black cab christmas lights",
+   "body": [
+    "Taxi drivers in London gave sick children a special ride.",
+    "The drivers volunteered for a kind job.",
+    "They turned their cabs into festive sleighs.",
+    "They took the children to see bright Christmas lights.",
+    "The children smiled a lot."
+   ],
+   "glossary": {
+    "taxi": {
+     "say": "TAK-see",
+     "def": "A car you pay to ride in.",
+     "zh": "的士，俾錢搭嘅車"
+    },
+    "volunteered": {
+     "say": "vol-un-TEERD",
+     "def": "Did a job for free, to help others.",
+     "zh": "自願做，唔收錢去幫人"
+    },
+    "festive": {
+     "say": "FES-tiv",
+     "def": "Full of joy, like a holiday or party.",
+     "zh": "節日嘅、喜慶嘅"
+    },
+    "sleigh": {
+     "say": "slay",
+     "def": "A sled that slides on snow, pulled by animals.",
+     "zh": "雪橇，喺雪上滑行嘅車"
+    }
+   },
+   "fun_fact": "Each of the 28 drivers gave their cab to one family for the evening.",
+   "image": "assets/2026-12-02/5-cabbies-give-kids-a-lights-tour.jpg"
+  },
+  {
+   "headline": "Snow Meets Fall Colors in Japan!",
+   "emoji": "⛄",
+   "place": "Japan",
+   "flag": "🇯🇵",
+   "article_url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+   "image_query": "mount fuji snow autumn",
+   "body": [
+    "Snow fell on the tall mountains of Japan.",
+    "Below, the trees still glowed red and gold.",
+    "Mount Fuji got a white snow cap.",
+    "A satellite in space took the picture.",
+    "Autumn and winter met on the same day."
+   ],
+   "glossary": {
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "A country in Asia.",
+     "zh": "日本，一個亞洲國家"
+    },
+    "mountains": {
+     "say": "MOUN-tinz",
+     "def": "Very tall hills of rock.",
+     "zh": "山，好高嘅大石山"
+    },
+    "satellite": {
+     "say": "SAT-uh-lyte",
+     "def": "A machine that circles the Earth and takes pictures.",
+     "zh": "衛星，圍住地球轉、會影相嘅太空機器"
+    },
+    "glowed": {
+     "say": "glohd",
+     "def": "Shone with a warm light.",
+     "zh": "發光、閃耀住溫暖嘅光"
+    },
+    "Fuji": {
+     "say": "FOO-jee",
+     "def": "The tallest mountain in Japan.",
+     "zh": "富士山，日本最高嘅山"
+    }
+   },
+   "fun_fact": "This year, Mount Fuji got its first snow about four weeks later than usual.",
+   "image": "assets/2026-12-02/6-snow-meets-fall-colors-in-japan.jpg"
   }
  ]
 }
