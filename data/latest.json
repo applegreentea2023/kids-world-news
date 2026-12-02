@@ -88,7 +88,7 @@
    "place": "Space",
    "flag": "🪐",
    "article_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-   "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+   "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=1600",
    "image_query": "hubble stars galaxy rainbow",
    "body": [
     "A space telescope called Hubble took a wonderful picture.",
@@ -121,7 +121,7 @@
     }
    },
    "fun_fact": "This picture will help NASA plan for a new telescope called Roman.",
-   "image": "assets/placeholder.svg"
+   "image": "assets/2026-12-02/3-hubble-spots-a-sea-of-stars.jpg"
   },
   {
    "headline": "A One-in-a-Million Yellow Fish!",
