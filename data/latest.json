@@ -1,250 +1,258 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, NASA, Science News Explores, Good News Network",
+ "credits": "CNA, SCMP, BBC, ESA, Smithsonian, Good News Network",
  "stories": [
   {
-   "headline": "Chinese Food Joins a World Treasure List!",
-   "emoji": "🍜",
-   "place": "China",
-   "flag": "🇨🇳",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1879930-20261201.htm",
-   "image_query": "chinese food noodles",
-   "body": [
-    "Chinese food is now on a special world list.",
-    "UNESCO picked it as a great treasure of culture.",
-    "This group protects special things from around the world.",
-    "Chinese people make food with care and love.",
-    "People everywhere enjoy eating it!"
-   ],
-   "glossary": {
-    "UNESCO": {
-     "say": "yoo-NES-koh",
-     "def": "A group that picks special things to protect. It keeps world treasures safe.",
-     "zh": "聯合國教科文組織，專門揀同保護世界各地珍貴文化嘅組織"
-    },
-    "culture": {
-     "say": "KUL-chur",
-     "def": "The food, art, and ways of a group of people.",
-     "zh": "文化，一個民族嘅飲食、藝術同生活方式"
-    },
-    "treasure": {
-     "say": "TREH-zur",
-     "def": "Something very special and precious.",
-     "zh": "寶藏，好珍貴、好特別嘅嘢"
-    },
-    "protects": {
-     "say": "proh-TEKTS",
-     "def": "Keeps something safe from harm.",
-     "zh": "保護，令一樣嘢安全"
-    }
-   },
-   "fun_fact": "Chinese food is called a 'living expression of culture.'",
-   "image": "assets/2026-12-02/1-chinese-food-joins-a-world-treasure-list.jpg"
-  },
-  {
-   "headline": "Tiny World Wins a Big Photo Prize!",
-   "emoji": "🔬",
-   "place": "Earth",
-   "flag": "🌍",
-   "article_url": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-   "image_query": "microscope ink droplets macro",
-   "body": [
-    "Invisible worlds won a big photo prize.",
-    "A microscope lets us see them.",
-    "One winning photo shows ink drops frozen in the air.",
-    "Another shows a tiny jumping spider covered in pollen.",
-    "A photographer in Germany took the top picture."
-   ],
-   "glossary": {
-    "microscope": {
-     "say": "MY-kroh-skohp",
-     "def": "A tool that makes tiny things look big.",
-     "zh": "顯微鏡，用嚟放大細小嘢俾人睇"
-    },
-    "invisible": {
-     "say": "in-VIZ-ih-bul",
-     "def": "Too small or hidden to see with your eyes.",
-     "zh": "睇唔到嘅、隱形嘅"
-    },
-    "pollen": {
-     "say": "POL-en",
-     "def": "Fine yellow dust that flowers make.",
-     "zh": "花粉，花整出嚟嘅黃色幼粉"
-    },
-    "Germany": {
-     "say": "JUR-muh-nee",
-     "def": "A country in Europe.",
-     "zh": "德國，一個歐洲國家"
-    }
-   },
-   "fun_fact": "The winner built a special printer that moves the paper instead of the ink.",
-   "image": "assets/2026-12-02/2-tiny-world-wins-a-big-photo-prize.jpg"
-  },
-  {
-   "headline": "Hubble Spots a Sea of Stars!",
-   "emoji": "🔭",
-   "place": "Space",
-   "flag": "🪐",
-   "article_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-   "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=1600",
-   "image_query": "hubble stars galaxy rainbow",
-   "body": [
-    "A space telescope called Hubble took a wonderful picture.",
-    "It shows many stars in space.",
-    "The stars shine in red, blue, orange, and white.",
-    "They look like a rainbow sea.",
-    "Many stars sit in the middle of our galaxy.",
-    "Hubble flies high above the Earth."
-   ],
-   "glossary": {
-    "Hubble": {
-     "say": "HUB-ul",
-     "def": "A big telescope that flies in space and takes pictures of stars.",
-     "zh": "哈勃太空望遠鏡，喺太空影星體嘅巨型望遠鏡"
-    },
-    "telescope": {
-     "say": "TEH-leh-skohp",
-     "def": "A tube with lenses that makes far things look close.",
-     "zh": "望遠鏡，用嚟睇遠嘢嘅儀器"
-    },
-    "galaxy": {
-     "say": "GAL-ak-see",
-     "def": "A huge group of stars in space.",
-     "zh": "星系，太空入面一大群恆星"
-    },
-    "rainbow": {
-     "say": "RAYN-boh",
-     "def": "An arch of many colors that can appear in the sky.",
-     "zh": "彩虹，天空出現嘅七彩拱形"
-    }
-   },
-   "fun_fact": "This picture will help NASA plan for a new telescope called Roman.",
-   "image": "assets/2026-12-02/3-hubble-spots-a-sea-of-stars.jpg"
-  },
-  {
-   "headline": "A One-in-a-Million Yellow Fish!",
-   "emoji": "🐟",
-   "place": "United States",
+   "headline": "A Very Big Camel with Big Teeth!",
+   "emoji": "🐫",
+   "place": "North America",
    "flag": "🇺🇸",
-   "article_url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
-   "image_query": "yellow fish burbot",
+   "article_url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+   "image_query": "prehistoric camel illustration",
    "body": [
-    "A very rare yellow fish was caught in a big lake.",
-    "It is called a burbot.",
-    "Burbot fish are usually brown or green.",
-    "This one has bright yellow skin.",
-    "Scientists say the change is one in a million.",
-    "It may help us learn about fish."
+    "A giant camel once walked in North America.",
+    "It was ten feet tall — taller than a door!",
+    "It had long teeth like fangs and a neck like a giraffe.",
+    "But it did not drink blood. It ate plants.",
+    "Only male camels had the fang teeth."
    ],
    "glossary": {
-    "burbot": {
-     "say": "BUR-bot",
-     "def": "A fish that lives in big cold lakes. It is usually brown.",
-     "zh": "江鱈魚，一種住喺大凍湖、通常係啡色嘅魚"
+    "camel": {
+     "say": "KAM-ul",
+     "def": "A big animal with a hump that lives in hot, dry places.",
+     "zh": "駱駝"
     },
-    "rare": {
-     "say": "rair",
-     "def": "Not common. You do not see it often.",
-     "zh": "罕有，好少見到"
+    "North America": {
+     "say": "nor-THuh-MER-i-kuh",
+     "def": "A big part of the world with countries like the USA.",
+     "zh": "北美洲"
     },
-    "lake": {
-     "say": "layk",
-     "def": "A big area of water with land all around it.",
-     "zh": "湖，四面俾陸地圍住嘅大片水"
+    "fangs": {
+     "say": "FANGZ",
+     "def": "Very long, sharp teeth.",
+     "zh": "尖牙"
     },
-    "skin": {
-     "say": "skin",
-     "def": "The outside covering of an animal's body.",
-     "zh": "皮膚，動物身體外面嘅一層"
+    "male": {
+     "say": "MAYL",
+     "def": "A boy animal or person.",
+     "zh": "雄性"
     }
    },
-   "fun_fact": "Its meat tastes a little bit like lobster.",
-   "image": "assets/2026-12-02/4-a-one-in-a-million-yellow-fish.jpg"
+   "fun_fact": "Camels first came from North America millions of years ago!",
+   "image": "assets/2026-12-03/1-a-very-big-camel-with-big-teeth.jpg"
   },
   {
-   "headline": "Cabbies Give Kids a Lights Tour!",
-   "emoji": "🚕",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-   "image_query": "london black cab christmas lights",
+   "headline": "Fifty Thousand New Trees for Texas!",
+   "emoji": "🌳",
+   "place": "Texas, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+   "image_query": "bald cypress trees river",
    "body": [
-    "Taxi drivers in London gave sick children a special ride.",
-    "The drivers volunteered for a kind job.",
-    "They turned their cabs into festive sleighs.",
-    "They took the children to see bright Christmas lights.",
-    "The children smiled a lot."
+    "Fifty thousand new trees are coming to Texas, USA!",
+    "Volunteers collected 850,000 seeds to grow them.",
+    "The trees are called bald cypress.",
+    "Floods once washed the riverbank bare.",
+    "Now people plant little trees to bring it back to life.",
+    "Birds and fish will love their new forest."
    ],
    "glossary": {
-    "taxi": {
-     "say": "TAK-see",
-     "def": "A car you pay to ride in.",
-     "zh": "的士，俾錢搭嘅車"
+    "Texas": {
+     "say": "TEK-sus",
+     "def": "A big state in the USA.",
+     "zh": "德克薩斯州"
     },
-    "volunteered": {
-     "say": "vol-un-TEERD",
-     "def": "Did a job for free, to help others.",
-     "zh": "自願做，唔收錢去幫人"
+    "volunteers": {
+     "say": "vol-un-TEERZ",
+     "def": "People who help without being paid.",
+     "zh": "義工"
     },
-    "festive": {
-     "say": "FES-tiv",
-     "def": "Full of joy, like a holiday or party.",
-     "zh": "節日嘅、喜慶嘅"
+    "seeds": {
+     "say": "SEEDZ",
+     "def": "Little things that grow into new plants.",
+     "zh": "種子"
     },
-    "sleigh": {
-     "say": "slay",
-     "def": "A sled that slides on snow, pulled by animals.",
-     "zh": "雪橇，喺雪上滑行嘅車"
+    "bald cypress": {
+     "say": "BOLD SY-press",
+     "def": "A big tree that loves wet ground and turns orange in autumn.",
+     "zh": "落羽杉"
     }
    },
-   "fun_fact": "Each of the 28 drivers gave their cab to one family for the evening.",
-   "image": "assets/2026-12-02/5-cabbies-give-kids-a-lights-tour.jpg"
+   "fun_fact": "Bald cypress trees can live for hundreds of years!",
+   "image": "assets/2026-12-03/2-fifty-thousand-new-trees-for-texas.jpg"
   },
   {
-   "headline": "Snow Meets Fall Colors in Japan!",
-   "emoji": "⛄",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "image_query": "mount fuji snow autumn",
+   "headline": "Machines That Catch Ocean Plastic!",
+   "emoji": "🌊",
+   "place": "Mumbai, India",
+   "flag": "🇮🇳",
+   "article_url": "https://www.channelnewsasia.com/asia/mumbai-fight-plastic-pollution-plans-waste-interceptors-6601656",
+   "image_query": "floating waste interceptor plastic ocean",
    "body": [
-    "Snow fell on the tall mountains of Japan.",
-    "Below, the trees still glowed red and gold.",
-    "Mount Fuji got a white snow cap.",
-    "A satellite in space took the picture.",
-    "Autumn and winter met on the same day."
+    "Big machines now catch plastic in Mumbai, India.",
+    "They float on the water like friendly gates.",
+    "Two machines took out 120 tonnes of trash.",
+    "That is as heavy as twenty elephants!",
+    "The city will add nine more machines.",
+    "The plan is to stop plastic from reaching the sea."
    ],
    "glossary": {
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "A country in Asia.",
-     "zh": "日本，一個亞洲國家"
+    "Mumbai": {
+     "say": "mum-BYE",
+     "def": "A very big city in India.",
+     "zh": "孟買"
     },
-    "mountains": {
-     "say": "MOUN-tinz",
-     "def": "Very tall hills of rock.",
-     "zh": "山，好高嘅大石山"
+    "India": {
+     "say": "IN-dee-uh",
+     "def": "A big country in Asia.",
+     "zh": "印度"
     },
-    "satellite": {
-     "say": "SAT-uh-lyte",
-     "def": "A machine that circles the Earth and takes pictures.",
-     "zh": "衛星，圍住地球轉、會影相嘅太空機器"
+    "plastic": {
+     "say": "PLAS-tik",
+     "def": "A light material used for bottles and bags.",
+     "zh": "塑膠"
     },
-    "glowed": {
-     "say": "glohd",
-     "def": "Shone with a warm light.",
-     "zh": "發光、閃耀住溫暖嘅光"
-    },
-    "Fuji": {
-     "say": "FOO-jee",
-     "def": "The tallest mountain in Japan.",
-     "zh": "富士山，日本最高嘅山"
+    "tonnes": {
+     "say": "TUHNZ",
+     "def": "A weight. One tonne is as heavy as a small car.",
+     "zh": "噸"
     }
    },
-   "fun_fact": "This year, Mount Fuji got its first snow about four weeks later than usual.",
-   "image": "assets/2026-12-02/6-snow-meets-fall-colors-in-japan.jpg"
+   "fun_fact": "About 5,000 tonnes of plastic flow from Mumbai into the sea each year.",
+   "image": "assets/2026-12-03/3-machines-that-catch-ocean-plastic.jpg"
+  },
+  {
+   "headline": "A Spaceship Reaches Mercury!",
+   "emoji": "🪐",
+   "place": "Mercury (space)",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+   "image_query": "BepiColombo Mercury spacecraft",
+   "body": [
+    "A spaceship called BepiColombo reached Mercury!",
+    "It flew for eight years to get there.",
+    "Mercury is the smallest planet in the sky.",
+    "The ship will circle the planet and take photos.",
+    "Two small explorers will separate in December."
+   ],
+   "glossary": {
+    "BepiColombo": {
+     "say": "BEP-ee-koh-LOM-boh",
+     "def": "The name of a spaceship that went to Mercury.",
+     "zh": "比皮科倫坡號"
+    },
+    "Mercury": {
+     "say": "MER-kyuh-ree",
+     "def": "The smallest planet, the one closest to the Sun.",
+     "zh": "水星"
+    },
+    "spaceship": {
+     "say": "SPAYS-ship",
+     "def": "A machine that flies into space.",
+     "zh": "太空船"
+    },
+    "planet": {
+     "say": "PLAN-it",
+     "def": "A big ball that goes around the Sun.",
+     "zh": "行星"
+    },
+    "separate": {
+     "say": "SEP-er-ate",
+     "def": "To split into two parts.",
+     "zh": "分開"
+    }
+   },
+   "fun_fact": "BepiColombo used nine flybys of other planets to slow down on its way!",
+   "image": "assets/2026-12-03/4-a-spaceship-reaches-mercury.jpg"
+  },
+  {
+   "headline": "Stars to See in December!",
+   "emoji": "⭐",
+   "place": "The night sky",
+   "flag": "🌙",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cq23jekxp7jgo",
+   "image_query": "stargazing telescope night sky",
+   "body": [
+    "December has amazing sights in the night sky!",
+    "You can see planets with your own eyes.",
+    "Mars, Jupiter, and Venus shine near the Moon.",
+    "On 13 December, shooting stars will zoom by.",
+    "On Christmas Eve, a supermoon will glow extra big!"
+   ],
+   "glossary": {
+    "planets": {
+     "say": "PLAN-its",
+     "def": "Big balls that go around the Sun.",
+     "zh": "行星"
+    },
+    "Mars": {
+     "say": "MARZ",
+     "def": "The red planet.",
+     "zh": "火星"
+    },
+    "Jupiter": {
+     "say": "JOO-pih-ter",
+     "def": "The biggest planet.",
+     "zh": "木星"
+    },
+    "Venus": {
+     "say": "VEE-nus",
+     "def": "The brightest planet, like a bright star.",
+     "zh": "金星"
+    },
+    "shooting stars": {
+     "say": "SHOO-ting STARZ",
+     "def": "Fast streaks of light in the night sky.",
+     "zh": "流星"
+    },
+    "supermoon": {
+     "say": "SOO-per-moon",
+     "def": "A full Moon that looks bigger and brighter.",
+     "zh": "超級月亮"
+    }
+   },
+   "fun_fact": "The Geminid shower is the strongest meteor shower of the year!",
+   "image": "assets/2026-12-03/5-stars-to-see-in-december.jpg"
+  },
+  {
+   "headline": "Hong Kong's Hottest December Day!",
+   "emoji": "🌡️",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record",
+   "image_query": "Hong Kong sunny day skyline",
+   "body": [
+    "Hong Kong just had its hottest December day ever!",
+    "It was 28.9 degrees — as warm as summer!",
+    "December is usually cool, so this is a record.",
+    "People took off their jackets and enjoyed the sun."
+   ],
+   "glossary": {
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "The city where we live!",
+     "zh": "香港"
+    },
+    "December": {
+     "say": "dee-SEM-ber",
+     "def": "The last month of the year.",
+     "zh": "十二月"
+    },
+    "degrees": {
+     "say": "duh-GREEZ",
+     "def": "How we measure how hot or cold it is.",
+     "zh": "度"
+    },
+    "record": {
+     "say": "REH-kord",
+     "def": "The best or biggest number ever.",
+     "zh": "紀錄"
+    }
+   },
+   "fun_fact": "This warm day comes after Hong Kong's warmest autumn ever recorded.",
+   "image": "assets/2026-12-03/6-hong-kong-s-hottest-december-day.jpg"
   }
  ]
 }
