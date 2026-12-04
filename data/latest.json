@@ -1,258 +1,272 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "CNA, SCMP, BBC, ESA, Smithsonian, Good News Network",
+ "credits": "SCMP, RTHK, BBC Newsround, ESA, Smithsonian",
  "stories": [
   {
-   "headline": "A Very Big Camel with Big Teeth!",
-   "emoji": "🐫",
-   "place": "North America",
-   "flag": "🇺🇸",
-   "article_url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
-   "image_query": "prehistoric camel illustration",
-   "body": [
-    "A giant camel once walked in North America.",
-    "It was ten feet tall — taller than a door!",
-    "It had long teeth like fangs and a neck like a giraffe.",
-    "But it did not drink blood. It ate plants.",
-    "Only male camels had the fang teeth."
-   ],
-   "glossary": {
-    "camel": {
-     "say": "KAM-ul",
-     "def": "A big animal with a hump that lives in hot, dry places.",
-     "zh": "駱駝"
-    },
-    "North America": {
-     "say": "nor-THuh-MER-i-kuh",
-     "def": "A big part of the world with countries like the USA.",
-     "zh": "北美洲"
-    },
-    "fangs": {
-     "say": "FANGZ",
-     "def": "Very long, sharp teeth.",
-     "zh": "尖牙"
-    },
-    "male": {
-     "say": "MAYL",
-     "def": "A boy animal or person.",
-     "zh": "雄性"
-    }
-   },
-   "fun_fact": "Camels first came from North America millions of years ago!",
-   "image": "assets/2026-12-03/1-a-very-big-camel-with-big-teeth.jpg"
-  },
-  {
-   "headline": "Fifty Thousand New Trees for Texas!",
-   "emoji": "🌳",
-   "place": "Texas, USA",
-   "flag": "🇺🇸",
-   "article_url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
-   "image_query": "bald cypress trees river",
-   "body": [
-    "Fifty thousand new trees are coming to Texas, USA!",
-    "Volunteers collected 850,000 seeds to grow them.",
-    "The trees are called bald cypress.",
-    "Floods once washed the riverbank bare.",
-    "Now people plant little trees to bring it back to life.",
-    "Birds and fish will love their new forest."
-   ],
-   "glossary": {
-    "Texas": {
-     "say": "TEK-sus",
-     "def": "A big state in the USA.",
-     "zh": "德克薩斯州"
-    },
-    "volunteers": {
-     "say": "vol-un-TEERZ",
-     "def": "People who help without being paid.",
-     "zh": "義工"
-    },
-    "seeds": {
-     "say": "SEEDZ",
-     "def": "Little things that grow into new plants.",
-     "zh": "種子"
-    },
-    "bald cypress": {
-     "say": "BOLD SY-press",
-     "def": "A big tree that loves wet ground and turns orange in autumn.",
-     "zh": "落羽杉"
-    }
-   },
-   "fun_fact": "Bald cypress trees can live for hundreds of years!",
-   "image": "assets/2026-12-03/2-fifty-thousand-new-trees-for-texas.jpg"
-  },
-  {
-   "headline": "Machines That Catch Ocean Plastic!",
-   "emoji": "🌊",
-   "place": "Mumbai, India",
-   "flag": "🇮🇳",
-   "article_url": "https://www.channelnewsasia.com/asia/mumbai-fight-plastic-pollution-plans-waste-interceptors-6601656",
-   "image_query": "floating waste interceptor plastic ocean",
-   "body": [
-    "Big machines now catch plastic in Mumbai, India.",
-    "They float on the water like friendly gates.",
-    "Two machines took out 120 tonnes of trash.",
-    "That is as heavy as twenty elephants!",
-    "The city will add nine more machines.",
-    "The plan is to stop plastic from reaching the sea."
-   ],
-   "glossary": {
-    "Mumbai": {
-     "say": "mum-BYE",
-     "def": "A very big city in India.",
-     "zh": "孟買"
-    },
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A big country in Asia.",
-     "zh": "印度"
-    },
-    "plastic": {
-     "say": "PLAS-tik",
-     "def": "A light material used for bottles and bags.",
-     "zh": "塑膠"
-    },
-    "tonnes": {
-     "say": "TUHNZ",
-     "def": "A weight. One tonne is as heavy as a small car.",
-     "zh": "噸"
-    }
-   },
-   "fun_fact": "About 5,000 tonnes of plastic flow from Mumbai into the sea each year.",
-   "image": "assets/2026-12-03/3-machines-that-catch-ocean-plastic.jpg"
-  },
-  {
-   "headline": "A Spaceship Reaches Mercury!",
-   "emoji": "🪐",
-   "place": "Mercury (space)",
-   "flag": "🪐",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
-   "image_query": "BepiColombo Mercury spacecraft",
-   "body": [
-    "A spaceship called BepiColombo reached Mercury!",
-    "It flew for eight years to get there.",
-    "Mercury is the smallest planet in the sky.",
-    "The ship will circle the planet and take photos.",
-    "Two small explorers will separate in December."
-   ],
-   "glossary": {
-    "BepiColombo": {
-     "say": "BEP-ee-koh-LOM-boh",
-     "def": "The name of a spaceship that went to Mercury.",
-     "zh": "比皮科倫坡號"
-    },
-    "Mercury": {
-     "say": "MER-kyuh-ree",
-     "def": "The smallest planet, the one closest to the Sun.",
-     "zh": "水星"
-    },
-    "spaceship": {
-     "say": "SPAYS-ship",
-     "def": "A machine that flies into space.",
-     "zh": "太空船"
-    },
-    "planet": {
-     "say": "PLAN-it",
-     "def": "A big ball that goes around the Sun.",
-     "zh": "行星"
-    },
-    "separate": {
-     "say": "SEP-er-ate",
-     "def": "To split into two parts.",
-     "zh": "分開"
-    }
-   },
-   "fun_fact": "BepiColombo used nine flybys of other planets to slow down on its way!",
-   "image": "assets/2026-12-03/4-a-spaceship-reaches-mercury.jpg"
-  },
-  {
-   "headline": "Stars to See in December!",
-   "emoji": "⭐",
-   "place": "The night sky",
-   "flag": "🌙",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/cq23jekxp7jgo",
-   "image_query": "stargazing telescope night sky",
-   "body": [
-    "December has amazing sights in the night sky!",
-    "You can see planets with your own eyes.",
-    "Mars, Jupiter, and Venus shine near the Moon.",
-    "On 13 December, shooting stars will zoom by.",
-    "On Christmas Eve, a supermoon will glow extra big!"
-   ],
-   "glossary": {
-    "planets": {
-     "say": "PLAN-its",
-     "def": "Big balls that go around the Sun.",
-     "zh": "行星"
-    },
-    "Mars": {
-     "say": "MARZ",
-     "def": "The red planet.",
-     "zh": "火星"
-    },
-    "Jupiter": {
-     "say": "JOO-pih-ter",
-     "def": "The biggest planet.",
-     "zh": "木星"
-    },
-    "Venus": {
-     "say": "VEE-nus",
-     "def": "The brightest planet, like a bright star.",
-     "zh": "金星"
-    },
-    "shooting stars": {
-     "say": "SHOO-ting STARZ",
-     "def": "Fast streaks of light in the night sky.",
-     "zh": "流星"
-    },
-    "supermoon": {
-     "say": "SOO-per-moon",
-     "def": "A full Moon that looks bigger and brighter.",
-     "zh": "超級月亮"
-    }
-   },
-   "fun_fact": "The Geminid shower is the strongest meteor shower of the year!",
-   "image": "assets/2026-12-03/5-stars-to-see-in-december.jpg"
-  },
-  {
-   "headline": "Hong Kong's Hottest December Day!",
-   "emoji": "🌡️",
+   "headline": "Big Plane Flies to the Ice City!",
+   "emoji": "✈️",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record",
-   "image_query": "Hong Kong sunny day skyline",
+   "article_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
+   "image_query": "airplane flying sky",
    "body": [
-    "Hong Kong just had its hottest December day ever!",
-    "It was 28.9 degrees — as warm as summer!",
-    "December is usually cool, so this is a record.",
-    "People took off their jackets and enjoyed the sun."
+    "A big airplane will fly straight from Hong Kong to Harbin, China.",
+    "Harbin is called the ice city because it gets so cold.",
+    "In winter, people build huge, pretty ice sculptures there.",
+    "The new flight starts in January.",
+    "It runs four times every week!"
    ],
    "glossary": {
-    "Hong Kong": {
-     "say": "HONG KONG",
-     "def": "The city where we live!",
-     "zh": "香港"
+    "Harbin": {
+     "say": "HAR-bin",
+     "def": "A very cold city in China.",
+     "zh": "哈爾濱，中國一個好凍嘅城市"
     },
-    "December": {
-     "say": "dee-SEM-ber",
-     "def": "The last month of the year.",
-     "zh": "十二月"
+    "flight": {
+     "say": "FLY-t",
+     "def": "A trip through the air in an airplane.",
+     "zh": "航班，坐飛機嘅旅程"
     },
-    "degrees": {
-     "say": "duh-GREEZ",
-     "def": "How we measure how hot or cold it is.",
-     "zh": "度"
+    "straight": {
+     "say": "STRAYT",
+     "def": "Going the quickest way, without stopping first.",
+     "zh": "直達，中間不停站"
     },
-    "record": {
-     "say": "REH-kord",
-     "def": "The best or biggest number ever.",
-     "zh": "紀錄"
+    "sculptures": {
+     "say": "SKULP-churz",
+     "def": "Shapes or statues made by cutting and shaping things.",
+     "zh": "雕塑，整出嚟嘅形狀或雕像"
+    },
+    "January": {
+     "say": "JAN-yoo-air-ee",
+     "def": "The first month of the year. It comes in winter.",
+     "zh": "一月，一年入面第一個月份"
     }
    },
-   "fun_fact": "This warm day comes after Hong Kong's warmest autumn ever recorded.",
-   "image": "assets/2026-12-03/6-hong-kong-s-hottest-december-day.jpg"
+   "fun_fact": "Harbin is famous as China's 'ice city' because winter there is freezing cold.",
+   "image": "assets/2026-12-04/1-big-plane-flies-to-the-ice-city.jpg"
+  },
+  {
+   "headline": "Snow Leopard Count Rises!",
+   "emoji": "🐆",
+   "place": "High Mountains of Asia",
+   "flag": "🏔️",
+   "article_url": "https://www.scmp.com/week-asia/health-environment/article/3376725/why-higher-snow-leopard-count-does-not-mean-cats-are-safe",
+   "image_query": "snow leopard",
+   "body": [
+    "Scientists counted snow leopards this year.",
+    "There may be about seven thousand of these beautiful cats living in the high mountains.",
+    "The number went up, but good counting is why.",
+    "The cats are still in danger from people and changes.",
+    "We must protect them so they stay safe!"
+   ],
+   "glossary": {
+    "leopards": {
+     "say": "LEP-erdz",
+     "def": "Big wild cats with spots on their fur. Snow leopards live in cold, high mountains.",
+     "zh": "雪豹，有花斑嘅大型野生貓科動物"
+    },
+    "thousand": {
+     "say": "THOW-znd",
+     "def": "One thousand is ten hundreds. It is a big number.",
+     "zh": "一千"
+    },
+    "danger": {
+     "say": "DAYN-jer",
+     "def": "A place or time when something bad may happen.",
+     "zh": "危險"
+    },
+    "protect": {
+     "say": "pruh-TEKT",
+     "def": "To keep something safe from harm.",
+     "zh": "保護"
+    },
+    "mountains": {
+     "say": "MOUN-tnz",
+     "def": "Very tall hills that are hard to climb.",
+     "zh": "山脈，好高嘅山"
+    }
+   },
+   "fun_fact": "Snow leopards hide so well that scientists must use special ways to find and count them.",
+   "image": "assets/2026-12-04/2-snow-leopard-count-rises.jpg"
+  },
+  {
+   "headline": "Wood Is Going to Space!",
+   "emoji": "🪵",
+   "place": "Outer Space",
+   "flag": "🪐",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cm2d9z7wd14wo",
+   "image_query": "wood in space rocket",
+   "body": [
+    "Scientists sent wood to space!",
+    "The wood rides on a rocket.",
+    "It will stay outside the space station for six months.",
+    "Scientists want to see if wood can build satellites.",
+    "Wood is lighter and safer to use. Cool, right?"
+   ],
+   "glossary": {
+    "scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study how things work and learn new things.",
+     "zh": "科學家"
+    },
+    "space station": {
+     "say": "SPAYS STAY-shun",
+     "def": "A big home in the sky where astronauts live and work.",
+     "zh": "太空站，太空人住同工作嘅地方"
+    },
+    "satellites": {
+     "say": "SAT-uh-lytz",
+     "def": "Machines that circle Earth. They send pictures and messages to us.",
+     "zh": "人造衛星，圍住地球轉嘅機器"
+    },
+    "months": {
+     "say": "MUNTHS",
+     "def": "Months split the year into 12 parts. Six months is half a year.",
+     "zh": "月，一年分成 12 個月"
+    },
+    "rocket": {
+     "say": "ROK-it",
+     "def": "A big machine that blasts up into space.",
+     "zh": "火箭，發射上太空嘅機器"
+    }
+   },
+   "fun_fact": "The metal that most rockets use gives off a bad gas when it burns in the sky. Wood does not.",
+   "image": "assets/2026-12-04/3-wood-is-going-to-space.jpg"
+  },
+  {
+   "headline": "New Star Map of the Sky!",
+   "emoji": "🌌",
+   "place": "Our Milky Way Galaxy",
+   "flag": "🌌",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "image_query": "Milky Way galaxy stars",
+   "body": [
+    "A space telescope called Gaia made a giant map of our galaxy.",
+    "So far, it found two billion stars.",
+    "It found new planets and black holes, too!",
+    "One black hole is the nearest one to us.",
+    "But it is still far, far away. Space is amazing!"
+   ],
+   "glossary": {
+    "telescope": {
+     "say": "TEL-uh-skohp",
+     "def": "A special tube that makes faraway things look bigger and closer.",
+     "zh": "望遠鏡，睇遠嘢睇得更清楚"
+    },
+    "galaxy": {
+     "say": "GAL-uk-see",
+     "def": "A huge group of stars spinning together in the sky.",
+     "zh": "星系，一大群星聚埋一齊"
+    },
+    "billion": {
+     "say": "BIL-yun",
+     "def": "A billion is one thousand millions. It is a super big number.",
+     "zh": "十億，一個好大好大嘅數"
+    },
+    "planets": {
+     "say": "PLAN-its",
+     "def": "Big round worlds that go around a star like our Sun.",
+     "zh": "行星，圍住恆星轉嘅星球"
+    },
+    "black holes": {
+     "say": "BLAK HOHLZ",
+     "def": "Dark places in space that pull everything in. Nothing can get out.",
+     "zh": "黑洞，太空入面會吸走一切嘅黑暗地方"
+    }
+   },
+   "fun_fact": "Gaia found a black hole about 650 light-years from Earth — the closest one ever found.",
+   "image": "assets/2026-12-04/4-new-star-map-of-the-sky.jpg"
+  },
+  {
+   "headline": "Monkeys Care About Friends!",
+   "emoji": "🐵",
+   "place": "Uganda",
+   "flag": "🇺🇬",
+   "article_url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
+   "image_query": "chimpanzee",
+   "body": [
+    "Chimpanzees have friends, just like you!",
+    "Scientists gave them yummy pineapple to test them.",
+    "The chimps stole less food from their friends.",
+    "They were also kinder and calmer.",
+    "It shows that even monkeys care about their friends!"
+   ],
+   "glossary": {
+    "Chimpanzees": {
+     "say": "chim-PAN-zeez",
+     "def": "Clever, furry monkeys. They are our closest animal relatives.",
+     "zh": "黑猩猩"
+    },
+    "pineapple": {
+     "say": "PYN-ap-ul",
+     "def": "A sweet yellow fruit with spiky skin. Chimps love it!",
+     "zh": "菠蘿"
+    },
+    "stole": {
+     "say": "STOHL",
+     "def": "Took something that was not theirs.",
+     "zh": "偷走咗，攞走唔屬於自己嘅嘢"
+    },
+    "kinder": {
+     "say": "KYN-der",
+     "def": "Nicer and more friendly than before.",
+     "zh": "更友善，更好人"
+    },
+    "test": {
+     "say": "TEST",
+     "def": "To try something to find out the answer.",
+     "zh": "測試，試吓睇答案"
+    }
+   },
+   "fun_fact": "Chimps stole the tasty pineapple 61 out of 100 times from friends—but 70 times from strangers.",
+   "image": "assets/2026-12-04/5-monkeys-care-about-friends.jpg"
+  },
+  {
+   "headline": "Cheese Is a Special Treasure!",
+   "emoji": "🧀",
+   "place": "Greece",
+   "flag": "🇬🇷",
+   "article_url": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
+   "image_query": "greek cheese",
+   "body": [
+    "People on the Greek islands make very special cheese.",
+    "They have made it the same way for hundreds of years.",
+    "There are more than fifty kinds of cheese there!",
+    "Now this craft joins a world treasure list.",
+    "The people are very proud of it."
+   ],
+   "glossary": {
+    "Greek": {
+     "say": "GREEK",
+     "def": "From the country Greece, which is in Europe by the sea.",
+     "zh": "希臘（嘅）"
+    },
+    "islands": {
+     "say": "EYE-lndz",
+     "def": "Pieces of land with water all around them.",
+     "zh": "島嶼，四面都係水嘅陸地"
+    },
+    "hundreds": {
+     "say": "HUN-dridz",
+     "def": "Many—more than one hundred but less than a thousand.",
+     "zh": "數百，好幾百"
+    },
+    "fifty": {
+     "say": "FIF-tee",
+     "def": "Fifty is five tens. It is the number after forty-nine.",
+     "zh": "五十"
+    },
+    "treasure": {
+     "say": "TREZH-er",
+     "def": "Something very special and important to people.",
+     "zh": "寶藏，非常珍貴嘅嘢"
+    }
+   },
+   "fun_fact": "On just 25 Greek islands, people make more than 50 different kinds of cheese—more kinds than the islands themselves!",
+   "image": "assets/2026-12-04/6-cheese-is-a-special-treasure.jpg"
   }
  ]
 }

@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-04",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Big Plane Flies to the Ice City!",
+   "Snow Leopard Count Rises!",
+   "Wood Is Going to Space!",
+   "New Star Map of the Sky!",
+   "Monkeys Care About Friends!",
+   "Cheese Is a Special Treasure!"
+  ],
+  "emoji": [
+   "✈️",
+   "🐆",
+   "🪵",
+   "🌌",
+   "🐵",
+   "🧀"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
