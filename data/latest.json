@@ -1,272 +1,292 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "SCMP, RTHK, BBC Newsround, ESA, Smithsonian",
+ "credits": "BBC, RTHK, NASA, Science News Explores, Smithsonian",
  "stories": [
   {
-   "headline": "Big Plane Flies to the Ice City!",
-   "emoji": "✈️",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
-   "image_query": "airplane flying sky",
+   "headline": "Dolphins Break a Big Record!",
+   "emoji": "🐬",
+   "place": "Scotland",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o",
+   "image_query": "common dolphin jumping sea",
    "body": [
-    "A big airplane will fly straight from Hong Kong to Harbin, China.",
-    "Harbin is called the ice city because it gets so cold.",
-    "In winter, people build huge, pretty ice sculptures there.",
-    "The new flight starts in January.",
-    "It runs four times every week!"
+    "Dolphins visit Scotland's seas like never before!",
+    "Scientists saw 80 times more common dolphins than in 2003.",
+    "Back then they saw only 50 dolphins.",
+    "This year they saw more than three thousand!",
+    "Warm seas may bring the dolphins there."
    ],
    "glossary": {
-    "Harbin": {
-     "say": "HAR-bin",
-     "def": "A very cold city in China.",
-     "zh": "哈爾濱，中國一個好凍嘅城市"
+    "Scotland": {
+     "say": "SKOT-lund",
+     "def": "A country in the United Kingdom, north of England.",
+     "zh": "蘇格蘭，英國北部嘅地方"
     },
-    "flight": {
-     "say": "FLY-t",
-     "def": "A trip through the air in an airplane.",
-     "zh": "航班，坐飛機嘅旅程"
+    "dolphins": {
+     "say": "DOL-finz",
+     "def": "Smart sea animals that love to jump and play.",
+     "zh": "海豚"
     },
-    "straight": {
-     "say": "STRAYT",
-     "def": "Going the quickest way, without stopping first.",
-     "zh": "直達，中間不停站"
-    },
-    "sculptures": {
-     "say": "SKULP-churz",
-     "def": "Shapes or statues made by cutting and shaping things.",
-     "zh": "雕塑，整出嚟嘅形狀或雕像"
-    },
-    "January": {
-     "say": "JAN-yoo-air-ee",
-     "def": "The first month of the year. It comes in winter.",
-     "zh": "一月，一年入面第一個月份"
-    }
-   },
-   "fun_fact": "Harbin is famous as China's 'ice city' because winter there is freezing cold.",
-   "image": "assets/2026-12-04/1-big-plane-flies-to-the-ice-city.jpg"
-  },
-  {
-   "headline": "Snow Leopard Count Rises!",
-   "emoji": "🐆",
-   "place": "High Mountains of Asia",
-   "flag": "🏔️",
-   "article_url": "https://www.scmp.com/week-asia/health-environment/article/3376725/why-higher-snow-leopard-count-does-not-mean-cats-are-safe",
-   "image_query": "snow leopard",
-   "body": [
-    "Scientists counted snow leopards this year.",
-    "There may be about seven thousand of these beautiful cats living in the high mountains.",
-    "The number went up, but good counting is why.",
-    "The cats are still in danger from people and changes.",
-    "We must protect them so they stay safe!"
-   ],
-   "glossary": {
-    "leopards": {
-     "say": "LEP-erdz",
-     "def": "Big wild cats with spots on their fur. Snow leopards live in cold, high mountains.",
-     "zh": "雪豹，有花斑嘅大型野生貓科動物"
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study nature and learn new things.",
+     "zh": "科學家"
     },
     "thousand": {
      "say": "THOW-znd",
-     "def": "One thousand is ten hundreds. It is a big number.",
-     "zh": "一千"
+     "def": "Ten hundreds. Three thousand is a lot of dolphins!",
+     "zh": "一千；three thousand＝三千"
     },
-    "danger": {
-     "say": "DAYN-jer",
-     "def": "A place or time when something bad may happen.",
-     "zh": "危險"
-    },
-    "protect": {
-     "say": "pruh-TEKT",
-     "def": "To keep something safe from harm.",
-     "zh": "保護"
-    },
-    "mountains": {
-     "say": "MOUN-tnz",
-     "def": "Very tall hills that are hard to climb.",
-     "zh": "山脈，好高嘅山"
+    "seas": {
+     "say": "SEEZ",
+     "def": "Big areas of salty water, like a very big swimming pool for fish.",
+     "zh": "大海，海洋"
     }
    },
-   "fun_fact": "Snow leopards hide so well that scientists must use special ways to find and count them.",
-   "image": "assets/2026-12-04/2-snow-leopard-count-rises.jpg"
+   "fun_fact": "In 2003, scientists saw 50 dolphins in 4 trips. In 2025, they saw 3,213 dolphins in 418 trips!",
+   "image": "assets/2026-12-05/1-dolphins-break-a-big-record.jpg"
   },
   {
-   "headline": "Wood Is Going to Space!",
-   "emoji": "🪵",
-   "place": "Outer Space",
+   "headline": "A Worm Named After a Singer!",
+   "emoji": "🪱",
+   "place": "Antarctica",
+   "flag": "❄️",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c64gn4r10lp7o",
+   "image_query": "deep sea worm Antarctica",
+   "body": [
+    "Scientists found a tiny worm in the cold sea near Antarctica!",
+    "They named it after singer Dolly Parton.",
+    "The worm is small and pale, like her big blonde hair.",
+    "It is only 14 millimetres long.",
+    "That is smaller than a fingernail!"
+   ],
+   "glossary": {
+    "Antarctica": {
+     "say": "an-TARK-tih-kuh",
+     "def": "The coldest continent on Earth. It is covered in ice.",
+     "zh": "南極洲，地球上最凍嘅大陸"
+    },
+    "worm": {
+     "say": "WURM",
+     "def": "A long, soft animal with no legs.",
+     "zh": "蟲"
+    },
+    "singer": {
+     "say": "SING-er",
+     "def": "A person who sings songs.",
+     "zh": "歌手"
+    },
+    "Dolly Parton": {
+     "say": "DOL-ee PAR-tun",
+     "def": "A famous singer known for her big blonde hair.",
+     "zh": "杜莉·柏頓，出名歌星"
+    },
+    "millimetres": {
+     "say": "MIL-ih-mee-terz",
+     "def": "Very tiny units to measure length. A fingernail is about 14 millimetres long.",
+     "zh": "毫米，量度好短長度嘅單位"
+    },
+    "fingernail": {
+     "say": "FING-er-nayl",
+     "def": "The hard, flat part at the end of your finger.",
+     "zh": "手指甲"
+    }
+   },
+   "fun_fact": "The worm was found in 2008, but scientists only gave it a name this year!",
+   "image": "assets/2026-12-05/2-a-worm-named-after-a-singer.jpg"
+  },
+  {
+   "headline": "Scorpion Hair to the Rescue!",
+   "emoji": "🦂",
+   "place": "China",
+   "flag": "🇨🇳",
+   "article_url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+   "image_query": "scorpion macro",
+   "body": [
+    "Scorpions have tiny super hairs.",
+    "The hairs feel air moves, even a moth flying by!",
+    "Scientists copied the hairs to make a new sensor.",
+    "A person wears it in a face mask.",
+    "It checks each breath to help doctors find sick lungs early!"
+   ],
+   "glossary": {
+    "Scorpions": {
+     "say": "SKOR-pee-unz",
+     "def": "Animals with eight legs, claws and a stinging tail. Some live in deserts.",
+     "zh": "蠍子"
+    },
+    "hairs": {
+     "say": "HAIRZ",
+     "def": "Thin threads that grow on skin. Even scorpions have them!",
+     "zh": "毛髮"
+    },
+    "moth": {
+     "say": "MOTH",
+     "def": "An insect like a butterfly that comes out at night.",
+     "zh": "飛蛾"
+    },
+    "sensor": {
+     "say": "SEN-sor",
+     "def": "A small machine part that feels or notices things.",
+     "zh": "感應器"
+    },
+    "mask": {
+     "say": "MASK",
+     "def": "A cover you wear over your face.",
+     "zh": "口罩／面罩"
+    },
+    "breath": {
+     "say": "BRETH",
+     "def": "The air you take in and blow out.",
+     "zh": "呼吸，一啖氣"
+    }
+   },
+   "fun_fact": "In a test, the sensor told healthy and sick breathing apart 95 times out of 100!",
+   "image": "assets/2026-12-05/3-scorpion-hair-to-the-rescue.jpg"
+  },
+  {
+   "headline": "A Green Bridge for Big Cats!",
+   "emoji": "🐆",
+   "place": "Los Angeles, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+   "image_query": "wildlife crossing bridge puma",
+   "body": [
+    "A bridge for wild animals opened in Los Angeles!",
+    "It crosses a road with 300,000 cars every day.",
+    "Pumas, deer and coyotes can now cross safely.",
+    "The bridge is covered with soil, grass and flowers.",
+    "Animals were scared of the road before, but now they can visit friends on the other side!"
+   ],
+   "glossary": {
+    "Los Angeles": {
+     "say": "los AN-juh-lus",
+     "def": "A big city in the USA, famous for movies.",
+     "zh": "洛杉磯，美國大城市"
+    },
+    "pumas": {
+     "say": "PEW-muz",
+     "def": "Big wild cats that live in America. We also call them mountain lions.",
+     "zh": "美洲獅，又叫山獅"
+    },
+    "coyotes": {
+     "say": "ky-OH-teez",
+     "def": "Wild dogs that howl at night in America.",
+     "zh": "郊狼"
+    },
+    "bridge": {
+     "say": "BRIJ",
+     "def": "A road that goes over water or another road.",
+     "zh": "橋"
+    },
+    "soil": {
+     "say": "SOYL",
+     "def": "The dirt that plants grow in.",
+     "zh": "泥土"
+    }
+   },
+   "fun_fact": "The bridge took four years and cost 114 million dollars to build!",
+   "image": "assets/2026-12-05/4-a-green-bridge-for-big-cats.jpg"
+  },
+  {
+   "headline": "A Home on the Moon Is Coming!",
+   "emoji": "🚀",
+   "place": "The Moon",
    "flag": "🪐",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/cm2d9z7wd14wo",
-   "image_query": "wood in space rocket",
+   "article_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "image_query": "moon base astronaut",
    "body": [
-    "Scientists sent wood to space!",
-    "The wood rides on a rocket.",
-    "It will stay outside the space station for six months.",
-    "Scientists want to see if wood can build satellites.",
-    "Wood is lighter and safer to use. Cool, right?"
+    "People will build a home on the Moon!",
+    "NASA is working with Italy and other friends to plan it.",
+    "The Moon Base will be a place to live and work.",
+    "It will help us get ready to visit Mars one day.",
+    "Astronauts are very excited about this idea!"
    ],
    "glossary": {
-    "scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study how things work and learn new things.",
-     "zh": "科學家"
+    "NASA": {
+     "say": "NAS-uh",
+     "def": "The space agency of the USA. It sends rockets and astronauts into space.",
+     "zh": "美國太空總署"
     },
-    "space station": {
-     "say": "SPAYS STAY-shun",
-     "def": "A big home in the sky where astronauts live and work.",
-     "zh": "太空站，太空人住同工作嘅地方"
+    "Moon": {
+     "say": "MOON",
+     "def": "The round rocky ball that goes around Earth.",
+     "zh": "月亮"
     },
-    "satellites": {
-     "say": "SAT-uh-lytz",
-     "def": "Machines that circle Earth. They send pictures and messages to us.",
-     "zh": "人造衛星，圍住地球轉嘅機器"
+    "Italy": {
+     "say": "IT-uh-lee",
+     "def": "A country in Europe.",
+     "zh": "意大利"
     },
-    "months": {
-     "say": "MUNTHS",
-     "def": "Months split the year into 12 parts. Six months is half a year.",
-     "zh": "月，一年分成 12 個月"
+    "Base": {
+     "say": "BAYS",
+     "def": "A home place where people stay and work.",
+     "zh": "基地"
     },
-    "rocket": {
-     "say": "ROK-it",
-     "def": "A big machine that blasts up into space.",
-     "zh": "火箭，發射上太空嘅機器"
+    "Mars": {
+     "say": "MARZ",
+     "def": "The red planet in our sky.",
+     "zh": "火星"
+    },
+    "Astronauts": {
+     "say": "AS-truh-nawts",
+     "def": "People who travel to space.",
+     "zh": "太空人"
     }
    },
-   "fun_fact": "The metal that most rockets use gives off a bad gas when it burns in the sky. Wood does not.",
-   "image": "assets/2026-12-04/3-wood-is-going-to-space.jpg"
+   "fun_fact": "NASA says the Moon Base will help people get ready for the first trips to Mars!",
+   "image": "assets/2026-12-05/5-a-home-on-the-moon-is-coming.jpg"
   },
   {
-   "headline": "New Star Map of the Sky!",
-   "emoji": "🌌",
-   "place": "Our Milky Way Galaxy",
-   "flag": "🌌",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "image_query": "Milky Way galaxy stars",
+   "headline": "Return a Bottle, Get Money Back!",
+   "emoji": "♻️",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1880325-20261204.htm",
+   "image_query": "recycling bottles Hong Kong",
    "body": [
-    "A space telescope called Gaia made a giant map of our galaxy.",
-    "So far, it found two billion stars.",
-    "It found new planets and black holes, too!",
-    "One black hole is the nearest one to us.",
-    "But it is still far, far away. Space is amazing!"
+    "Hong Kong wants people to recycle more drinks bottles!",
+    "A new plan pays you at least 10 cents for each empty bottle.",
+    "Machines in shops will eat the bottles and give you money.",
+    "There will be about 1,000 return places at first.",
+    "Recycling is good for Earth!"
    ],
    "glossary": {
-    "telescope": {
-     "say": "TEL-uh-skohp",
-     "def": "A special tube that makes faraway things look bigger and closer.",
-     "zh": "望遠鏡，睇遠嘢睇得更清楚"
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "Our home city, with tall buildings and a big harbour.",
+     "zh": "香港"
     },
-    "galaxy": {
-     "say": "GAL-uk-see",
-     "def": "A huge group of stars spinning together in the sky.",
-     "zh": "星系，一大群星聚埋一齊"
+    "recycle": {
+     "say": "REE-sy-kul",
+     "def": "To turn old things into new things again.",
+     "zh": "回收"
     },
-    "billion": {
-     "say": "BIL-yun",
-     "def": "A billion is one thousand millions. It is a super big number.",
-     "zh": "十億，一個好大好大嘅數"
+    "bottles": {
+     "say": "BOT-ulz",
+     "def": "Containers that hold drinks.",
+     "zh": "樽，裝飲品嘅容器"
     },
-    "planets": {
-     "say": "PLAN-its",
-     "def": "Big round worlds that go around a star like our Sun.",
-     "zh": "行星，圍住恆星轉嘅星球"
+    "cents": {
+     "say": "SENTZ",
+     "def": "Small coins. One hundred cents make one dollar.",
+     "zh": "仙，硬幣單位"
     },
-    "black holes": {
-     "say": "BLAK HOHLZ",
-     "def": "Dark places in space that pull everything in. Nothing can get out.",
-     "zh": "黑洞，太空入面會吸走一切嘅黑暗地方"
+    "machines": {
+     "say": "muh-SHEENZ",
+     "def": "Things with moving parts that do work for us.",
+     "zh": "機器"
+    },
+    "Earth": {
+     "say": "URTH",
+     "def": "Our planet, where we live.",
+     "zh": "地球"
     }
    },
-   "fun_fact": "Gaia found a black hole about 650 light-years from Earth — the closest one ever found.",
-   "image": "assets/2026-12-04/4-new-star-map-of-the-sky.jpg"
-  },
-  {
-   "headline": "Monkeys Care About Friends!",
-   "emoji": "🐵",
-   "place": "Uganda",
-   "flag": "🇺🇬",
-   "article_url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
-   "image_query": "chimpanzee",
-   "body": [
-    "Chimpanzees have friends, just like you!",
-    "Scientists gave them yummy pineapple to test them.",
-    "The chimps stole less food from their friends.",
-    "They were also kinder and calmer.",
-    "It shows that even monkeys care about their friends!"
-   ],
-   "glossary": {
-    "Chimpanzees": {
-     "say": "chim-PAN-zeez",
-     "def": "Clever, furry monkeys. They are our closest animal relatives.",
-     "zh": "黑猩猩"
-    },
-    "pineapple": {
-     "say": "PYN-ap-ul",
-     "def": "A sweet yellow fruit with spiky skin. Chimps love it!",
-     "zh": "菠蘿"
-    },
-    "stole": {
-     "say": "STOHL",
-     "def": "Took something that was not theirs.",
-     "zh": "偷走咗，攞走唔屬於自己嘅嘢"
-    },
-    "kinder": {
-     "say": "KYN-der",
-     "def": "Nicer and more friendly than before.",
-     "zh": "更友善，更好人"
-    },
-    "test": {
-     "say": "TEST",
-     "def": "To try something to find out the answer.",
-     "zh": "測試，試吓睇答案"
-    }
-   },
-   "fun_fact": "Chimps stole the tasty pineapple 61 out of 100 times from friends—but 70 times from strangers.",
-   "image": "assets/2026-12-04/5-monkeys-care-about-friends.jpg"
-  },
-  {
-   "headline": "Cheese Is a Special Treasure!",
-   "emoji": "🧀",
-   "place": "Greece",
-   "flag": "🇬🇷",
-   "article_url": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
-   "image_query": "greek cheese",
-   "body": [
-    "People on the Greek islands make very special cheese.",
-    "They have made it the same way for hundreds of years.",
-    "There are more than fifty kinds of cheese there!",
-    "Now this craft joins a world treasure list.",
-    "The people are very proud of it."
-   ],
-   "glossary": {
-    "Greek": {
-     "say": "GREEK",
-     "def": "From the country Greece, which is in Europe by the sea.",
-     "zh": "希臘（嘅）"
-    },
-    "islands": {
-     "say": "EYE-lndz",
-     "def": "Pieces of land with water all around them.",
-     "zh": "島嶼，四面都係水嘅陸地"
-    },
-    "hundreds": {
-     "say": "HUN-dridz",
-     "def": "Many—more than one hundred but less than a thousand.",
-     "zh": "數百，好幾百"
-    },
-    "fifty": {
-     "say": "FIF-tee",
-     "def": "Fifty is five tens. It is the number after forty-nine.",
-     "zh": "五十"
-    },
-    "treasure": {
-     "say": "TREZH-er",
-     "def": "Something very special and important to people.",
-     "zh": "寶藏，非常珍貴嘅嘢"
-    }
-   },
-   "fun_fact": "On just 25 Greek islands, people make more than 50 different kinds of cheese—more kinds than the islands themselves!",
-   "image": "assets/2026-12-04/6-cheese-is-a-special-treasure.jpg"
+   "fun_fact": "More than 95 out of 100 people who sent in ideas said yes to the plan!",
+   "image": "assets/2026-12-05/6-return-a-bottle-get-money-back.jpg"
   }
  ]
 }

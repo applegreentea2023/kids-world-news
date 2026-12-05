@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-05",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Dolphins Break a Big Record!",
+   "A Worm Named After a Singer!",
+   "Scorpion Hair to the Rescue!",
+   "A Green Bridge for Big Cats!",
+   "A Home on the Moon Is Coming!",
+   "Return a Bottle, Get Money Back!"
+  ],
+  "emoji": [
+   "🐬",
+   "🪱",
+   "🦂",
+   "🐆",
+   "🚀",
+   "♻️"
+  ]
+ },
+ {
   "date": "2026-12-04",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
