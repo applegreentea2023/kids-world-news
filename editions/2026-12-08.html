@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-08</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Tuesday, 8 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A New Space Camera Sends Photos!. A new space telescope sent its first photos. It is called the Roman telescope. One photo shows 2.5 million stars! The telescope sees more sky than older ones. It can find new planets far away. Someday it may help us learn about space." data-audio="assets/2026-12-08/audio/s1-83b9ff14.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/1-a-new-space-camera-sends-photos.jpg" alt="A New Space Camera Sends Photos!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🪐</span><span>Outer Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🛰️ A New Space Camera Sends Photos!</h2>
+        <p class="txt">A new <span class="word" data-w="space">space</span> <span class="word" data-w="telescope">telescope</span> sent its first photos.</p><p class="txt">It is called the <span class="word" data-w="Roman">Roman</span> telescope.</p><p class="txt">One photo shows 2.5 <span class="word" data-w="million">million</span> stars!</p><p class="txt">The telescope sees more sky than older ones.</p><p class="txt">It can find new <span class="word" data-w="planets">planets</span> far away.</p><p class="txt">Someday it may help us learn about space.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The Roman telescope sees an area of sky 100 times bigger than the Hubble telescope.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cq782zn2p104o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="900 New Animals Found in Africa!. Scientists found more than 900 new species. They live in East Africa. One is a bright fish called the fairy wrasse. Another is a toad that lives on a mountain. Some were found from very old photos. East Africa is full of surprises!" data-audio="assets/2026-12-08/audio/s2-61f9eb1a.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/2-900-new-animals-found-in-africa.jpg" alt="900 New Animals Found in Africa!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇹🇿</span><span>Tanzania, Africa</span></div>
+      </div>
+      <div class="body">
+        <h2>🐟 900 New Animals Found in Africa!</h2>
+        <p class="txt">Scientists found more than 900 new <span class="word" data-w="species">species</span>.</p><p class="txt">They live in <span class="word" data-w="East Africa">East Africa</span>.</p><p class="txt">One is a bright fish called the <span class="word" data-w="fairy wrasse">fairy wrasse</span>.</p><p class="txt">Another is a <span class="word" data-w="toad">toad</span> that lives on a <span class="word" data-w="mountain">mountain</span>.</p><p class="txt">Some were found from very old photos.</p><p class="txt">East Africa is full of surprises!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The bright fish was named after Wakanda, the make-believe kingdom in the Black Panther movies.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cx8dv025qv07o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Oysters Are Back in Scotland!. Oysters are back in the sea in Scotland. They were gone for more than 100 years. People put 140,000 oysters in the water. Now the oysters are making new baby oysters! They live on a reef near the coast. Cleaner water is good news for the sea." data-audio="assets/2026-12-08/audio/s3-a795cd57.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/3-oysters-are-back-in-scotland.jpg" alt="Oysters Are Back in Scotland!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><span>Scotland</span></div>
+      </div>
+      <div class="body">
+        <h2>🦪 Oysters Are Back in Scotland!</h2>
+        <p class="txt"><span class="word" data-w="oysters">Oysters</span> are back in the sea in <span class="word" data-w="Scotland">Scotland</span>.</p><p class="txt">They were gone for more than 100 years.</p><p class="txt">People put 140,000 oysters in the water.</p><p class="txt">Now the oysters are making new <span class="word" data-w="baby">baby</span> oysters!</p><p class="txt">They live on a <span class="word" data-w="reef">reef</span> near the <span class="word" data-w="coast">coast</span>.</p><p class="txt">Cleaner water is good news for the sea.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> One big oyster can clean about 44 gallons (a lot!) of water in just one day.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Hero for Cats Wins a Prize!. A kind lady in California helps cats. Her name is Jaina Spagis. She has found homes for more than 2,000 cats! She helps sick cats and stray cats. Now she won a big prize. She is CNN&#x27;s Hero of the Year!" data-audio="assets/2026-12-08/audio/s4-4c6d35fa.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/4-a-hero-for-cats-wins-a-prize.jpg" alt="A Hero for Cats Wins a Prize!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>California, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐱 A Hero for Cats Wins a Prize!</h2>
+        <p class="txt">A kind lady in <span class="word" data-w="California">California</span> helps cats.</p><p class="txt">Her name is <span class="word" data-w="Jaina Spagis">Jaina Spagis</span>.</p><p class="txt">She has found <span class="word" data-w="homes">homes</span> for more than 2,000 cats!</p><p class="txt">She helps sick cats and <span class="word" data-w="stray">stray</span> cats.</p><p class="txt">Now she won a big prize.</p><p class="txt">She is CNN&#x27;s <span class="word" data-w="Hero">Hero</span> of the Year!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> She started in 2013 with just one stray cat in her backyard, and now more than 2,000 cats have found homes.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Big Gift Helps Women Be Doctors!. A kind person gave a big gift in Hong Kong. It will help women become doctors. The gift is 150 million Hong Kong dollars. It pays for school for women who want to be doctors. Three universities will share the money. This gift can help many people stay healthy!" data-audio="assets/2026-12-08/audio/s5-836e0bbc.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/5-a-big-gift-helps-women-be-doctors.jpg" alt="A Big Gift Helps Women Be Doctors!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🎓 A Big Gift Helps Women Be Doctors!</h2>
+        <p class="txt">A kind person gave a big <span class="word" data-w="gift">gift</span> in <span class="word" data-w="Hong Kong">Hong Kong</span>.</p><p class="txt">It will help <span class="word" data-w="women">women</span> become <span class="word" data-w="doctors">doctors</span>.</p><p class="txt">The gift is 150 million Hong Kong dollars.</p><p class="txt">It pays for school for women who want to be doctors.</p><p class="txt">Three <span class="word" data-w="universities">universities</span> will share the money.</p><p class="txt">This gift can help many people stay healthy!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The gift will help women at three universities in Hong Kong pay for medical school.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Electric Scooters Help Women in Pakistan!. More women in Pakistan ride electric scooters. The scooters help them get around by themselves. Girls ride them to school and to work. Mothers use them to take kids places. A woman named Maria saves money on travel. It gives women more freedom!" data-audio="assets/2026-12-08/audio/s6-acecf369.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-08/6-electric-scooters-help-women-in-pakistan.jpg" alt="Electric Scooters Help Women in Pakistan!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇵🇰</span><span>Pakistan</span></div>
+      </div>
+      <div class="body">
+        <h2>🛵 Electric Scooters Help Women in Pakistan!</h2>
+        <p class="txt">More women in <span class="word" data-w="Pakistan">Pakistan</span> ride <span class="word" data-w="electric">electric</span> <span class="word" data-w="scooters">scooters</span>.</p><p class="txt">The scooters help them get around by themselves.</p><p class="txt">Girls ride them to school and to work.</p><p class="txt">Mothers use them to take kids places.</p><p class="txt">A woman named <span class="word" data-w="Maria">Maria</span> saves money on travel.</p><p class="txt">It gives women more <span class="word" data-w="freedom">freedom</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In one city in Pakistan, more than 7,700 women have learned to ride electric scooters for free.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.channelnewsasia.com/asia/pakistan-women-electric-scooters-cheaper-travel-independence-6627296" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from BBC, BBC Newsround, CNA, SCMP, Good News Network<br>
+    Made for a six-year-old reader · Tuesday, 8 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"telescope": {"say": "TEL-uh-skohp", "def": "A big tube that looks at far away things, like stars.", "zh": "望遠鏡", "audio": "assets/2026-12-08/audio/w-telescope-ec4898fd.mp3"}, "roman": {"say": "ROH-muhn", "def": "The name of the new space telescope.", "zh": "羅曼（新太空望遠鏡嘅名字）", "audio": "assets/2026-12-08/audio/w-roman-6b10b9e9.mp3"}, "million": {"say": "MIL-yuhn", "def": "A very big number. One million is one thousand thousands.", "zh": "百萬", "audio": "assets/2026-12-08/audio/w-million-1aecca01.mp3"}, "planets": {"say": "PLAN-its", "def": "Big round worlds that go around a star, like Earth.", "zh": "行星", "audio": "assets/2026-12-08/audio/w-planets-63be7110.mp3"}, "space": {"say": "SPAYSS", "def": "The big empty area above the sky where stars live.", "zh": "太空", "audio": "assets/2026-12-08/audio/w-space-15b485da.mp3"}, "species": {"say": "SPEE-sheez", "def": "A group of animals or plants of the same kind.", "zh": "物種（同一類嘅動物或植物）", "audio": "assets/2026-12-08/audio/w-species-11311d5f.mp3"}, "east africa": {"say": "EEST AF-rih-kuh", "def": "The eastern part of the big land of Africa.", "zh": "東非", "audio": "assets/2026-12-08/audio/w-east-africa-852f8b1d.mp3"}, "fairy wrasse": {"say": "FAIR-ee RASS", "def": "A small, bright fish that lives in the sea.", "zh": "隆頭魚（一種色彩鮮艷嘅魚）", "audio": "assets/2026-12-08/audio/w-fairy-wrasse-0c73bcef.mp3"}, "toad": {"say": "TOHD", "def": "A small animal like a frog with dry skin.", "zh": "蟾蜍", "audio": "assets/2026-12-08/audio/w-toad-6d2bfcd4.mp3"}, "mountain": {"say": "MOUN-tuhn", "def": "A very tall hill.", "zh": "山", "audio": "assets/2026-12-08/audio/w-mountain-0e4ab37f.mp3"}, "oysters": {"say": "OY-sturz", "def": "Sea animals with a hard shell that live in the water.", "zh": "蠔、牡蠣", "audio": "assets/2026-12-08/audio/w-oysters-ae9ba3b5.mp3"}, "scotland": {"say": "SKOT-luhnd", "def": "A country in the north of the United Kingdom.", "zh": "蘇格蘭（英國北部）", "audio": "assets/2026-12-08/audio/w-scotland-0dbae368.mp3"}, "reef": {"say": "REEF", "def": "A rocky place in the sea where sea animals live.", "zh": "岩礁、暗礁", "audio": "assets/2026-12-08/audio/w-reef-45b03a8f.mp3"}, "coast": {"say": "KOHST", "def": "The land next to the sea.", "zh": "海岸", "audio": "assets/2026-12-08/audio/w-coast-dab5a63f.mp3"}, "baby": {"say": "BAY-bee", "def": "A very young one.", "zh": "BB、幼小嘅", "audio": "assets/2026-12-08/audio/w-baby-d3115b5b.mp3"}, "california": {"say": "kal-ih-FORN-yuh", "def": "A sunny state in the United States of America.", "zh": "加州（美國一個州）", "audio": "assets/2026-12-08/audio/w-california-1d726874.mp3"}, "jaina spagis": {"say": "JAY-nuh SPAY-jiss", "def": "The name of the lady who helps cats.", "zh": "珍娜·斯帕吉斯（幫助貓嘅女士）", "audio": "assets/2026-12-08/audio/w-jaina-spagis-305e9295.mp3"}, "stray": {"say": "STRAY", "def": "A word for an animal that has no home.", "zh": "流浪嘅", "audio": "assets/2026-12-08/audio/w-stray-e52b61ab.mp3"}, "homes": {"say": "HOHMZ", "def": "The places where people or animals live.", "zh": "家", "audio": "assets/2026-12-08/audio/w-homes-81a0b0fa.mp3"}, "hero": {"say": "HEER-oh", "def": "A person who does very kind and good things.", "zh": "英雄", "audio": "assets/2026-12-08/audio/w-hero-754a2f09.mp3"}, "hong kong": {"say": "HONG KONG", "def": "A busy city in Asia where many people live.", "zh": "香港", "audio": "assets/2026-12-08/audio/w-hong-kong-0c3f0c08.mp3"}, "gift": {"say": "GIFT", "def": "Something you give to help someone, like money or a present.", "zh": "禮物、捐贈", "audio": "assets/2026-12-08/audio/w-gift-c008896d.mp3"}, "doctors": {"say": "DOK-turz", "def": "People whose job is to help sick people get better.", "zh": "醫生", "audio": "assets/2026-12-08/audio/w-doctors-0a88babf.mp3"}, "universities": {"say": "yoo-nih-VUR-sih-teez", "def": "Big schools where grown-ups learn to do special jobs.", "zh": "大學", "audio": "assets/2026-12-08/audio/w-universities-9f2dfa77.mp3"}, "women": {"say": "WIM-in", "def": "Grown-up girls.", "zh": "女性", "audio": "assets/2026-12-08/audio/w-women-982615a6.mp3"}, "pakistan": {"say": "PAK-ih-stan", "def": "A country in Asia.", "zh": "巴基斯坦", "audio": "assets/2026-12-08/audio/w-pakistan-24bd0ef2.mp3"}, "electric": {"say": "ih-LEK-trik", "def": "Powered by electricity, like a battery.", "zh": "電動嘅", "audio": "assets/2026-12-08/audio/w-electric-0f580307.mp3"}, "scooters": {"say": "SKOO-turz", "def": "Small vehicles with two wheels and a motor.", "zh": "滑板車、電單車", "audio": "assets/2026-12-08/audio/w-scooters-29278c7c.mp3"}, "freedom": {"say": "FREE-duhm", "def": "Being able to do what you want and go where you want.", "zh": "自由", "audio": "assets/2026-12-08/audio/w-freedom-528e91f0.mp3"}, "maria": {"say": "muh-REE-uh", "def": "The name of a woman who rides an electric scooter.", "zh": "瑪麗亞（文中一位女律師）", "audio": "assets/2026-12-08/audio/w-maria-a216c889.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

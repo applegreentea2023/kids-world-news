@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-09</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Wednesday, 9 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Ten Cents for a Bottle!. Drink bottles will soon become cleaner in Hong Kong. A new plan makes drink makers collect old bottles. People who return a bottle get ten cents back. If makers do not reach their goal, they pay a penalty. This helps keep Hong Kong green." data-audio="assets/2026-12-09/audio/s1-6157785e.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/1-ten-cents-for-a-bottle.jpg" alt="Ten Cents for a Bottle!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>♻️ Ten Cents for a Bottle!</h2>
+        <p class="txt">Drink bottles will soon become cleaner in <span class="word" data-w="Hong Kong">Hong Kong</span>.</p><p class="txt">A new plan makes drink makers <span class="word" data-w="collect">collect</span> old bottles.</p><p class="txt">People who <span class="word" data-w="return">return</span> a bottle get ten cents back.</p><p class="txt">If makers do not reach their goal, they pay a <span class="word" data-w="penalty">penalty</span>.</p><p class="txt">This helps keep Hong Kong green.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Soon there will be about 600 places across Hong Kong where you can return bottles.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1880869-20261209.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A First Win in Shanghai!. Joshua Cheptegei won a big run in Shanghai. He ran for two hours and seven minutes. It was his first marathon win. He runs very fast and won at the Olympics before. Now he can run in the 2028 Olympics too." data-audio="assets/2026-12-09/audio/s2-015d9f5b.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/2-a-first-win-in-shanghai.jpg" alt="A First Win in Shanghai!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇨🇳</span><span>Shanghai, China</span></div>
+      </div>
+      <div class="body">
+        <h2>🏃 A First Win in Shanghai!</h2>
+        <p class="txt"><span class="word" data-w="Joshua Cheptegei">Joshua Cheptegei</span> won a big run in <span class="word" data-w="Shanghai">Shanghai</span>.</p><p class="txt">He ran for two hours and seven minutes.</p><p class="txt">It was his first <span class="word" data-w="marathon">marathon</span> win.</p><p class="txt">He runs very fast and won at the <span class="word" data-w="Olympics">Olympics</span> before.</p><p class="txt">Now he can run in the 2028 Olympics too.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> He won gold medals at the Tokyo Olympics in 2021 and the Paris Olympics in 2024.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1880686-20261208.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="A Fire Blob Loves Heat!. A tiny blob called the fire amoeba loves hot water. It grows in water as hot as 63 degrees Celsius. That is very, very hot! Most living things would die there. Scientists found it in a hot spring in California. This little creature breaks a heat record." data-audio="assets/2026-12-09/audio/s3-c0569dd8.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/3-a-fire-blob-loves-heat.jpg" alt="A Fire Blob Loves Heat!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇺🇸</span><span>California, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🔥 A Fire Blob Loves Heat!</h2>
+        <p class="txt">A tiny blob called the fire <span class="word" data-w="amoeba">amoeba</span> loves hot water.</p><p class="txt">It grows in water as hot as 63 degrees <span class="word" data-w="Celsius">Celsius</span>.</p><p class="txt">That is very, very hot!</p><p class="txt">Most living things would die there.</p><p class="txt">Scientists found it in a hot spring in <span class="word" data-w="California">California</span>.</p><p class="txt">This little <span class="word" data-w="creature">creature</span> breaks a heat <span class="word" data-w="record">record</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This amoeba can also fall asleep (go dormant) and live in even hotter water, up to 70 degrees Celsius.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/fire-amoeba-heat-record" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="AI Bots Beat the Big Dragon!. Four computer helpers beat a big dragon in Minecraft. They played for more than 27 hours. They died 605 times, but they tried again and again. They worked together like a team. Scientists watch them to learn how computers can help us." data-audio="assets/2026-12-09/audio/s4-fb989c8f.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/4-ai-bots-beat-the-big-dragon.jpg" alt="AI Bots Beat the Big Dragon!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🎮</span><span>A video game</span></div>
+      </div>
+      <div class="body">
+        <h2>🐉 AI Bots Beat the Big Dragon!</h2>
+        <p class="txt">Four <span class="word" data-w="computer">computer</span> helpers beat a big <span class="word" data-w="dragon">dragon</span> in <span class="word" data-w="Minecraft">Minecraft</span>.</p><p class="txt">They played for more than 27 hours.</p><p class="txt">They died 605 times, but they tried again and again.</p><p class="txt">They worked together like a <span class="word" data-w="team">team</span>.</p><p class="txt">Scientists watch them to learn how computers can help us.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The computer helpers wrote their own code to play, just like engineers do at work!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Soap That Grows on Trees!. Soap can grow on trees! Soapnuts are small brown fruits that grow in India. In water, they make foam. People have washed with them for hundreds of years. Now they are coming back. Some people like them because they are gentle on hands." data-audio="assets/2026-12-09/audio/s5-d4fa5694.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/5-soap-that-grows-on-trees.jpg" alt="Soap That Grows on Trees!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇮🇳</span><span>India</span></div>
+      </div>
+      <div class="body">
+        <h2>🧼 Soap That Grows on Trees!</h2>
+        <p class="txt">Soap can grow on trees!</p><p class="txt">Soapnuts are small brown fruits that grow in <span class="word" data-w="India">India</span>.</p><p class="txt">In water, they make <span class="word" data-w="foam">foam</span>.</p><p class="txt">People have washed with them for hundreds of years.</p><p class="txt">Now they are coming back.</p><p class="txt">Some people like them because they are <span class="word" data-w="gentle">gentle</span> on hands.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> A woman in India even makes her own shampoo from soapnuts!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cmx29j2918xro" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="A Tree Made of Lights!. In Brazil, a Christmas tree floats on a lake. It has more than 600,000 little lights. The tree is as tall as a 20-floor building. It weighs as much as many cars. This year is its 30th anniversary. People love to see it light up the night." data-audio="assets/2026-12-09/audio/s6-bfee4205.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-09/6-a-tree-made-of-lights.jpg" alt="A Tree Made of Lights!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇧🇷</span><span>Rio de Janeiro, Brazil</span></div>
+      </div>
+      <div class="body">
+        <h2>🎄 A Tree Made of Lights!</h2>
+        <p class="txt">In <span class="word" data-w="Brazil">Brazil</span>, a Christmas tree <span class="word" data-w="floats">floats</span> on a lake.</p><p class="txt">It has more than 600,000 little lights.</p><p class="txt">The tree is as tall as a 20-floor building.</p><p class="txt">It <span class="word" data-w="weighs">weighs</span> as much as many cars.</p><p class="txt">This year is its 30th <span class="word" data-w="anniversary">anniversary</span>.</p><p class="txt">People love to see it light up the night.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The tree stands on a floating platform made of 11 rafts joined together.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c5kg7wzpmx4no" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, BBC, Science News Explores<br>
+    Made for a six-year-old reader · Wednesday, 9 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"hong kong": {"say": "HONG-KONG", "def": "A big city in Asia where we live.", "zh": "香港", "audio": "assets/2026-12-09/audio/w-hong-kong-0c3f0c08.mp3"}, "collect": {"say": "kuh-LEKT", "def": "To gather things together.", "zh": "收集", "audio": "assets/2026-12-09/audio/w-collect-f84183f6.mp3"}, "return": {"say": "ri-TURN", "def": "To give something back.", "zh": "交還", "audio": "assets/2026-12-09/audio/w-return-abeb6511.mp3"}, "penalty": {"say": "PEN-ul-tee", "def": "A rule that makes you pay when you do not finish something.", "zh": "罰款", "audio": "assets/2026-12-09/audio/w-penalty-7f7b4c2d.mp3"}, "joshua cheptegei": {"say": "JOSH-oo-uh CHEP-teh-gay", "def": "A very fast runner from Uganda.", "zh": "祖舒亞·切普特蓋（烏干達跑手）", "audio": "assets/2026-12-09/audio/w-joshua-cheptegei-2daedb0b.mp3"}, "shanghai": {"say": "SHANG-hy", "def": "A big city in China.", "zh": "上海", "audio": "assets/2026-12-09/audio/w-shanghai-1b80776b.mp3"}, "marathon": {"say": "MAIR-uh-thon", "def": "A very long running race, about 42 kilometres.", "zh": "馬拉松", "audio": "assets/2026-12-09/audio/w-marathon-fa04ecf3.mp3"}, "olympics": {"say": "oh-LIM-piks", "def": "A big sports contest with many countries.", "zh": "奧運會", "audio": "assets/2026-12-09/audio/w-olympics-c6c80a65.mp3"}, "amoeba": {"say": "uh-MEE-buh", "def": "A very tiny living thing with just one cell.", "zh": "變形蟲", "audio": "assets/2026-12-09/audio/w-amoeba-88aaf0b3.mp3"}, "california": {"say": "kal-ih-FOR-nee-uh", "def": "A state in the United States.", "zh": "加州", "audio": "assets/2026-12-09/audio/w-california-1d726874.mp3"}, "celsius": {"say": "SEL-see-us", "def": "A way to measure how hot or cold something is.", "zh": "攝氏", "audio": "assets/2026-12-09/audio/w-celsius-08ed5270.mp3"}, "record": {"say": "REK-erd", "def": "The best or highest result ever.", "zh": "紀錄", "audio": "assets/2026-12-09/audio/w-record-018bd8f0.mp3"}, "creature": {"say": "KREE-chur", "def": "A living thing, like an animal or a blob.", "zh": "生物", "audio": "assets/2026-12-09/audio/w-creature-68c85bc8.mp3"}, "minecraft": {"say": "MINE-craft", "def": "A popular video game where you build things.", "zh": "《我的世界》（遊戲名）", "audio": "assets/2026-12-09/audio/w-minecraft-93f3d063.mp3"}, "dragon": {"say": "DRAG-un", "def": "A make-believe animal that can breathe fire.", "zh": "龍", "audio": "assets/2026-12-09/audio/w-dragon-5eda5b6c.mp3"}, "computer": {"say": "kuhm-PYOO-ter", "def": "A machine that helps us think and play.", "zh": "電腦", "audio": "assets/2026-12-09/audio/w-computer-1aac28dd.mp3"}, "team": {"say": "TEEM", "def": "A group of people or friends who work together.", "zh": "團隊", "audio": "assets/2026-12-09/audio/w-team-1e11e0fa.mp3"}, "soapnut": {"say": "SOPE-nut", "def": "A small fruit from a tree that makes soapy foam.", "zh": "皂角果", "audio": "assets/2026-12-09/audio/w-soapnut-1a9c6505.mp3"}, "india": {"say": "IN-dee-uh", "def": "A big country in Asia.", "zh": "印度", "audio": "assets/2026-12-09/audio/w-india-f5a6c966.mp3"}, "foam": {"say": "FOM", "def": "Lots of tiny bubbles.", "zh": "泡沫", "audio": "assets/2026-12-09/audio/w-foam-41b45990.mp3"}, "fruit": {"say": "FROOT", "def": "A part of a plant, like an apple.", "zh": "果實", "audio": "assets/2026-12-09/audio/w-fruit-8a70e5f1.mp3"}, "gentle": {"say": "JEN-tul", "def": "Soft and kind, not rough or strong.", "zh": "溫和", "audio": "assets/2026-12-09/audio/w-gentle-8d225c2b.mp3"}, "brazil": {"say": "bruh-ZIL", "def": "A big country in South America.", "zh": "巴西", "audio": "assets/2026-12-09/audio/w-brazil-444f2f24.mp3"}, "floats": {"say": "FLOTS", "def": "To stay on top of water without sinking.", "zh": "漂浮", "audio": "assets/2026-12-09/audio/w-floats-109c502c.mp3"}, "weighs": {"say": "WAYS", "def": "How heavy something is.", "zh": "重量", "audio": "assets/2026-12-09/audio/w-weighs-87a6b90b.mp3"}, "anniversary": {"say": "an-ih-VUR-suh-ree", "def": "The day that marks how many years something is old.", "zh": "周年紀念", "audio": "assets/2026-12-09/audio/w-anniversary-0cc12a88.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

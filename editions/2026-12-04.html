@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-04</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Friday, 4 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Big Plane Flies to the Ice City!. A big airplane will fly straight from Hong Kong to Harbin, China. Harbin is called the ice city because it gets so cold. In winter, people build huge, pretty ice sculptures there. The new flight starts in January. It runs four times every week!" data-audio="assets/2026-12-04/audio/s1-21972cdf.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/1-big-plane-flies-to-the-ice-city.jpg" alt="Big Plane Flies to the Ice City!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>✈️ Big Plane Flies to the Ice City!</h2>
+        <p class="txt">A big airplane will fly <span class="word" data-w="straight">straight</span> from Hong Kong to <span class="word" data-w="Harbin">Harbin</span>, China.</p><p class="txt">Harbin is called the ice city because it gets so cold.</p><p class="txt">In winter, people build huge, pretty ice <span class="word" data-w="sculptures">sculptures</span> there.</p><p class="txt">The new <span class="word" data-w="flight">flight</span> starts in <span class="word" data-w="January">January</span>.</p><p class="txt">It runs four times every week!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Harbin is famous as China&#x27;s &#x27;ice city&#x27; because winter there is freezing cold.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Snow Leopard Count Rises!. Scientists counted snow leopards this year. There may be about seven thousand of these beautiful cats living in the high mountains. The number went up, but good counting is why. The cats are still in danger from people and changes. We must protect them so they stay safe!" data-audio="assets/2026-12-04/audio/s2-026afe4b.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/2-snow-leopard-count-rises.jpg" alt="Snow Leopard Count Rises!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🏔️</span><span>High Mountains of Asia</span></div>
+      </div>
+      <div class="body">
+        <h2>🐆 Snow Leopard Count Rises!</h2>
+        <p class="txt">Scientists counted snow <span class="word" data-w="leopards">leopards</span> this year.</p><p class="txt">There may be about seven <span class="word" data-w="thousand">thousand</span> of these beautiful cats living in the high <span class="word" data-w="mountains">mountains</span>.</p><p class="txt">The number went up, but good counting is why.</p><p class="txt">The cats are still in <span class="word" data-w="danger">danger</span> from people and changes.</p><p class="txt">We must <span class="word" data-w="protect">protect</span> them so they stay safe!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Snow leopards hide so well that scientists must use special ways to find and count them.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/week-asia/health-environment/article/3376725/why-higher-snow-leopard-count-does-not-mean-cats-are-safe" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Wood Is Going to Space!. Scientists sent wood to space! The wood rides on a rocket. It will stay outside the space station for six months. Scientists want to see if wood can build satellites. Wood is lighter and safer to use. Cool, right?" data-audio="assets/2026-12-04/audio/s3-48e48975.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/3-wood-is-going-to-space.jpg" alt="Wood Is Going to Space!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🪐</span><span>Outer Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🪵 Wood Is Going to Space!</h2>
+        <p class="txt"><span class="word" data-w="scientists">Scientists</span> sent wood to space!</p><p class="txt">The wood rides on a <span class="word" data-w="rocket">rocket</span>.</p><p class="txt">It will stay outside the <span class="word" data-w="space station">space station</span> for six <span class="word" data-w="months">months</span>.</p><p class="txt">Scientists want to see if wood can build <span class="word" data-w="satellites">satellites</span>.</p><p class="txt">Wood is lighter and safer to use. Cool, right?</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The metal that most rockets use gives off a bad gas when it burns in the sky. Wood does not.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cm2d9z7wd14wo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="New Star Map of the Sky!. A space telescope called Gaia made a giant map of our galaxy. So far, it found two billion stars. It found new planets and black holes, too! One black hole is the nearest one to us. But it is still far, far away. Space is amazing!" data-audio="assets/2026-12-04/audio/s4-aa33ef66.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/4-new-star-map-of-the-sky.jpg" alt="New Star Map of the Sky!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🌌</span><span>Our Milky Way Galaxy</span></div>
+      </div>
+      <div class="body">
+        <h2>🌌 New Star Map of the Sky!</h2>
+        <p class="txt">A space <span class="word" data-w="telescope">telescope</span> called Gaia made a giant map of our <span class="word" data-w="galaxy">galaxy</span>.</p><p class="txt">So far, it found two <span class="word" data-w="billion">billion</span> stars.</p><p class="txt">It found new <span class="word" data-w="planets">planets</span> and <span class="word" data-w="black holes">black holes</span>, too!</p><p class="txt">One black hole is the nearest one to us.</p><p class="txt">But it is still far, far away. Space is amazing!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Gaia found a black hole about 650 light-years from Earth — the closest one ever found.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Monkeys Care About Friends!. Chimpanzees have friends, just like you! Scientists gave them yummy pineapple to test them. The chimps stole less food from their friends. They were also kinder and calmer. It shows that even monkeys care about their friends!" data-audio="assets/2026-12-04/audio/s5-96a76509.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/5-monkeys-care-about-friends.jpg" alt="Monkeys Care About Friends!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇬</span><span>Uganda</span></div>
+      </div>
+      <div class="body">
+        <h2>🐵 Monkeys Care About Friends!</h2>
+        <p class="txt"><span class="word" data-w="Chimpanzees">Chimpanzees</span> have friends, just like you!</p><p class="txt">Scientists gave them yummy <span class="word" data-w="pineapple">pineapple</span> to <span class="word" data-w="test">test</span> them.</p><p class="txt">The chimps <span class="word" data-w="stole">stole</span> less food from their friends.</p><p class="txt">They were also <span class="word" data-w="kinder">kinder</span> and calmer.</p><p class="txt">It shows that even monkeys care about their friends!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Chimps stole the tasty pineapple 61 out of 100 times from friends—but 70 times from strangers.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Cheese Is a Special Treasure!. People on the Greek islands make very special cheese. They have made it the same way for hundreds of years. There are more than fifty kinds of cheese there! Now this craft joins a world treasure list. The people are very proud of it." data-audio="assets/2026-12-04/audio/s6-89bc2b62.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-04/6-cheese-is-a-special-treasure.jpg" alt="Cheese Is a Special Treasure!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇬🇷</span><span>Greece</span></div>
+      </div>
+      <div class="body">
+        <h2>🧀 Cheese Is a Special Treasure!</h2>
+        <p class="txt">People on the <span class="word" data-w="Greek">Greek</span> <span class="word" data-w="islands">islands</span> make very special cheese.</p><p class="txt">They have made it the same way for <span class="word" data-w="hundreds">hundreds</span> of years.</p><p class="txt">There are more than <span class="word" data-w="fifty">fifty</span> kinds of cheese there!</p><p class="txt">Now this craft joins a world <span class="word" data-w="treasure">treasure</span> list.</p><p class="txt">The people are very proud of it.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> On just 25 Greek islands, people make more than 50 different kinds of cheese—more kinds than the islands themselves!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from SCMP, RTHK, BBC Newsround, ESA, Smithsonian<br>
+    Made for a six-year-old reader · Friday, 4 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"harbin": {"say": "HAR-bin", "def": "A very cold city in China.", "zh": "哈爾濱，中國一個好凍嘅城市", "audio": "assets/2026-12-04/audio/w-harbin-74962da6.mp3"}, "flight": {"say": "FLY-t", "def": "A trip through the air in an airplane.", "zh": "航班，坐飛機嘅旅程", "audio": "assets/2026-12-04/audio/w-flight-9e3ea5db.mp3"}, "straight": {"say": "STRAYT", "def": "Going the quickest way, without stopping first.", "zh": "直達，中間不停站", "audio": "assets/2026-12-04/audio/w-straight-04daeee8.mp3"}, "sculptures": {"say": "SKULP-churz", "def": "Shapes or statues made by cutting and shaping things.", "zh": "雕塑，整出嚟嘅形狀或雕像", "audio": "assets/2026-12-04/audio/w-sculptures-d0f28d0a.mp3"}, "january": {"say": "JAN-yoo-air-ee", "def": "The first month of the year. It comes in winter.", "zh": "一月，一年入面第一個月份", "audio": "assets/2026-12-04/audio/w-january-ff0f3198.mp3"}, "leopards": {"say": "LEP-erdz", "def": "Big wild cats with spots on their fur. Snow leopards live in cold, high mountains.", "zh": "雪豹，有花斑嘅大型野生貓科動物", "audio": "assets/2026-12-04/audio/w-leopards-e58ca396.mp3"}, "thousand": {"say": "THOW-znd", "def": "One thousand is ten hundreds. It is a big number.", "zh": "一千", "audio": "assets/2026-12-04/audio/w-thousand-a5608012.mp3"}, "danger": {"say": "DAYN-jer", "def": "A place or time when something bad may happen.", "zh": "危險", "audio": "assets/2026-12-04/audio/w-danger-c90aee04.mp3"}, "protect": {"say": "pruh-TEKT", "def": "To keep something safe from harm.", "zh": "保護", "audio": "assets/2026-12-04/audio/w-protect-bb370036.mp3"}, "mountains": {"say": "MOUN-tnz", "def": "Very tall hills that are hard to climb.", "zh": "山脈，好高嘅山", "audio": "assets/2026-12-04/audio/w-mountains-7961bcdc.mp3"}, "scientists": {"say": "SY-en-tists", "def": "People who study how things work and learn new things.", "zh": "科學家", "audio": "assets/2026-12-04/audio/w-scientists-e02a9788.mp3"}, "space station": {"say": "SPAYS STAY-shun", "def": "A big home in the sky where astronauts live and work.", "zh": "太空站，太空人住同工作嘅地方", "audio": "assets/2026-12-04/audio/w-space-station-560e61e4.mp3"}, "satellites": {"say": "SAT-uh-lytz", "def": "Machines that circle Earth. They send pictures and messages to us.", "zh": "人造衛星，圍住地球轉嘅機器", "audio": "assets/2026-12-04/audio/w-satellites-5b755eb4.mp3"}, "months": {"say": "MUNTHS", "def": "Months split the year into 12 parts. Six months is half a year.", "zh": "月，一年分成 12 個月", "audio": "assets/2026-12-04/audio/w-months-31dfa214.mp3"}, "rocket": {"say": "ROK-it", "def": "A big machine that blasts up into space.", "zh": "火箭，發射上太空嘅機器", "audio": "assets/2026-12-04/audio/w-rocket-21ac83d0.mp3"}, "telescope": {"say": "TEL-uh-skohp", "def": "A special tube that makes faraway things look bigger and closer.", "zh": "望遠鏡，睇遠嘢睇得更清楚", "audio": "assets/2026-12-04/audio/w-telescope-ec4898fd.mp3"}, "galaxy": {"say": "GAL-uk-see", "def": "A huge group of stars spinning together in the sky.", "zh": "星系，一大群星聚埋一齊", "audio": "assets/2026-12-04/audio/w-galaxy-486f077c.mp3"}, "billion": {"say": "BIL-yun", "def": "A billion is one thousand millions. It is a super big number.", "zh": "十億，一個好大好大嘅數", "audio": "assets/2026-12-04/audio/w-billion-b309a61f.mp3"}, "planets": {"say": "PLAN-its", "def": "Big round worlds that go around a star like our Sun.", "zh": "行星，圍住恆星轉嘅星球", "audio": "assets/2026-12-04/audio/w-planets-63be7110.mp3"}, "black holes": {"say": "BLAK HOHLZ", "def": "Dark places in space that pull everything in. Nothing can get out.", "zh": "黑洞，太空入面會吸走一切嘅黑暗地方", "audio": "assets/2026-12-04/audio/w-black-holes-ce66b276.mp3"}, "chimpanzees": {"say": "chim-PAN-zeez", "def": "Clever, furry monkeys. They are our closest animal relatives.", "zh": "黑猩猩", "audio": "assets/2026-12-04/audio/w-chimpanzees-dbc283ea.mp3"}, "pineapple": {"say": "PYN-ap-ul", "def": "A sweet yellow fruit with spiky skin. Chimps love it!", "zh": "菠蘿", "audio": "assets/2026-12-04/audio/w-pineapple-b94c8dbf.mp3"}, "stole": {"say": "STOHL", "def": "Took something that was not theirs.", "zh": "偷走咗，攞走唔屬於自己嘅嘢", "audio": "assets/2026-12-04/audio/w-stole-9e3e9712.mp3"}, "kinder": {"say": "KYN-der", "def": "Nicer and more friendly than before.", "zh": "更友善，更好人", "audio": "assets/2026-12-04/audio/w-kinder-082beade.mp3"}, "test": {"say": "TEST", "def": "To try something to find out the answer.", "zh": "測試，試吓睇答案", "audio": "assets/2026-12-04/audio/w-test-b9189bf9.mp3"}, "greek": {"say": "GREEK", "def": "From the country Greece, which is in Europe by the sea.", "zh": "希臘（嘅）", "audio": "assets/2026-12-04/audio/w-greek-4720f560.mp3"}, "islands": {"say": "EYE-lndz", "def": "Pieces of land with water all around them.", "zh": "島嶼，四面都係水嘅陸地", "audio": "assets/2026-12-04/audio/w-islands-4224541f.mp3"}, "hundreds": {"say": "HUN-dridz", "def": "Many—more than one hundred but less than a thousand.", "zh": "數百，好幾百", "audio": "assets/2026-12-04/audio/w-hundreds-70bf56c3.mp3"}, "fifty": {"say": "FIF-tee", "def": "Fifty is five tens. It is the number after forty-nine.", "zh": "五十", "audio": "assets/2026-12-04/audio/w-fifty-36c05cee.mp3"}, "treasure": {"say": "TREZH-er", "def": "Something very special and important to people.", "zh": "寶藏，非常珍貴嘅嘢", "audio": "assets/2026-12-04/audio/w-treasure-a8847d2f.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-10</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Thursday, 10 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A New Dwarf Planet in Space!. Astronomers find a new dwarf planet far beyond Neptune. It is only one-third the size of Pluto. A computer helper called AI spots it in old space photos. A telescope in Hawaii checks the finding. It is a brand-new world in our solar system!" data-audio="assets/2026-12-10/audio/s1-786976ac.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/1-a-new-dwarf-planet-in-space.jpg" alt="A New Dwarf Planet in Space!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🪐</span><span>Beyond Neptune</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 A New Dwarf Planet in Space!</h2>
+        <p class="txt">Astronomers find a new <span class="word" data-w="dwarf planet">dwarf planet</span> far beyond <span class="word" data-w="Neptune">Neptune</span>.</p><p class="txt">It is only one-third the size of <span class="word" data-w="Pluto">Pluto</span>.</p><p class="txt">A computer helper called <span class="word" data-w="AI">AI</span> spots it in old space photos.</p><p class="txt">A <span class="word" data-w="telescope">telescope</span> in <span class="word" data-w="Hawaii">Hawaii</span> checks the finding.</p><p class="txt">It is a brand-new world in our solar system!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The AI helper found the dwarf planet in just five hours of searching old space photos!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Tiny Snakes Do Cartwheels!. Tiny snakes in Malaysia can do cartwheels! They are only as long as a pencil. When they feel scared, they curl up like a letter C. Then they flip and roll away fast, like little wheels. A camera caught them rolling. Their heads stay very still the whole time!" data-audio="assets/2026-12-10/audio/s2-2e98650d.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/2-tiny-snakes-do-cartwheels.jpg" alt="Tiny Snakes Do Cartwheels!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇲🇾</span><span>Malaysia</span></div>
+      </div>
+      <div class="body">
+        <h2>🐍 Tiny Snakes Do Cartwheels!</h2>
+        <p class="txt">Tiny snakes in <span class="word" data-w="Malaysia">Malaysia</span> can do <span class="word" data-w="cartwheels">cartwheels</span>!</p><p class="txt">They are only as long as a <span class="word" data-w="pencil">pencil</span>.</p><p class="txt">When they feel scared, they <span class="word" data-w="curl">curl</span> up like a letter C.</p><p class="txt">Then they flip and roll away fast, like little wheels.</p><p class="txt">A <span class="word" data-w="camera">camera</span> caught them rolling.</p><p class="txt">Their heads stay very still the whole time!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> These little snakes can roll as fast as a bicycle — about four to eight miles an hour!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/video-tiny-snakes-cartwheel" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Sleepy Mice Are Back in Wales!. Sleepy mice called dormice are back in Wales! Volunteers found tiny footprints in the woods. Dormice sleep all day and hibernate for half the year. They have fluffy tails and big dark eyes. Finding them means the woods are healthy and happy places!" data-audio="assets/2026-12-10/audio/s3-aeb24710.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/3-sleepy-mice-are-back-in-wales.jpg" alt="Sleepy Mice Are Back in Wales!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁷󠁬󠁳󠁿</span><span>Wales</span></div>
+      </div>
+      <div class="body">
+        <h2>🐭 Sleepy Mice Are Back in Wales!</h2>
+        <p class="txt">Sleepy mice called <span class="word" data-w="dormice">dormice</span> are back in <span class="word" data-w="Wales">Wales</span>!</p><p class="txt">Volunteers found tiny <span class="word" data-w="footprints">footprints</span> in the woods.</p><p class="txt">Dormice sleep all day and <span class="word" data-w="hibernate">hibernate</span> for half the year.</p><p class="txt">They have <span class="word" data-w="fluffy">fluffy</span> tails and big dark eyes.</p><p class="txt">Finding them means the woods are healthy and happy places!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Dormice sleep for half the year — they hibernate through the cold winter!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cmz742w13v29o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Teen Racer Wins Two Big Races!. Aaron Mehta is only 15 years old. He is the youngest winner in his car-racing league! He won two races in India this year. Aaron started with little go-karts at age 10. Now he dreams of racing in Formula 1, the biggest race in the world!" data-audio="assets/2026-12-10/audio/s4-7692ee95.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/4-a-teen-racer-wins-two-big-races.jpg" alt="A Teen Racer Wins Two Big Races!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇸🇬</span><span>Singapore</span></div>
+      </div>
+      <div class="body">
+        <h2>🏎️ A Teen Racer Wins Two Big Races!</h2>
+        <p class="txt"><span class="word" data-w="Aaron Mehta">Aaron Mehta</span> is only 15 years old.</p><p class="txt">He is the <span class="word" data-w="youngest">youngest</span> winner in his car-racing <span class="word" data-w="league">league</span>!</p><p class="txt">He won two races in <span class="word" data-w="India">India</span> this year.</p><p class="txt">Aaron started with little <span class="word" data-w="go-karts">go-karts</span> at age 10.</p><p class="txt">Now he dreams of racing in <span class="word" data-w="Formula 1">Formula 1</span>, the biggest race in the world!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Aaron won a free racing seat worth US$130,000 when he won a big competition in France!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.channelnewsasia.com/sport/formula-4-racing-f4-aaron-mehta-india-race-car-driver-6677226" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Beetle That Drinks Fog!. A little beetle in Namibia drinks fog! It climbs a sand dune at night. Then it stands on its head, like a gymnast. Tiny water drops from the fog roll down its back into its mouth. Scientists copy the beetle to catch water for people!" data-audio="assets/2026-12-10/audio/s5-80ddeae2.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/5-a-beetle-that-drinks-fog.jpg" alt="A Beetle That Drinks Fog!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇳🇦</span><span>Namibia</span></div>
+      </div>
+      <div class="body">
+        <h2>🪲 A Beetle That Drinks Fog!</h2>
+        <p class="txt">A little <span class="word" data-w="beetle">beetle</span> in <span class="word" data-w="Namibia">Namibia</span> drinks <span class="word" data-w="fog">fog</span>!</p><p class="txt">It climbs a sand <span class="word" data-w="dune">dune</span> at night.</p><p class="txt">Then it stands on its head, like a <span class="word" data-w="gymnast">gymnast</span>.</p><p class="txt">Tiny water drops from the fog roll down its back into its mouth.</p><p class="txt">Scientists copy the beetle to catch water for people!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> People build big nets called fog catchers to copy the beetle and get drinking water from fog!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Wasps Remember Faces!. Paper wasps can remember faces, just like people! They live in nests with hundreds of friends. So they learn each face to keep the nest safe and friendly. Special brain cells light up when a wasp sees a friend. Scientists say this is very much like how we see faces!" data-audio="assets/2026-12-10/audio/s6-ba75f646.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-10/6-wasps-remember-faces.jpg" alt="Wasps Remember Faces!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐝 Wasps Remember Faces!</h2>
+        <p class="txt">Paper <span class="word" data-w="wasps">wasps</span> can <span class="word" data-w="remember">remember</span> faces, just like people!</p><p class="txt">They live in <span class="word" data-w="nests">nests</span> with hundreds of friends.</p><p class="txt">So they learn each face to keep the nest safe and friendly.</p><p class="txt">Special <span class="word" data-w="brain">brain</span> <span class="word" data-w="cells">cells</span> light up when a wasp sees a friend.</p><p class="txt">Scientists say this is very much like how we see faces!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Scientists named the wasps&#x27; special brain cells &#x27;wasp cells&#x27; — just like the &#x27;face cells&#x27; in our own brains!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from Science News Explores, BBC, CNA, The Guardian, Smithsonian<br>
+    Made for a six-year-old reader · Thursday, 10 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"dwarf planet": {"say": "DWORF PLAN-et", "def": "A small round world that goes around the Sun.", "zh": "矮行星（圍住太陽轉嘅小型圓世界）", "audio": "assets/2026-12-10/audio/w-dwarf-planet-7a643d21.mp3"}, "neptune": {"say": "NEP-toon", "def": "A big blue planet far away in our solar system.", "zh": "海王星", "audio": "assets/2026-12-10/audio/w-neptune-1f91dc52.mp3"}, "pluto": {"say": "PLOO-toh", "def": "A small dwarf planet that is famous and far away.", "zh": "冥王星", "audio": "assets/2026-12-10/audio/w-pluto-6baf3e70.mp3"}, "ai": {"say": "ay-eye", "def": "A computer that can learn and do smart things.", "zh": "人工智能", "audio": "assets/2026-12-10/audio/w-ai-c1e27f5e.mp3"}, "hawaii": {"say": "huh-WY-ee", "def": "A group of islands in the Pacific Ocean, part of the USA.", "zh": "夏威夷（美國太平洋島群）", "audio": "assets/2026-12-10/audio/w-hawaii-00a78b9f.mp3"}, "telescope": {"say": "TEL-eh-skohp", "def": "A big tube that helps us see far-away things in space.", "zh": "望遠鏡", "audio": "assets/2026-12-10/audio/w-telescope-ec4898fd.mp3"}, "cartwheels": {"say": "KART-weelz", "def": "Tricks where you flip over sideways, like a wheel rolling.", "zh": "側手翻", "audio": "assets/2026-12-10/audio/w-cartwheels-840fa943.mp3"}, "malaysia": {"say": "muh-LAY-zhuh", "def": "A country in Southeast Asia with big green forests.", "zh": "馬來西亞", "audio": "assets/2026-12-10/audio/w-malaysia-f3dc8a34.mp3"}, "curl": {"say": "KURL", "def": "To bend or roll up into a round shape.", "zh": "捲起身", "audio": "assets/2026-12-10/audio/w-curl-08618749.mp3"}, "camera": {"say": "KAM-er-uh", "def": "A machine that takes pictures or movies.", "zh": "相機", "audio": "assets/2026-12-10/audio/w-camera-7ca9f033.mp3"}, "pencil": {"say": "PEN-sil", "def": "A thin stick that you use to write.", "zh": "鉛筆", "audio": "assets/2026-12-10/audio/w-pencil-b81bb2d5.mp3"}, "dormice": {"say": "DOR-mys", "def": "Tiny sleepy mice that live in woods and sleep a lot.", "zh": "睡鼠（樹林入面好鍾意瞓覺嘅細小鼠仔）", "audio": "assets/2026-12-10/audio/w-dormice-1199639d.mp3"}, "wales": {"say": "WALEZ", "def": "A green country next to England, with lots of mountains.", "zh": "威爾斯（英格蘭旁邊多山嘅地方）", "audio": "assets/2026-12-10/audio/w-wales-0fb4c8f6.mp3"}, "footprints": {"say": "FOOT-prints", "def": "Marks left on the ground by feet.", "zh": "腳印", "audio": "assets/2026-12-10/audio/w-footprints-14181485.mp3"}, "hibernate": {"say": "HY-ber-nayt", "def": "To sleep deeply for a long, cold time, like winter.", "zh": "冬眠", "audio": "assets/2026-12-10/audio/w-hibernate-7366a28e.mp3"}, "fluffy": {"say": "FLUF-ee", "def": "Soft and light, like a cloud or soft fur.", "zh": "毛茸茸", "audio": "assets/2026-12-10/audio/w-fluffy-63a35e99.mp3"}, "aaron mehta": {"say": "AIR-un MEH-tuh", "def": "A 15-year-old race car driver from Singapore.", "zh": "阿倫·梅塔（來自新加坡嘅15歲賽車手）", "audio": "assets/2026-12-10/audio/w-aaron-mehta-37160278.mp3"}, "youngest": {"say": "YUNG-gest", "def": "The one who is least old — here, the youngest driver to win.", "zh": "最年輕", "audio": "assets/2026-12-10/audio/w-youngest-a3a94790.mp3"}, "league": {"say": "LEEG", "def": "A group of teams or drivers who race against each other.", "zh": "聯賽（一齊比賽嘅車手組合）", "audio": "assets/2026-12-10/audio/w-league-1f530e78.mp3"}, "india": {"say": "IN-dee-uh", "def": "A big country in Asia.", "zh": "印度", "audio": "assets/2026-12-10/audio/w-india-f5a6c966.mp3"}, "go-karts": {"say": "GOH-karts", "def": "Small, low racing cars that kids can drive.", "zh": "小型賽車（小朋友玩嘅細賽車）", "audio": "assets/2026-12-10/audio/w-go-karts-f33e279b.mp3"}, "formula 1": {"say": "FOR-myoo-luh WUN", "def": "The most famous and fastest car race in the world.", "zh": "一級方程式（世界最出名最快嘅賽車比賽）", "audio": "assets/2026-12-10/audio/w-formula-1-2e1bba75.mp3"}, "beetle": {"say": "BEE-tl", "def": "An insect with a hard shell on its back.", "zh": "甲蟲", "audio": "assets/2026-12-10/audio/w-beetle-8c1c4ee5.mp3"}, "namibia": {"say": "nuh-MIB-ee-uh", "def": "A country in Africa with a big desert called the Namib.", "zh": "納米比亞（非洲國家）", "audio": "assets/2026-12-10/audio/w-namibia-53243e19.mp3"}, "fog": {"say": "FOG", "def": "A soft grey cloud that sits low near the ground.", "zh": "霧", "audio": "assets/2026-12-10/audio/w-fog-d44706e3.mp3"}, "dune": {"say": "DOON", "def": "A hill made of sand.", "zh": "沙丘", "audio": "assets/2026-12-10/audio/w-dune-3a798738.mp3"}, "gymnast": {"say": "JIM-nast", "def": "A person who does flips and tricks, like in the Olympics.", "zh": "體操運動員", "audio": "assets/2026-12-10/audio/w-gymnast-57700efc.mp3"}, "wasps": {"say": "WOSPZ", "def": "Insects with wings and a small waist; some can sting.", "zh": "黃蜂（有翼、細腰嘅昆蟲）", "audio": "assets/2026-12-10/audio/w-wasps-ddd5579d.mp3"}, "remember": {"say": "rih-MEM-ber", "def": "To keep something in your mind.", "zh": "記得", "audio": "assets/2026-12-10/audio/w-remember-f7a8bcad.mp3"}, "nests": {"say": "NESTZ", "def": "Homes that some animals build, like a wasp nest.", "zh": "巢穴（動物起嘅屋）", "audio": "assets/2026-12-10/audio/w-nests-f27dba23.mp3"}, "cells": {"say": "SELZ", "def": "The tiny building blocks of your brain and body.", "zh": "細胞（腦同身體嘅細微構成單位）", "audio": "assets/2026-12-10/audio/w-cells-5e41079d.mp3"}, "brain": {"say": "BRAYN", "def": "The part inside your head that helps you think.", "zh": "大腦", "audio": "assets/2026-12-10/audio/w-brain-36958788.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-06</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Sunday, 6 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Spaceship Tastes an Asteroid!. China&#x27;s Tianwen-2 spaceship landed on a small asteroid. Asteroids are big rocks that circle the Sun. On Saturday, it used a brush and gas to scoop up dust and samples. Spaceships bring samples back to Earth. Scientists call asteroids space fossils." data-audio="assets/2026-12-06/audio/s1-269ea398.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/1-a-spaceship-tastes-an-asteroid.jpg" alt="A Spaceship Tastes an Asteroid!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🪐</span><span>Outer Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 A Spaceship Tastes an Asteroid!</h2>
+        <p class="txt">China&#x27;s <span class="word" data-w="Tianwen-2">Tianwen-2</span> spaceship landed on a small <span class="word" data-w="asteroid">asteroid</span>.</p><p class="txt">Asteroids are big rocks that circle the Sun.</p><p class="txt">On Saturday, it used a brush and gas to scoop up dust and <span class="word" data-w="samples">samples</span>.</p><p class="txt">Spaceships bring samples back to <span class="word" data-w="Earth">Earth</span>.</p><p class="txt">Scientists call asteroids space <span class="word" data-w="fossils">fossils</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This asteroid also appears to circle Earth as both travel around the Sun. Scientists call it a quasi-satellite.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1880429-20261206.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="He&#x27;s the Fastest Swimmer Ever!. Léon Marchand is a swimmer from France. He set a new world record in Beijing, China. He swam the 400-metre medley race very fast. His time was 3 minutes and 52 seconds. That is two seconds faster than the old record." data-audio="assets/2026-12-06/audio/s2-96cd61ad.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/2-he-s-the-fastest-swimmer-ever.jpg" alt="He&#x27;s the Fastest Swimmer Ever!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇨🇳</span><span>Beijing, China</span></div>
+      </div>
+      <div class="body">
+        <h2>🏊 He&#x27;s the Fastest Swimmer Ever!</h2>
+        <p class="txt">Léon Marchand is a <span class="word" data-w="swimmer">swimmer</span> from France.</p><p class="txt">He set a new world <span class="word" data-w="record">record</span> in <span class="word" data-w="Beijing">Beijing</span>, China.</p><p class="txt">He swam the 400-metre <span class="word" data-w="medley">medley</span> race very fast.</p><p class="txt">His time was 3 minutes and 52 seconds.</p><p class="txt">That is two seconds faster than the old record.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Another swimmer, Kate Douglass from the USA, also set a world record at the same swimming meet.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1880446-20261205.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="So Many Dolphins in Scotland!. Lots of common dolphins now swim near Scotland. Researchers saw 80 times more dolphins than in 2003. People even see dolphins in winter now. That used to be very rare. Warmer seas may be the reason why." data-audio="assets/2026-12-06/audio/s3-5017b903.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/3-so-many-dolphins-in-scotland.jpg" alt="So Many Dolphins in Scotland!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁳󠁣󠁴󠁿</span><span>Scotland</span></div>
+      </div>
+      <div class="body">
+        <h2>🐬 So Many Dolphins in Scotland!</h2>
+        <p class="txt">Lots of common <span class="word" data-w="dolphins">dolphins</span> now swim near <span class="word" data-w="Scotland">Scotland</span>.</p><p class="txt"><span class="word" data-w="Researchers">Researchers</span> saw 80 times more dolphins than in 2003.</p><p class="txt">People even see dolphins in winter now.</p><p class="txt">That used to be very <span class="word" data-w="rare">rare</span>.</p><p class="txt">Warmer seas may be the reason why.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> People can use a phone app to tell scientists whenever they spot a dolphin or a whale.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6930ve0l0djo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Bridge for Big Cats!. A big new bridge for animals just opened in the USA. It crosses ten lanes of a busy road. It is the biggest animal bridge in the world. Mountain lions and other animals can cross it safely. The bridge took four years to build." data-audio="assets/2026-12-06/audio/s4-59111fd2.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/4-a-bridge-for-big-cats.jpg" alt="A Bridge for Big Cats!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>Los Angeles, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🦁 A Bridge for Big Cats!</h2>
+        <p class="txt">A big new <span class="word" data-w="bridge">bridge</span> for animals just opened in the USA.</p><p class="txt">It crosses ten <span class="word" data-w="lanes">lanes</span> of a <span class="word" data-w="busy">busy</span> road.</p><p class="txt">It is the biggest animal bridge in the world.</p><p class="txt"><span class="word" data-w="mountain lions">Mountain lions</span> and other animals can cross it safely.</p><p class="txt">The bridge took four years to <span class="word" data-w="build">build</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Cameras help scientists watch the animals. Bobcats, grey foxes and deer have already been seen near the bridge.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cr782v6jw07po" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Hairy Trick for Healthy Lungs!. Scorpions hunt in the dark with tiny hairs. Tiny hairs on their claws feel the air moving. Engineers copied that idea to make a new sensor. The sensor is as small as a pencil eraser. It can tell a healthy breath from a sick breath. It might find breathing problems early." data-audio="assets/2026-12-06/audio/s5-8e5ae7ae.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/5-a-hairy-trick-for-healthy-lungs.jpg" alt="A Hairy Trick for Healthy Lungs!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>🦂 A Hairy Trick for Healthy Lungs!</h2>
+        <p class="txt"><span class="word" data-w="Scorpions">Scorpions</span> hunt in the dark with tiny hairs.</p><p class="txt">Tiny hairs on their <span class="word" data-w="claws">claws</span> feel the air moving.</p><p class="txt"><span class="word" data-w="Engineers">Engineers</span> copied that idea to make a new <span class="word" data-w="sensor">sensor</span>.</p><p class="txt">The sensor is as small as a pencil <span class="word" data-w="eraser">eraser</span>.</p><p class="txt">It can tell a healthy breath from a sick breath.</p><p class="txt">It might find breathing problems early.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Scorpion hairs are so sensitive they can feel a moth flying by in the dark.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Running a Marathon in Space!. An astronaut named Anil Menon ran a marathon in space! The NASA astronaut ran 26 miles on a treadmill. His treadmill sits on the space station, far above Earth. Bungee cords and straps kept him safe. He ran to help sick children. Only two other people have done this before." data-audio="assets/2026-12-06/audio/s6-6f184b99.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-06/6-running-a-marathon-in-space.jpg" alt="Running a Marathon in Space!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🪐</span><span>Outer Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🏃 Running a Marathon in Space!</h2>
+        <p class="txt">An <span class="word" data-w="astronaut">astronaut</span> named Anil Menon ran a <span class="word" data-w="marathon">marathon</span> in space!</p><p class="txt">The <span class="word" data-w="NASA">NASA</span> astronaut ran 26 miles on a <span class="word" data-w="treadmill">treadmill</span>.</p><p class="txt">His treadmill sits on the space station, far above Earth.</p><p class="txt"><span class="word" data-w="Bungee cords">Bungee cords</span> and straps kept him safe.</p><p class="txt">He ran to help sick children.</p><p class="txt">Only two other people have done this before.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Anil&#x27;s wife Anna is also an astronaut. She wrote a space storybook for children.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, BBC Newsround, Science News Explores, The Guardian<br>
+    Made for a six-year-old reader · Sunday, 6 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"tianwen-2": {"say": "TEN-wen-TOO", "def": "China's spaceship that went to visit an asteroid.", "zh": "「天問二號」探測器", "audio": "assets/2026-12-06/audio/w-tianwen-2-acc7a2bf.mp3"}, "asteroid": {"say": "AS-ter-oid", "def": "A big rock that circles the Sun in space.", "zh": "小行星", "audio": "assets/2026-12-06/audio/w-asteroid-38e4ad1b.mp3"}, "samples": {"say": "SAM-puls", "def": "Pieces of dust and rock a spaceship brings back.", "zh": "樣本（採集到嘅塵土同碎石）", "audio": "assets/2026-12-06/audio/w-samples-985f060f.mp3"}, "earth": {"say": "URTH", "def": "The planet where we live.", "zh": "地球", "audio": "assets/2026-12-06/audio/w-earth-fd5614c0.mp3"}, "fossils": {"say": "FOSS-uls", "def": "Old remains that teach us about the past.", "zh": "化石", "audio": "assets/2026-12-06/audio/w-fossils-19cd642a.mp3"}, "léon marchand": {"say": "LAY-on mar-SHOND", "def": "A very fast swimmer from France.", "zh": "法國泳手里安・馬桑", "audio": "assets/2026-12-06/audio/w-l-on-marchand-1a29842e.mp3"}, "swimmer": {"say": "SWIM-er", "def": "A person who swims, usually in races.", "zh": "泳手", "audio": "assets/2026-12-06/audio/w-swimmer-a1477ab0.mp3"}, "beijing": {"say": "BAY-jing", "def": "The capital city of China.", "zh": "北京", "audio": "assets/2026-12-06/audio/w-beijing-1ae53ef9.mp3"}, "medley": {"say": "MED-lee", "def": "A race where swimmers use different swimming styles.", "zh": "混合泳", "audio": "assets/2026-12-06/audio/w-medley-348c610a.mp3"}, "record": {"say": "REH-kord", "def": "The best time that anyone has ever done.", "zh": "紀錄（最佳成績）", "audio": "assets/2026-12-06/audio/w-record-018bd8f0.mp3"}, "dolphins": {"say": "DOL-fins", "def": "Smart sea animals that swim and jump.", "zh": "海豚", "audio": "assets/2026-12-06/audio/w-dolphins-d4540e99.mp3"}, "scotland": {"say": "SKOT-land", "def": "A country in the north of the United Kingdom.", "zh": "蘇格蘭", "audio": "assets/2026-12-06/audio/w-scotland-0dbae368.mp3"}, "researchers": {"say": "REE-serch-ers", "def": "Scientists who study and find things out.", "zh": "研究人員", "audio": "assets/2026-12-06/audio/w-researchers-c31fbe76.mp3"}, "rare": {"say": "RAIR", "def": "Something that you do not see very often.", "zh": "罕見", "audio": "assets/2026-12-06/audio/w-rare-2977bd75.mp3"}, "bridge": {"say": "BRIJ", "def": "A road built high over a road or river.", "zh": "橋", "audio": "assets/2026-12-06/audio/w-bridge-5c35c97b.mp3"}, "mountain lions": {"say": "MOUN-tin LY-onz", "def": "Big wild cats that live in America.", "zh": "美洲獅", "audio": "assets/2026-12-06/audio/w-mountain-lions-d34b5710.mp3"}, "lanes": {"say": "LAYNZ", "def": "The strips of a road that cars drive in.", "zh": "行車線", "audio": "assets/2026-12-06/audio/w-lanes-a1c1933d.mp3"}, "busy": {"say": "BIZ-ee", "def": "Full of cars, people or things.", "zh": "繁忙", "audio": "assets/2026-12-06/audio/w-busy-c60364f6.mp3"}, "build": {"say": "BILD", "def": "To make something, like a bridge or a house.", "zh": "建造", "audio": "assets/2026-12-06/audio/w-build-7c34c1aa.mp3"}, "scorpions": {"say": "SKOR-pee-unz", "def": "Small animals with claws and a stinging tail.", "zh": "蠍子", "audio": "assets/2026-12-06/audio/w-scorpions-cec53c7a.mp3"}, "claws": {"say": "KLORZ", "def": "The sharp pincers that some animals hold things with.", "zh": "鉗（蠍子嘅鉗）", "audio": "assets/2026-12-06/audio/w-claws-15901d52.mp3"}, "engineers": {"say": "en-juh-NEERZ", "def": "People who design and build machines.", "zh": "工程師", "audio": "assets/2026-12-06/audio/w-engineers-5d8ef9cb.mp3"}, "sensor": {"say": "SEN-sor", "def": "A tool that feels or measures something.", "zh": "感應器", "audio": "assets/2026-12-06/audio/w-sensor-7998d37a.mp3"}, "eraser": {"say": "ee-RAY-ser", "def": "The rubber thing you use to rub out pencil marks.", "zh": "擦膠", "audio": "assets/2026-12-06/audio/w-eraser-4f581d65.mp3"}, "astronaut": {"say": "AS-troh-nawt", "def": "A person who travels into space.", "zh": "太空人", "audio": "assets/2026-12-06/audio/w-astronaut-543df662.mp3"}, "marathon": {"say": "MAIR-uh-thon", "def": "A very long running race of about 26 miles.", "zh": "馬拉松", "audio": "assets/2026-12-06/audio/w-marathon-fa04ecf3.mp3"}, "nasa": {"say": "NA-suh", "def": "The USA's space agency.", "zh": "美國太空總署", "audio": "assets/2026-12-06/audio/w-nasa-b48f6728.mp3"}, "treadmill": {"say": "TRED-mil", "def": "A machine you run on without moving forward.", "zh": "跑步機", "audio": "assets/2026-12-06/audio/w-treadmill-d028ba92.mp3"}, "bungee cords": {"say": "BUN-jee KORDZ", "def": "Stretchy cords that hold things in place.", "zh": "彈力繩", "audio": "assets/2026-12-06/audio/w-bungee-cords-4283eaf4.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

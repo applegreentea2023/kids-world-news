@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-03</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Thursday, 3 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Very Big Camel with Big Teeth!. A giant camel once walked in North America. It was ten feet tall — taller than a door! It had long teeth like fangs and a neck like a giraffe. But it did not drink blood. It ate plants. Only male camels had the fang teeth." data-audio="assets/2026-12-03/audio/s1-5f1f6af6.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/1-a-very-big-camel-with-big-teeth.jpg" alt="A Very Big Camel with Big Teeth!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇺🇸</span><span>North America</span></div>
+      </div>
+      <div class="body">
+        <h2>🐫 A Very Big Camel with Big Teeth!</h2>
+        <p class="txt">A giant <span class="word" data-w="camel">camel</span> once walked in <span class="word" data-w="North America">North America</span>.</p><p class="txt">It was ten feet tall — taller than a door!</p><p class="txt">It had long teeth like <span class="word" data-w="fangs">fangs</span> and a neck like a giraffe.</p><p class="txt">But it did not drink blood. It ate plants.</p><p class="txt">Only <span class="word" data-w="male">male</span> camels had the fang teeth.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Camels first came from North America millions of years ago!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Fifty Thousand New Trees for Texas!. Fifty thousand new trees are coming to Texas, USA! Volunteers collected 850,000 seeds to grow them. The trees are called bald cypress. Floods once washed the riverbank bare. Now people plant little trees to bring it back to life. Birds and fish will love their new forest." data-audio="assets/2026-12-03/audio/s2-f866bbf1.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/2-fifty-thousand-new-trees-for-texas.jpg" alt="Fifty Thousand New Trees for Texas!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇺🇸</span><span>Texas, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🌳 Fifty Thousand New Trees for Texas!</h2>
+        <p class="txt">Fifty thousand new trees are coming to <span class="word" data-w="Texas">Texas</span>, USA!</p><p class="txt"><span class="word" data-w="volunteers">Volunteers</span> collected 850,000 <span class="word" data-w="seeds">seeds</span> to grow them.</p><p class="txt">The trees are called <span class="word" data-w="bald cypress">bald cypress</span>.</p><p class="txt">Floods once washed the riverbank bare.</p><p class="txt">Now people plant little trees to bring it back to life.</p><p class="txt">Birds and fish will love their new forest.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Bald cypress trees can live for hundreds of years!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Machines That Catch Ocean Plastic!. Big machines now catch plastic in Mumbai, India. They float on the water like friendly gates. Two machines took out 120 tonnes of trash. That is as heavy as twenty elephants! The city will add nine more machines. The plan is to stop plastic from reaching the sea." data-audio="assets/2026-12-03/audio/s3-1a48d6ee.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/3-machines-that-catch-ocean-plastic.jpg" alt="Machines That Catch Ocean Plastic!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇮🇳</span><span>Mumbai, India</span></div>
+      </div>
+      <div class="body">
+        <h2>🌊 Machines That Catch Ocean Plastic!</h2>
+        <p class="txt">Big machines now catch <span class="word" data-w="plastic">plastic</span> in <span class="word" data-w="Mumbai">Mumbai</span>, <span class="word" data-w="India">India</span>.</p><p class="txt">They float on the water like friendly gates.</p><p class="txt">Two machines took out 120 <span class="word" data-w="tonnes">tonnes</span> of trash.</p><p class="txt">That is as heavy as twenty elephants!</p><p class="txt">The city will add nine more machines.</p><p class="txt">The plan is to stop plastic from reaching the sea.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> About 5,000 tonnes of plastic flow from Mumbai into the sea each year.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.channelnewsasia.com/asia/mumbai-fight-plastic-pollution-plans-waste-interceptors-6601656" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Spaceship Reaches Mercury!. A spaceship called BepiColombo reached Mercury! It flew for eight years to get there. Mercury is the smallest planet in the sky. The ship will circle the planet and take photos. Two small explorers will separate in December." data-audio="assets/2026-12-03/audio/s4-5bde9a53.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/4-a-spaceship-reaches-mercury.jpg" alt="A Spaceship Reaches Mercury!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🪐</span><span>Mercury (space)</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 A Spaceship Reaches Mercury!</h2>
+        <p class="txt">A <span class="word" data-w="spaceship">spaceship</span> called <span class="word" data-w="BepiColombo">BepiColombo</span> reached <span class="word" data-w="Mercury">Mercury</span>!</p><p class="txt">It flew for eight years to get there.</p><p class="txt">Mercury is the smallest <span class="word" data-w="planet">planet</span> in the sky.</p><p class="txt">The ship will circle the planet and take photos.</p><p class="txt">Two small explorers will <span class="word" data-w="separate">separate</span> in December.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> BepiColombo used nine flybys of other planets to slow down on its way!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Stars to See in December!. December has amazing sights in the night sky! You can see planets with your own eyes. Mars, Jupiter, and Venus shine near the Moon. On 13 December, shooting stars will zoom by. On Christmas Eve, a supermoon will glow extra big!" data-audio="assets/2026-12-03/audio/s5-3a673dfa.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/5-stars-to-see-in-december.jpg" alt="Stars to See in December!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🌙</span><span>The night sky</span></div>
+      </div>
+      <div class="body">
+        <h2>⭐ Stars to See in December!</h2>
+        <p class="txt">December has amazing sights in the night sky!</p><p class="txt">You can see <span class="word" data-w="planets">planets</span> with your own eyes.</p><p class="txt"><span class="word" data-w="Mars">Mars</span>, <span class="word" data-w="Jupiter">Jupiter</span>, and <span class="word" data-w="Venus">Venus</span> shine near the Moon.</p><p class="txt">On 13 December, <span class="word" data-w="shooting stars">shooting stars</span> will zoom by.</p><p class="txt">On Christmas Eve, a <span class="word" data-w="supermoon">supermoon</span> will glow extra big!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The Geminid shower is the strongest meteor shower of the year!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cq23jekxp7jgo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Hong Kong&#x27;s Hottest December Day!. Hong Kong just had its hottest December day ever! It was 28.9 degrees — as warm as summer! December is usually cool, so this is a record. People took off their jackets and enjoyed the sun." data-audio="assets/2026-12-03/audio/s6-71b0f8fd.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-03/6-hong-kong-s-hottest-december-day.jpg" alt="Hong Kong&#x27;s Hottest December Day!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🌡️ Hong Kong&#x27;s Hottest December Day!</h2>
+        <p class="txt"><span class="word" data-w="Hong Kong">Hong Kong</span> just had its hottest <span class="word" data-w="December">December</span> day ever!</p><p class="txt">It was 28.9 <span class="word" data-w="degrees">degrees</span> — as warm as summer!</p><p class="txt">December is usually cool, so this is a <span class="word" data-w="record">record</span>.</p><p class="txt">People took off their jackets and enjoyed the sun.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This warm day comes after Hong Kong&#x27;s warmest autumn ever recorded.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from CNA, SCMP, BBC, ESA, Smithsonian, Good News Network<br>
+    Made for a six-year-old reader · Thursday, 3 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"camel": {"say": "KAM-ul", "def": "A big animal with a hump that lives in hot, dry places.", "zh": "駱駝", "audio": "assets/2026-12-03/audio/w-camel-a9ed24cd.mp3"}, "north america": {"say": "nor-THuh-MER-i-kuh", "def": "A big part of the world with countries like the USA.", "zh": "北美洲", "audio": "assets/2026-12-03/audio/w-north-america-21700716.mp3"}, "fangs": {"say": "FANGZ", "def": "Very long, sharp teeth.", "zh": "尖牙", "audio": "assets/2026-12-03/audio/w-fangs-f465e14a.mp3"}, "male": {"say": "MAYL", "def": "A boy animal or person.", "zh": "雄性", "audio": "assets/2026-12-03/audio/w-male-b574c1c3.mp3"}, "texas": {"say": "TEK-sus", "def": "A big state in the USA.", "zh": "德克薩斯州", "audio": "assets/2026-12-03/audio/w-texas-6b419ec5.mp3"}, "volunteers": {"say": "vol-un-TEERZ", "def": "People who help without being paid.", "zh": "義工", "audio": "assets/2026-12-03/audio/w-volunteers-20c7e43f.mp3"}, "seeds": {"say": "SEEDZ", "def": "Little things that grow into new plants.", "zh": "種子", "audio": "assets/2026-12-03/audio/w-seeds-39771a4b.mp3"}, "bald cypress": {"say": "BOLD SY-press", "def": "A big tree that loves wet ground and turns orange in autumn.", "zh": "落羽杉", "audio": "assets/2026-12-03/audio/w-bald-cypress-d37c9369.mp3"}, "mumbai": {"say": "mum-BYE", "def": "A very big city in India.", "zh": "孟買", "audio": "assets/2026-12-03/audio/w-mumbai-cfb1da5e.mp3"}, "india": {"say": "IN-dee-uh", "def": "A big country in Asia.", "zh": "印度", "audio": "assets/2026-12-03/audio/w-india-f5a6c966.mp3"}, "plastic": {"say": "PLAS-tik", "def": "A light material used for bottles and bags.", "zh": "塑膠", "audio": "assets/2026-12-03/audio/w-plastic-17169f29.mp3"}, "tonnes": {"say": "TUHNZ", "def": "A weight. One tonne is as heavy as a small car.", "zh": "噸", "audio": "assets/2026-12-03/audio/w-tonnes-d9d47d30.mp3"}, "bepicolombo": {"say": "BEP-ee-koh-LOM-boh", "def": "The name of a spaceship that went to Mercury.", "zh": "比皮科倫坡號", "audio": "assets/2026-12-03/audio/w-bepicolombo-bb6f9c11.mp3"}, "mercury": {"say": "MER-kyuh-ree", "def": "The smallest planet, the one closest to the Sun.", "zh": "水星", "audio": "assets/2026-12-03/audio/w-mercury-70c86fad.mp3"}, "spaceship": {"say": "SPAYS-ship", "def": "A machine that flies into space.", "zh": "太空船", "audio": "assets/2026-12-03/audio/w-spaceship-a0f74f6b.mp3"}, "planet": {"say": "PLAN-it", "def": "A big ball that goes around the Sun.", "zh": "行星", "audio": "assets/2026-12-03/audio/w-planet-c673b883.mp3"}, "separate": {"say": "SEP-er-ate", "def": "To split into two parts.", "zh": "分開", "audio": "assets/2026-12-03/audio/w-separate-f51345d8.mp3"}, "planets": {"say": "PLAN-its", "def": "Big balls that go around the Sun.", "zh": "行星", "audio": "assets/2026-12-03/audio/w-planets-63be7110.mp3"}, "mars": {"say": "MARZ", "def": "The red planet.", "zh": "火星", "audio": "assets/2026-12-03/audio/w-mars-9031a6d0.mp3"}, "jupiter": {"say": "JOO-pih-ter", "def": "The biggest planet.", "zh": "木星", "audio": "assets/2026-12-03/audio/w-jupiter-b519ad1b.mp3"}, "venus": {"say": "VEE-nus", "def": "The brightest planet, like a bright star.", "zh": "金星", "audio": "assets/2026-12-03/audio/w-venus-bab8bb6a.mp3"}, "shooting stars": {"say": "SHOO-ting STARZ", "def": "Fast streaks of light in the night sky.", "zh": "流星", "audio": "assets/2026-12-03/audio/w-shooting-stars-f8b8679f.mp3"}, "supermoon": {"say": "SOO-per-moon", "def": "A full Moon that looks bigger and brighter.", "zh": "超級月亮", "audio": "assets/2026-12-03/audio/w-supermoon-f31e48d0.mp3"}, "hong kong": {"say": "HONG KONG", "def": "The city where we live!", "zh": "香港", "audio": "assets/2026-12-03/audio/w-hong-kong-0c3f0c08.mp3"}, "december": {"say": "dee-SEM-ber", "def": "The last month of the year.", "zh": "十二月", "audio": "assets/2026-12-03/audio/w-december-6ecedba7.mp3"}, "degrees": {"say": "duh-GREEZ", "def": "How we measure how hot or cold it is.", "zh": "度", "audio": "assets/2026-12-03/audio/w-degrees-58495fd9.mp3"}, "record": {"say": "REH-kord", "def": "The best or biggest number ever.", "zh": "紀錄", "audio": "assets/2026-12-03/audio/w-record-018bd8f0.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

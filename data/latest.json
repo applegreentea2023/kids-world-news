@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-11",
+ "h1": "News for Me!",
+ "sub": "Six true stories from Hong Kong, Asia, and the world",
+ "credits": "RTHK, SCMP, ESA, BBC, Smithsonian, Guardian",
+ "stories": [
+  {
+   "headline": "The World's Biggest Tunnel Machine!",
+   "emoji": "🚇",
+   "place": "China",
+   "flag": "🇨🇳",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1881007_1_L_20261210121515.jpg",
+   "image_query": "tunnel boring machine",
+   "body": [
+    "China has a super-long train tunnel!",
+    "A giant machine named Linghang dug it.",
+    "The machine is the biggest tunnelling machine in the world.",
+    "It dug 13 kilometres under the Yangtze River.",
+    "That is as long as 130 football fields.",
+    "The tunnel will carry super-fast trains."
+   ],
+   "glossary": {
+    "Linghang": {
+     "say": "LING-hang",
+     "def": "The name of the giant digging machine.",
+     "zh": "「領航」——巨型隧道掘進機嘅名"
+    },
+    "tunnel": {
+     "say": "TUN-ul",
+     "def": "A long hole under the ground or water that trains can go through.",
+     "zh": "隧道（地底或水底嘅通道）"
+    },
+    "Yangtze": {
+     "say": "YANG-tsee",
+     "def": "A very long river in China.",
+     "zh": "長江（中國一條好長嘅河）"
+    },
+    "machine": {
+     "say": "muh-SHEEN",
+     "def": "A thing made by people that does work, like a digger or a car.",
+     "zh": "機器（人類整出嚟做嘢嘅工具）"
+    },
+    "China": {
+     "say": "CHY-nuh",
+     "def": "A big country in Asia. Hong Kong is part of China.",
+     "zh": "中國（亞洲一個大國家）"
+    }
+   },
+   "fun_fact": "Linghang started digging in April 2024 and finished in December 2026 — it worked for more than two years!",
+   "image": "assets/2026-12-11/1-the-world-s-biggest-tunnel-machine.jpg"
+  },
+  {
+   "headline": "Hong Kong Makes Tiny Computer Chips!",
+   "emoji": "💻",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/26d9a632-d33f-4aef-aaea-0d62abfb1b0a_4534a67b.jpg?itok=Hb81s5wd&v=1796968514",
+   "image_query": "computer chip semiconductor",
+   "body": [
+    "Hong Kong has a new little factory for computer chips!",
+    "The chips are smaller than your fingernail.",
+    "Scientists will test new chips there.",
+    "It is called a pilot line.",
+    "Good chips can then be made in big factories.",
+    "The chips may go inside phones, cars and toys."
+   ],
+   "glossary": {
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "A busy city in Asia, where we live.",
+     "zh": "香港（我哋住嘅城市）"
+    },
+    "chips": {
+     "say": "CHIPS",
+     "def": "Tiny parts inside machines that help them think. Computers have chips.",
+     "zh": "晶片（電子產品入面幫佢諗嘢嘅細零件）"
+    },
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who ask questions and test ideas to learn about the world.",
+     "zh": "科學家（做實驗、探索世界嘅人）"
+    },
+    "factory": {
+     "say": "FAK-tuh-ree",
+     "def": "A big building where people make things.",
+     "zh": "工廠（製造產品嘅大樓）"
+    },
+    "pilot line": {
+     "say": "PY-let LINE",
+     "def": "A small factory line where scientists test how to make something new.",
+     "zh": "試驗生產線（先試造新產品嘅小型生產線）"
+    }
+   },
+   "fun_fact": "These chips are called 'third-generation semiconductors' — they can handle lots of power without getting too hot, so electric cars like them!",
+   "image": "assets/2026-12-11/2-hong-kong-makes-tiny-computer-chips.jpg"
+  },
+  {
+   "headline": "Four Kinds of Velociraptor!",
+   "emoji": "🦖",
+   "place": "Mongolia",
+   "flag": "🇲🇳",
+   "article_url": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/S2kUrzwdpZy0KzuAWqQ9QpuPhGA=/1026x684/filters:focal%281350x746:1351x747%29/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/29/c9/29c9caa2-389f-4897-a32b-4b2e59c31c79/velociraptor_final.jpg",
+   "image_query": "velociraptor dinosaur",
+   "body": [
+    "Velociraptors may be four different kinds of dinosaur!",
+    "A computer studied ten old skulls.",
+    "It learned by looking at alligator skulls.",
+    "It found big differences.",
+    "A Velociraptor was small — only as big as a turkey.",
+    "They lived in Mongolia long, long ago."
+   ],
+   "glossary": {
+    "Velociraptor": {
+     "say": "veh-LOSS-ee-rap-tor",
+     "def": "A small dinosaur with sharp claws and teeth.",
+     "zh": "迅猛龍（一種有尖爪尖牙嘅小型恐龍）"
+    },
+    "dinosaur": {
+     "say": "DY-nuh-sor",
+     "def": "An animal that lived long ago. Some were big, some were small.",
+     "zh": "恐龍（好耐以前生活嘅動物）"
+    },
+    "skulls": {
+     "say": "SKULZ",
+     "def": "The bones of the head.",
+     "zh": "頭骨（頭部嘅骨）"
+    },
+    "alligator": {
+     "say": "AL-ih-gay-ter",
+     "def": "A big reptile with a long mouth that lives near water.",
+     "zh": "短吻鱷（住喺水邊、嘴好長嘅大爬蟲）"
+    },
+    "Mongolia": {
+     "say": "mon-GOH-lee-uh",
+     "def": "A country in Asia, near China.",
+     "zh": "蒙古（亞洲一個國家，喺中國附近）"
+    }
+   },
+   "fun_fact": "One of the new species is named after the Mongolian word for volcano!",
+   "image": "assets/2026-12-11/3-four-kinds-of-velociraptor.jpg"
+  },
+  {
+   "headline": "Animals in Funny Photos Win Prizes!",
+   "emoji": "📸",
+   "place": "Worldwide",
+   "flag": "🌍",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cm0rk2x427v9o",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b79/live/9b337130-f3c6-11f1-a11e-7d1d67700488.jpg",
+   "image_query": "funny owl squirrel",
+   "body": [
+    "Funny animal photos won big prizes!",
+    "One photo shows a squirrel jumping on a baby owl.",
+    "The owl fell out of the tree three times!",
+    "Another photo shows a bird with its head stuck in a flower.",
+    "The Comedy Wildlife Awards give prizes for the funniest animal pictures.",
+    "Animals can be so silly!"
+   ],
+   "glossary": {
+    "prizes": {
+     "say": "PRY-zez",
+     "def": "Gifts you get for doing something very well.",
+     "zh": "獎品（做得好就得到嘅禮物）"
+    },
+    "squirrel": {
+     "say": "SKWIR-ul",
+     "def": "A small animal with a big fluffy tail that climbs trees.",
+     "zh": "松鼠（有條大毛尾、會爬樹嘅小動物）"
+    },
+    "owl": {
+     "say": "OWL",
+     "def": "A bird with big eyes that often wakes up at night.",
+     "zh": "貓頭鷹（眼大大、夜晚出動嘅雀仔）"
+    },
+    "Awards": {
+     "say": "uh-WORDZ",
+     "def": "Prizes given to the best.",
+     "zh": "獎項（頒俾最叻嗰個嘅獎）"
+    },
+    "funny": {
+     "say": "FUN-ee",
+     "def": "Something that makes you laugh.",
+     "zh": "好笑嘅（令人笑嘅嘢）"
+    }
+   },
+   "fun_fact": "A girl younger than 16 took one of the winning photos — it shows a sunbird with its head stuck in a flower petal!",
+   "image": "assets/2026-12-11/4-animals-in-funny-photos-win-prizes.jpg"
+  },
+  {
+   "headline": "Two Spacecraft Now Circle Mercury!",
+   "emoji": "🛰️",
+   "place": "Mercury",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BepiColombo_spacecraft_stack_ESA380846.jpg/960px-BepiColombo_spacecraft_stack_ESA380846.jpg",
+   "image_query": "BepiColombo Mercury spacecraft",
+   "body": [
+    "Two spacecraft now circle the planet Mercury!",
+    "They flew in space for eight years.",
+    "The two ships were stuck together for the trip.",
+    "On 9 December, they separated.",
+    "Now they work as two different spacecraft.",
+    "Soon they will send pictures back to Earth!"
+   ],
+   "glossary": {
+    "Mercury": {
+     "say": "MER-kyuh-ree",
+     "def": "The smallest planet, and the one closest to the Sun.",
+     "zh": "水星（太陽系最細、最接近太陽嘅行星）"
+    },
+    "spacecraft": {
+     "say": "SPAYS-kraft",
+     "def": "A machine that travels in space.",
+     "zh": "太空船（喺太空航行嘅機器）"
+    },
+    "planet": {
+     "say": "PLAN-et",
+     "def": "A big round world that goes around the Sun.",
+     "zh": "行星（圍住太陽轉嘅大圓世界）"
+    },
+    "separated": {
+     "say": "SEP-uh-ray-ted",
+     "def": "Moved apart. To separate means to split into two.",
+     "zh": "分開（一變二）"
+    },
+    "Earth": {
+     "say": "URTH",
+     "def": "Our planet — the world we live on.",
+     "zh": "地球（我哋住嘅星球）"
+    }
+   },
+   "fun_fact": "The two spacecraft have different jobs: one will map Mercury's surface, and the other will study what is around the planet!",
+   "image": "assets/2026-12-11/5-two-spacecraft-now-circle-mercury.jpg"
+  },
+  {
+   "headline": "Horses Run Fast with a Fart Smell!",
+   "emoji": "🐎",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Galloping_horses.jpg/960px-Galloping_horses.jpg",
+   "image_query": "horse galloping",
+   "body": [
+    "Horses have a funny secret for running fast!",
+    "A gas makes farts smell bad.",
+    "Horses turn this gas into energy.",
+    "That helps them run for a long time.",
+    "Zebras and donkeys can do it too.",
+    "Rhinos cannot — so horses win the race!"
+   ],
+   "glossary": {
+    "gas": {
+     "say": "GAS",
+     "def": "Air you cannot see. Some gases have smells.",
+     "zh": "氣體（睇唔到嘅空氣，有啲有味道）"
+    },
+    "farts": {
+     "say": "FARTS",
+     "def": "Air that comes out of your bottom. It smells bad. Everyone does it!",
+     "zh": "屁（身體排出嘅氣體，有臭味）"
+    },
+    "energy": {
+     "say": "EN-er-jee",
+     "def": "The power your body needs to move and play.",
+     "zh": "能量（身體郁動同玩所需嘅力量）"
+    },
+    "zebras": {
+     "say": "ZEE-bruhz",
+     "def": "Horse-like animals with black and white stripes.",
+     "zh": "斑馬（有黑白間條、似馬嘅動物）"
+    },
+    "donkeys": {
+     "say": "DON-kees",
+     "def": "Grey animals like small horses, with long ears.",
+     "zh": "驢（灰灰色、似細馬、耳仔長嘅動物）"
+    },
+    "rhinos": {
+     "say": "RY-nohz",
+     "def": "Big grey animals with a horn on their nose. Their full name is rhinoceroses.",
+     "zh": "犀牛（鼻上有角嘅大灰動物）"
+    }
+   },
+   "fun_fact": "Long ago, tiny life on Earth used this gas for energy too — before there was much oxygen in the air!",
+   "image": "assets/2026-12-11/6-horses-run-fast-with-a-fart-smell.jpg"
+  }
+ ]
+}

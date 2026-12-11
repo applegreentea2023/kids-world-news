@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-11</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Friday, 11 December 2026</div>
+    <div class="nav"><a href="archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="The World&#x27;s Biggest Tunnel Machine!. China has a super-long train tunnel! A giant machine named Linghang dug it. The machine is the biggest tunnelling machine in the world. It dug 13 kilometres under the Yangtze River. That is as long as 130 football fields. The tunnel will carry super-fast trains." data-audio="assets/2026-12-11/audio/s1-e89160c3.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/1-the-world-s-biggest-tunnel-machine.jpg" alt="The World&#x27;s Biggest Tunnel Machine!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>🚇 The World&#x27;s Biggest Tunnel Machine!</h2>
+        <p class="txt"><span class="word" data-w="China">China</span> has a super-long train <span class="word" data-w="tunnel">tunnel</span>!</p><p class="txt">A giant <span class="word" data-w="machine">machine</span> named <span class="word" data-w="Linghang">Linghang</span> dug it.</p><p class="txt">The machine is the biggest tunnelling machine in the world.</p><p class="txt">It dug 13 kilometres under the <span class="word" data-w="Yangtze">Yangtze</span> River.</p><p class="txt">That is as long as 130 football fields.</p><p class="txt">The tunnel will carry super-fast trains.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Linghang started digging in April 2024 and finished in December 2026 — it worked for more than two years!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Hong Kong Makes Tiny Computer Chips!. Hong Kong has a new little factory for computer chips! The chips are smaller than your fingernail. Scientists will test new chips there. It is called a pilot line. Good chips can then be made in big factories. The chips may go inside phones, cars and toys." data-audio="assets/2026-12-11/audio/s2-c4c2c6bf.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/2-hong-kong-makes-tiny-computer-chips.jpg" alt="Hong Kong Makes Tiny Computer Chips!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>💻 Hong Kong Makes Tiny Computer Chips!</h2>
+        <p class="txt"><span class="word" data-w="Hong Kong">Hong Kong</span> has a new little <span class="word" data-w="factory">factory</span> for computer <span class="word" data-w="chips">chips</span>!</p><p class="txt">The chips are smaller than your fingernail.</p><p class="txt"><span class="word" data-w="Scientists">Scientists</span> will test new chips there.</p><p class="txt">It is called a <span class="word" data-w="pilot line">pilot line</span>.</p><p class="txt">Good chips can then be made in big factories.</p><p class="txt">The chips may go inside phones, cars and toys.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> These chips are called &#x27;third-generation semiconductors&#x27; — they can handle lots of power without getting too hot, so electric cars like them!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1881163-20261211.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Four Kinds of Velociraptor!. Velociraptors may be four different kinds of dinosaur! A computer studied ten old skulls. It learned by looking at alligator skulls. It found big differences. A Velociraptor was small — only as big as a turkey. They lived in Mongolia long, long ago." data-audio="assets/2026-12-11/audio/s3-c66d36b2.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/3-four-kinds-of-velociraptor.jpg" alt="Four Kinds of Velociraptor!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇲🇳</span><span>Mongolia</span></div>
+      </div>
+      <div class="body">
+        <h2>🦖 Four Kinds of Velociraptor!</h2>
+        <p class="txt">Velociraptors may be four different kinds of <span class="word" data-w="dinosaur">dinosaur</span>!</p><p class="txt">A computer studied ten old <span class="word" data-w="skulls">skulls</span>.</p><p class="txt">It learned by looking at <span class="word" data-w="alligator">alligator</span> skulls.</p><p class="txt">It found big differences.</p><p class="txt">A <span class="word" data-w="Velociraptor">Velociraptor</span> was small — only as big as a turkey.</p><p class="txt">They lived in <span class="word" data-w="Mongolia">Mongolia</span> long, long ago.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> One of the new species is named after the Mongolian word for volcano!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Animals in Funny Photos Win Prizes!. Funny animal photos won big prizes! One photo shows a squirrel jumping on a baby owl. The owl fell out of the tree three times! Another photo shows a bird with its head stuck in a flower. The Comedy Wildlife Awards give prizes for the funniest animal pictures. Animals can be so silly!" data-audio="assets/2026-12-11/audio/s4-e990df06.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/4-animals-in-funny-photos-win-prizes.jpg" alt="Animals in Funny Photos Win Prizes!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🌍</span><span>Worldwide</span></div>
+      </div>
+      <div class="body">
+        <h2>📸 Animals in Funny Photos Win Prizes!</h2>
+        <p class="txt"><span class="word" data-w="funny">Funny</span> animal photos won big <span class="word" data-w="prizes">prizes</span>!</p><p class="txt">One photo shows a <span class="word" data-w="squirrel">squirrel</span> jumping on a baby <span class="word" data-w="owl">owl</span>.</p><p class="txt">The owl fell out of the tree three times!</p><p class="txt">Another photo shows a bird with its head stuck in a flower.</p><p class="txt">The Comedy Wildlife <span class="word" data-w="Awards">Awards</span> give prizes for the funniest animal pictures.</p><p class="txt">Animals can be so silly!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> A girl younger than 16 took one of the winning photos — it shows a sunbird with its head stuck in a flower petal!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cm0rk2x427v9o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Two Spacecraft Now Circle Mercury!. Two spacecraft now circle the planet Mercury! They flew in space for eight years. The two ships were stuck together for the trip. On 9 December, they separated. Now they work as two different spacecraft. Soon they will send pictures back to Earth!" data-audio="assets/2026-12-11/audio/s5-20a4bb17.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/5-two-spacecraft-now-circle-mercury.jpg" alt="Two Spacecraft Now Circle Mercury!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🪐</span><span>Mercury</span></div>
+      </div>
+      <div class="body">
+        <h2>🛰️ Two Spacecraft Now Circle Mercury!</h2>
+        <p class="txt">Two <span class="word" data-w="spacecraft">spacecraft</span> now circle the <span class="word" data-w="planet">planet</span> <span class="word" data-w="Mercury">Mercury</span>!</p><p class="txt">They flew in space for eight years.</p><p class="txt">The two ships were stuck together for the trip.</p><p class="txt">On 9 December, they <span class="word" data-w="separated">separated</span>.</p><p class="txt">Now they work as two different spacecraft.</p><p class="txt">Soon they will send pictures back to <span class="word" data-w="Earth">Earth</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The two spacecraft have different jobs: one will map Mercury&#x27;s surface, and the other will study what is around the planet!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Horses Run Fast with a Fart Smell!. Horses have a funny secret for running fast! A gas makes farts smell bad. Horses turn this gas into energy. That helps them run for a long time. Zebras and donkeys can do it too. Rhinos cannot — so horses win the race!" data-audio="assets/2026-12-11/audio/s6-a16c20f1.mp3">
+      <div class="photo">
+        <img src="assets/2026-12-11/6-horses-run-fast-with-a-fart-smell.jpg" alt="Horses Run Fast with a Fart Smell!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐎 Horses Run Fast with a Fart Smell!</h2>
+        <p class="txt">Horses have a funny secret for running fast!</p><p class="txt">A <span class="word" data-w="gas">gas</span> makes <span class="word" data-w="farts">farts</span> smell bad.</p><p class="txt">Horses turn this gas into <span class="word" data-w="energy">energy</span>.</p><p class="txt">That helps them run for a long time.</p><p class="txt"><span class="word" data-w="zebras">Zebras</span> and <span class="word" data-w="donkeys">donkeys</span> can do it too.</p><p class="txt"><span class="word" data-w="rhinos">Rhinos</span> cannot — so horses win the race!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Long ago, tiny life on Earth used this gas for energy too — before there was much oxygen in the air!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, SCMP, ESA, BBC, Smithsonian, Guardian<br>
+    Made for a six-year-old reader · Friday, 11 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"linghang": {"say": "LING-hang", "def": "The name of the giant digging machine.", "zh": "「領航」——巨型隧道掘進機嘅名", "audio": "assets/2026-12-11/audio/w-linghang-f2339e20.mp3"}, "tunnel": {"say": "TUN-ul", "def": "A long hole under the ground or water that trains can go through.", "zh": "隧道（地底或水底嘅通道）", "audio": "assets/2026-12-11/audio/w-tunnel-e7f661b3.mp3"}, "yangtze": {"say": "YANG-tsee", "def": "A very long river in China.", "zh": "長江（中國一條好長嘅河）", "audio": "assets/2026-12-11/audio/w-yangtze-fbca59bb.mp3"}, "machine": {"say": "muh-SHEEN", "def": "A thing made by people that does work, like a digger or a car.", "zh": "機器（人類整出嚟做嘢嘅工具）", "audio": "assets/2026-12-11/audio/w-machine-613a1e1c.mp3"}, "china": {"say": "CHY-nuh", "def": "A big country in Asia. Hong Kong is part of China.", "zh": "中國（亞洲一個大國家）", "audio": "assets/2026-12-11/audio/w-china-f20261e8.mp3"}, "hong kong": {"say": "HONG KONG", "def": "A busy city in Asia, where we live.", "zh": "香港（我哋住嘅城市）", "audio": "assets/2026-12-11/audio/w-hong-kong-0c3f0c08.mp3"}, "chips": {"say": "CHIPS", "def": "Tiny parts inside machines that help them think. Computers have chips.", "zh": "晶片（電子產品入面幫佢諗嘢嘅細零件）", "audio": "assets/2026-12-11/audio/w-chips-d64e30ef.mp3"}, "scientists": {"say": "SY-en-tists", "def": "People who ask questions and test ideas to learn about the world.", "zh": "科學家（做實驗、探索世界嘅人）", "audio": "assets/2026-12-11/audio/w-scientists-0c755bbd.mp3"}, "factory": {"say": "FAK-tuh-ree", "def": "A big building where people make things.", "zh": "工廠（製造產品嘅大樓）", "audio": "assets/2026-12-11/audio/w-factory-d7d1032b.mp3"}, "pilot line": {"say": "PY-let LINE", "def": "A small factory line where scientists test how to make something new.", "zh": "試驗生產線（先試造新產品嘅小型生產線）", "audio": "assets/2026-12-11/audio/w-pilot-line-6d1af177.mp3"}, "velociraptor": {"say": "veh-LOSS-ee-rap-tor", "def": "A small dinosaur with sharp claws and teeth.", "zh": "迅猛龍（一種有尖爪尖牙嘅小型恐龍）", "audio": "assets/2026-12-11/audio/w-velociraptor-29e24e76.mp3"}, "dinosaur": {"say": "DY-nuh-sor", "def": "An animal that lived long ago. Some were big, some were small.", "zh": "恐龍（好耐以前生活嘅動物）", "audio": "assets/2026-12-11/audio/w-dinosaur-e890d1bf.mp3"}, "skulls": {"say": "SKULZ", "def": "The bones of the head.", "zh": "頭骨（頭部嘅骨）", "audio": "assets/2026-12-11/audio/w-skulls-8dbb3753.mp3"}, "alligator": {"say": "AL-ih-gay-ter", "def": "A big reptile with a long mouth that lives near water.", "zh": "短吻鱷（住喺水邊、嘴好長嘅大爬蟲）", "audio": "assets/2026-12-11/audio/w-alligator-5ea51f39.mp3"}, "mongolia": {"say": "mon-GOH-lee-uh", "def": "A country in Asia, near China.", "zh": "蒙古（亞洲一個國家，喺中國附近）", "audio": "assets/2026-12-11/audio/w-mongolia-f5b85f18.mp3"}, "prizes": {"say": "PRY-zez", "def": "Gifts you get for doing something very well.", "zh": "獎品（做得好就得到嘅禮物）", "audio": "assets/2026-12-11/audio/w-prizes-576a605a.mp3"}, "squirrel": {"say": "SKWIR-ul", "def": "A small animal with a big fluffy tail that climbs trees.", "zh": "松鼠（有條大毛尾、會爬樹嘅小動物）", "audio": "assets/2026-12-11/audio/w-squirrel-d2c3b033.mp3"}, "owl": {"say": "OWL", "def": "A bird with big eyes that often wakes up at night.", "zh": "貓頭鷹（眼大大、夜晚出動嘅雀仔）", "audio": "assets/2026-12-11/audio/w-owl-c0b1f810.mp3"}, "awards": {"say": "uh-WORDZ", "def": "Prizes given to the best.", "zh": "獎項（頒俾最叻嗰個嘅獎）", "audio": "assets/2026-12-11/audio/w-awards-019ab71a.mp3"}, "funny": {"say": "FUN-ee", "def": "Something that makes you laugh.", "zh": "好笑嘅（令人笑嘅嘢）", "audio": "assets/2026-12-11/audio/w-funny-05d7a9e2.mp3"}, "mercury": {"say": "MER-kyuh-ree", "def": "The smallest planet, and the one closest to the Sun.", "zh": "水星（太陽系最細、最接近太陽嘅行星）", "audio": "assets/2026-12-11/audio/w-mercury-70c86fad.mp3"}, "spacecraft": {"say": "SPAYS-kraft", "def": "A machine that travels in space.", "zh": "太空船（喺太空航行嘅機器）", "audio": "assets/2026-12-11/audio/w-spacecraft-a3e9cb74.mp3"}, "planet": {"say": "PLAN-et", "def": "A big round world that goes around the Sun.", "zh": "行星（圍住太陽轉嘅大圓世界）", "audio": "assets/2026-12-11/audio/w-planet-c673b883.mp3"}, "separated": {"say": "SEP-uh-ray-ted", "def": "Moved apart. To separate means to split into two.", "zh": "分開（一變二）", "audio": "assets/2026-12-11/audio/w-separated-78db4191.mp3"}, "earth": {"say": "URTH", "def": "Our planet — the world we live on.", "zh": "地球（我哋住嘅星球）", "audio": "assets/2026-12-11/audio/w-earth-fd5614c0.mp3"}, "gas": {"say": "GAS", "def": "Air you cannot see. Some gases have smells.", "zh": "氣體（睇唔到嘅空氣，有啲有味道）", "audio": "assets/2026-12-11/audio/w-gas-89bc05e2.mp3"}, "farts": {"say": "FARTS", "def": "Air that comes out of your bottom. It smells bad. Everyone does it!", "zh": "屁（身體排出嘅氣體，有臭味）", "audio": "assets/2026-12-11/audio/w-farts-8d8cdbf8.mp3"}, "energy": {"say": "EN-er-jee", "def": "The power your body needs to move and play.", "zh": "能量（身體郁動同玩所需嘅力量）", "audio": "assets/2026-12-11/audio/w-energy-45a156c4.mp3"}, "zebras": {"say": "ZEE-bruhz", "def": "Horse-like animals with black and white stripes.", "zh": "斑馬（有黑白間條、似馬嘅動物）", "audio": "assets/2026-12-11/audio/w-zebras-8e21dcfb.mp3"}, "donkeys": {"say": "DON-kees", "def": "Grey animals like small horses, with long ears.", "zh": "驢（灰灰色、似細馬、耳仔長嘅動物）", "audio": "assets/2026-12-11/audio/w-donkeys-6cdda9b1.mp3"}, "rhinos": {"say": "RY-nohz", "def": "Big grey animals with a horn on their nose. Their full name is rhinoceroses.", "zh": "犀牛（鼻上有角嘅大灰動物）", "audio": "assets/2026-12-11/audio/w-rhinos-6a59ed10.mp3"}};
+const ASSET_PREFIX = "";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

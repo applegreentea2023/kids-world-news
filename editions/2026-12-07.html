@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-07</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Monday, 7 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Spaceship Bites a Space Rock!. China&#x27;s Tianwen-2 spaceship landed on a small asteroid. It scooped up rock dust with brushes and gas. The asteroid is called 2016HO3. It is Earth&#x27;s little companion and circles our planet. The dust will come home to Earth in 2027." data-audio="assets/2026-12-07/audio/s1-f64ec24c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/1-a-spaceship-bites-a-space-rock.jpg" alt="A Spaceship Bites a Space Rock!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 A Spaceship Bites a Space Rock!</h2>
+        <p class="txt">China&#x27;s <span class="word" data-w="Tianwen-2">Tianwen-2</span> spaceship landed on a small <span class="word" data-w="asteroid">asteroid</span>.</p><p class="txt">It <span class="word" data-w="scooped">scooped</span> up rock dust with brushes and gas.</p><p class="txt">The asteroid is called 2016HO3.</p><p class="txt">It is Earth&#x27;s little <span class="word" data-w="companion">companion</span> and circles our planet.</p><p class="txt">The dust will come home to Earth in 2027.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> 2016HO3 is the smallest space rock ever sampled by any spaceship!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1880429-20261205.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Toy Surprise Inside Sweets!. In Japan, kids are finding toy surprises inside sweet packs. The toys are called shokugan. Sales went up 47 percent this year! Fans buy them to cheer for their favourite characters. People call this oshikatsu, cheering for their heroes." data-audio="assets/2026-12-07/audio/s2-8ae52036.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/2-a-toy-surprise-inside-sweets.jpg" alt="A Toy Surprise Inside Sweets!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇯🇵</span><span>Japan</span></div>
+      </div>
+      <div class="body">
+        <h2>🍬 A Toy Surprise Inside Sweets!</h2>
+        <p class="txt">In Japan, kids are finding toy surprises inside sweet packs.</p><p class="txt">The toys are called <span class="word" data-w="shokugan">shokugan</span>.</p><p class="txt">Sales went up 47 <span class="word" data-w="percent">percent</span> this year!</p><p class="txt">Fans buy them to cheer for their <span class="word" data-w="favourite">favourite</span> <span class="word" data-w="characters">characters</span>.</p><p class="txt">People call this <span class="word" data-w="oshikatsu">oshikatsu</span>, cheering for their heroes.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The word oshikatsu means showing love for your favourite characters and performers!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/asia/east-asia/article/3377082/japans-biggest-retail-hit-2026-collectible-toys-packaged-sweets" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Otters Are Back in the Rivers!. Otters are back in Wales&#x27; rivers! Fifty years ago, people hardly saw them. Now otters live at 93 out of 100 river spots. Cleaner water and new rules helped them return. They swim, slide and catch fish in the streams." data-audio="assets/2026-12-07/audio/s3-e0f81692.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/3-otters-are-back-in-the-rivers.jpg" alt="Otters Are Back in the Rivers!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁷󠁬󠁳󠁿</span><span>Wales</span></div>
+      </div>
+      <div class="body">
+        <h2>🦦 Otters Are Back in the Rivers!</h2>
+        <p class="txt"><span class="word" data-w="otters">Otters</span> are back in Wales&#x27; rivers!</p><p class="txt">Fifty years ago, people <span class="word" data-w="hardly">hardly</span> saw them.</p><p class="txt">Now otters live at 93 out of 100 river spots.</p><p class="txt">Cleaner water and new rules helped them return.</p><p class="txt">They swim, slide and catch fish in the <span class="word" data-w="streams">streams</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Otter footprints look different from dog footprints — you can tell them apart!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Four Goats, One Tiny Jumper!. In Scotland, fluffy goats make cashmere wool. Cashmere is the soft undercoat that keeps goats warm in winter. It takes four to six goats to make just one jumper! The farm has about 150 goats. Their wool is as light and soft as a cloud." data-audio="assets/2026-12-07/audio/s4-a23978fa.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/4-four-goats-one-tiny-jumper.jpg" alt="Four Goats, One Tiny Jumper!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇬🇧</span><span>Scotland</span></div>
+      </div>
+      <div class="body">
+        <h2>🐐 Four Goats, One Tiny Jumper!</h2>
+        <p class="txt">In <span class="word" data-w="Scotland">Scotland</span>, <span class="word" data-w="fluffy">fluffy</span> goats make <span class="word" data-w="cashmere">cashmere</span> wool.</p><p class="txt">Cashmere is the soft <span class="word" data-w="undercoat">undercoat</span> that keeps goats warm in winter.</p><p class="txt">It takes four to six goats to make just one <span class="word" data-w="jumper">jumper</span>!</p><p class="txt">The farm has about 150 goats.</p><p class="txt">Their wool is as light and soft as a cloud.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The farm owner says her goats are like &#x27;dogs with horns&#x27; — they are very curious and not shy!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cr4g1gx9d477o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Marathon Run in Space!. An astronaut ran a marathon in space! Anil Menon ran 42 kilometres on a treadmill at the space station. Straps held him down, so he did not float away. He circled Earth three times while he ran. He ran to help sick children." data-audio="assets/2026-12-07/audio/s5-ae3f1ef9.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/5-a-marathon-run-in-space.jpg" alt="A Marathon Run in Space!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🏃 A Marathon Run in Space!</h2>
+        <p class="txt">An <span class="word" data-w="astronaut">astronaut</span> ran a <span class="word" data-w="marathon">marathon</span> in space!</p><p class="txt"><span class="word" data-w="Anil Menon">Anil Menon</span> ran 42 kilometres on a <span class="word" data-w="treadmill">treadmill</span> at the space station.</p><p class="txt"><span class="word" data-w="straps">Straps</span> held him down, so he did not float away.</p><p class="txt">He circled Earth three times while he ran.</p><p class="txt">He ran to help sick children.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Only two other astronauts have ever run a full marathon in space: Sunita Williams and Tim Peake!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="A Volcano Turned Green Again!. In 2003, Anatahan volcano erupted on a small island. Hot ash flew into the sky. More than 20 years later, the island is green again! Plants grew back over the old lava. An astronaut took a photo from space and saw green everywhere." data-audio="assets/2026-12-07/audio/s6-c8b6df21.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-07/6-a-volcano-turned-green-again.jpg" alt="A Volcano Turned Green Again!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇲🇵</span><span>Northern Mariana Islands</span></div>
+      </div>
+      <div class="body">
+        <h2>🌋 A Volcano Turned Green Again!</h2>
+        <p class="txt">In 2003, <span class="word" data-w="Anatahan">Anatahan</span> <span class="word" data-w="volcano">volcano</span> <span class="word" data-w="erupted">erupted</span> on a small island.</p><p class="txt">Hot <span class="word" data-w="ash">ash</span> flew into the sky.</p><p class="txt">More than 20 years later, the island is green again!</p><p class="txt">Plants grew back over the old <span class="word" data-w="lava">lava</span>.</p><p class="txt">An astronaut took a photo from space and saw green everywhere.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The island is just the tiny top of a giant volcano — most of it sits under the sea!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, SCMP, BBC, Guardian, NASA<br>
+    Made for a six-year-old reader · Monday, 7 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"tianwen-2": {"say": "tee-en-wen TOO", "def": "A spaceship from China that flies to asteroids.", "zh": "中國的太空探測器「天問二號」", "audio": "assets/2026-12-07/audio/w-tianwen-2-acc7a2bf.mp3"}, "asteroid": {"say": "AS-ter-oyd", "def": "A big rock that flies around the Sun in space.", "zh": "小行星（繞住太陽飛的大石頭）", "audio": "assets/2026-12-07/audio/w-asteroid-38e4ad1b.mp3"}, "scooped": {"say": "SKOOPT", "def": "Picked up with a quick scooping move.", "zh": "舀起、挖起", "audio": "assets/2026-12-07/audio/w-scooped-7e620881.mp3"}, "companion": {"say": "kum-PAN-yun", "def": "A friend, or a thing that stays with you.", "zh": "同伴、伙伴", "audio": "assets/2026-12-07/audio/w-companion-def84041.mp3"}, "shokugan": {"say": "SHOK-oo-gan", "def": "Little toys that come packed together with sweets in Japan.", "zh": "食玩（糖果包入面附送的小玩具）", "audio": "assets/2026-12-07/audio/w-shokugan-e4f9433c.mp3"}, "oshikatsu": {"say": "OH-shi-kat-su", "def": "A Japanese word for cheering on your favourite heroes and buying their things.", "zh": "「推活」——為支持偶像或角色而花錢買佢哋嘅產品", "audio": "assets/2026-12-07/audio/w-oshikatsu-9de51b6b.mp3"}, "percent": {"say": "per-SENT", "def": "A way to count parts out of one hundred.", "zh": "百分比", "audio": "assets/2026-12-07/audio/w-percent-9dc5314a.mp3"}, "characters": {"say": "KAR-ik-ters", "def": "People or animals in a story, film or game.", "zh": "角色", "audio": "assets/2026-12-07/audio/w-characters-75e7e8c5.mp3"}, "favourite": {"say": "FAY-vuh-rit", "def": "The one you like best.", "zh": "最喜歡嘅", "audio": "assets/2026-12-07/audio/w-favourite-b4780e87.mp3"}, "otters": {"say": "OT-ers", "def": "Sleek animals that swim and play in rivers and eat fish.", "zh": "水獺", "audio": "assets/2026-12-07/audio/w-otters-091eec4b.mp3"}, "wales": {"say": "WAYLS", "def": "A country next to England, part of the United Kingdom.", "zh": "威爾斯（英國一部分）", "audio": "assets/2026-12-07/audio/w-wales-0fb4c8f6.mp3"}, "hardly": {"say": "HARD-lee", "def": "Almost not at all.", "zh": "幾乎唔", "audio": "assets/2026-12-07/audio/w-hardly-c7a62f98.mp3"}, "streams": {"say": "STREEMS", "def": "Small, narrow rivers.", "zh": "溪流、小河", "audio": "assets/2026-12-07/audio/w-streams-a605e8b4.mp3"}, "scotland": {"say": "SKOT-land", "def": "A country in the north of the United Kingdom.", "zh": "蘇格蘭（英國北部）", "audio": "assets/2026-12-07/audio/w-scotland-0dbae368.mp3"}, "cashmere": {"say": "KASH-meer", "def": "Very soft wool that comes from goats.", "zh": "喀什米爾羊毛（山羊身上超柔軟嘅絨毛）", "audio": "assets/2026-12-07/audio/w-cashmere-f848fb53.mp3"}, "undercoat": {"say": "UN-der-koht", "def": "The soft fur that grows close to an animal's skin.", "zh": "內層絨毛", "audio": "assets/2026-12-07/audio/w-undercoat-20fd50f9.mp3"}, "jumper": {"say": "JUM-per", "def": "A warm top you wear, also called a sweater.", "zh": "毛衣（針織上衣）", "audio": "assets/2026-12-07/audio/w-jumper-f00116f9.mp3"}, "fluffy": {"say": "FLUF-ee", "def": "Very soft and light, like a cloud or a kitten.", "zh": "毛茸茸嘅", "audio": "assets/2026-12-07/audio/w-fluffy-63a35e99.mp3"}, "astronaut": {"say": "AS-truh-nawt", "def": "A person who travels to space.", "zh": "太空人", "audio": "assets/2026-12-07/audio/w-astronaut-543df662.mp3"}, "marathon": {"say": "MAIR-uh-thon", "def": "A very long running race, 42 kilometres long.", "zh": "馬拉松（42公里長跑比賽）", "audio": "assets/2026-12-07/audio/w-marathon-fa04ecf3.mp3"}, "anil menon": {"say": "ah-NEEL MEN-on", "def": "The astronaut who ran the marathon in space.", "zh": "太空人阿尼爾·梅農", "audio": "assets/2026-12-07/audio/w-anil-menon-4eaaaba9.mp3"}, "treadmill": {"say": "TRED-mill", "def": "A machine you can run on, without moving forward.", "zh": "跑步機", "audio": "assets/2026-12-07/audio/w-treadmill-d028ba92.mp3"}, "straps": {"say": "STRAPS", "def": "Long flat bands that hold things in place.", "zh": "綁帶、固定帶", "audio": "assets/2026-12-07/audio/w-straps-0adf1ce6.mp3"}, "anatahan": {"say": "ah-nah-TAH-hahn", "def": "The name of the volcano island in the Pacific Ocean.", "zh": "阿納塔漢島（太平洋上嘅火山島）", "audio": "assets/2026-12-07/audio/w-anatahan-e55e8edc.mp3"}, "volcano": {"say": "vol-KAY-noh", "def": "A mountain that can shoot out hot ash and lava.", "zh": "火山", "audio": "assets/2026-12-07/audio/w-volcano-aeb91192.mp3"}, "erupted": {"say": "ee-RUPT-ed", "def": "Blew out hot ash and rocks suddenly.", "zh": "爆發咗", "audio": "assets/2026-12-07/audio/w-erupted-721b5a04.mp3"}, "ash": {"say": "ASH", "def": "The fine grey powder left after something burns.", "zh": "火山灰（燃燒後留下嘅灰色粉末）", "audio": "assets/2026-12-07/audio/w-ash-2441ca1d.mp3"}, "lava": {"say": "LAH-vah", "def": "Hot melted rock that flows out of a volcano.", "zh": "熔岩", "audio": "assets/2026-12-07/audio/w-lava-ad4e5f76.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
