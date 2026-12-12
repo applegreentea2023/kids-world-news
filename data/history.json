@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-12",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "A Baby Elephant Rescue!",
+   "A Story as Long as Buses!",
+   "Neil the Seal Visits Town!",
+   "A Crocodile as Small as a Cat!",
+   "A New Tiny Planet Found!",
+   "Run a Marathon in Space!"
+  ],
+  "emoji": [
+   "🐘",
+   "📜",
+   "🦭",
+   "🐊",
+   "🪐",
+   "🏃"
+  ]
+ },
+ {
   "date": "2026-12-11",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",

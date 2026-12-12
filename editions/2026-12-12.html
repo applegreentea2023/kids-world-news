@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-12</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Saturday, 12 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Baby Elephant Rescue!. A baby elephant fell into a rocky crack in Thailand. She could not move and cried for her mother. Rangers heard her cries and came to help. After thirty minutes, they lifted her out. The little elephant ran back to her herd!" data-audio="assets/2026-12-12/audio/s1-d4f3d6e3.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/1-a-baby-elephant-rescue.jpg" alt="A Baby Elephant Rescue!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇹🇭</span><span>Thailand</span></div>
+      </div>
+      <div class="body">
+        <h2>🐘 A Baby Elephant Rescue!</h2>
+        <p class="txt">A baby elephant fell into a rocky <span class="word" data-w="crack">crack</span> in <span class="word" data-w="Thailand">Thailand</span>.</p><p class="txt">She could not move and cried for her mother.</p><p class="txt"><span class="word" data-w="rangers">Rangers</span> heard her cries and came to help.</p><p class="txt">After thirty minutes, they lifted her out.</p><p class="txt">The little elephant ran back to her <span class="word" data-w="herd">herd</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The crack was about 1.2 metres deep — about as tall as a big 5-year-old!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Story as Long as Buses!. A very old story from India is on show in Delhi. The whole story is on one very long scroll. The scroll is 72 metres long — as long as six buses! It has 68 little paintings with gold on them. This scroll is more than 200 years old." data-audio="assets/2026-12-12/audio/s2-7f22f777.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/2-a-story-as-long-as-buses.jpg" alt="A Story as Long as Buses!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇮🇳</span><span>India</span></div>
+      </div>
+      <div class="body">
+        <h2>📜 A Story as Long as Buses!</h2>
+        <p class="txt">A very old story from <span class="word" data-w="India">India</span> is on show in <span class="word" data-w="Delhi">Delhi</span>.</p><p class="txt">The whole story is on one very long <span class="word" data-w="scroll">scroll</span>.</p><p class="txt">The scroll is 72 metres long — as long as six <span class="word" data-w="buses">buses</span>!</p><p class="txt">It has 68 little paintings with <span class="word" data-w="gold">gold</span> on them.</p><p class="txt">This scroll is more than 200 years old.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The scroll opens with a prayer to Ganesha, the elephant-headed god of wisdom.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cmkgk9901074o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Neil the Seal Visits Town!. A big seal named Neil loves to visit the town of Tasmania. Neil rests on streets and bites traffic cones. Now a plan will keep Neil and people safe. The plan tells people to give Neil space. Everyone loves Neil. He is very popular!" data-audio="assets/2026-12-12/audio/s3-f38a6bee.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/3-neil-the-seal-visits-town.jpg" alt="Neil the Seal Visits Town!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇦🇺</span><span>Australia</span></div>
+      </div>
+      <div class="body">
+        <h2>🦭 Neil the Seal Visits Town!</h2>
+        <p class="txt">A big <span class="word" data-w="seal">seal</span> named <span class="word" data-w="Neil">Neil</span> loves to visit the town of <span class="word" data-w="Tasmania">Tasmania</span>.</p><p class="txt">Neil rests on streets and bites traffic <span class="word" data-w="cones">cones</span>.</p><p class="txt">Now a plan will keep Neil and people safe.</p><p class="txt">The plan tells people to give Neil space.</p><p class="txt">Everyone loves Neil. He is very <span class="word" data-w="popular">popular</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Southern elephant seals are the biggest seals in the world. Grown males can weigh more than 8,000 pounds — as heavy as a small truck!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Crocodile as Small as a Cat!. A long time ago, a tiny crocodile ran on land. It was only as big as a house cat. It lived in a place we now call Idaho. It hunted bugs, lizards and baby dinosaurs. Today&#x27;s crocodiles like water. This one was different!" data-audio="assets/2026-12-12/audio/s4-7cc84b03.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/4-a-crocodile-as-small-as-a-cat.jpg" alt="A Crocodile as Small as a Cat!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐊 A Crocodile as Small as a Cat!</h2>
+        <p class="txt">A long time ago, a tiny <span class="word" data-w="crocodile">crocodile</span> ran on land.</p><p class="txt">It was only as big as a house cat.</p><p class="txt">It lived in a place we now call <span class="word" data-w="Idaho">Idaho</span>.</p><p class="txt">It hunted bugs, <span class="word" data-w="lizards">lizards</span> and baby <span class="word" data-w="dinosaurs">dinosaurs</span>.</p><p class="txt">Today&#x27;s crocodiles like water. This one was different!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> It lived about 100 million years ago, when this area was part of a huge island continent.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A New Tiny Planet Found!. Astronomers found a new tiny planet far away. It sits far past Neptune. Its name is Tess TNO-2. It is only one-third as big as Pluto. A clever computer helped scientists find it. This is exciting news for everyone who loves space!" data-audio="assets/2026-12-12/audio/s5-3c213887.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/5-a-new-tiny-planet-found.jpg" alt="A New Tiny Planet Found!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🪐</span><span>Outer Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 A New Tiny Planet Found!</h2>
+        <p class="txt"><span class="word" data-w="astronomers">Astronomers</span> found a new tiny <span class="word" data-w="planet">planet</span> far away.</p><p class="txt">It sits far past <span class="word" data-w="Neptune">Neptune</span>.</p><p class="txt">Its name is Tess TNO-2.</p><p class="txt">It is only one-third as big as <span class="word" data-w="Pluto">Pluto</span>.</p><p class="txt">A clever computer helped scientists find it.</p><p class="txt">This is exciting news for everyone who loves <span class="word" data-w="space">space</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Cameras on a telescope in Hawaii took clear pictures that helped scientists check where the new planet is.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Run a Marathon in Space!. A real astronaut ran a race in space! His name is Anil. He ran a marathon on the space station. A marathon is 26 miles long. He wore a special strap so he would not float away. He circled Earth about three times. What a runner!" data-audio="assets/2026-12-12/audio/s6-9ea9e7e8.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-12/6-run-a-marathon-in-space.jpg" alt="Run a Marathon in Space!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🛰️</span><span>Space station (ISS)</span></div>
+      </div>
+      <div class="body">
+        <h2>🏃 Run a Marathon in Space!</h2>
+        <p class="txt">A real <span class="word" data-w="astronaut">astronaut</span> ran a race in space!</p><p class="txt">His name is Anil.</p><p class="txt">He ran a <span class="word" data-w="marathon">marathon</span> on the space <span class="word" data-w="station">station</span>.</p><p class="txt">A marathon is 26 miles long.</p><p class="txt">He wore a special <span class="word" data-w="strap">strap</span> so he would not <span class="word" data-w="float">float</span> away.</p><p class="txt">He <span class="word" data-w="circled">circled</span> Earth about three times. What a runner!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In space, sweat does not drip off — it stays on your skin in a thin layer!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6x291l24j05o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from Good News Network, BBC, Smithsonian, The Guardian<br>
+    Made for a six-year-old reader · Saturday, 12 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"thailand": {"say": "THAI-land", "def": "A country in Asia where this rescue happened.", "zh": "泰國", "audio": "assets/2026-12-12/audio/w-thailand-692733f6.mp3"}, "crack": {"say": "krak", "def": "A narrow opening in the ground or a wall.", "zh": "裂縫", "audio": "assets/2026-12-12/audio/w-crack-547e96bb.mp3"}, "rangers": {"say": "RAYN-jerz", "def": "People who look after wild animals and nature.", "zh": "護林員／巡邏員", "audio": "assets/2026-12-12/audio/w-rangers-df0a1e3d.mp3"}, "herd": {"say": "hur-d", "def": "A group of animals, like elephants, that stay together.", "zh": "一群（動物）", "audio": "assets/2026-12-12/audio/w-herd-7dac9f81.mp3"}, "india": {"say": "IN-dee-uh", "def": "A country in Asia.", "zh": "印度", "audio": "assets/2026-12-12/audio/w-india-f5a6c966.mp3"}, "delhi": {"say": "DEL-ee", "def": "A big city in India where the scroll is shown.", "zh": "德里", "audio": "assets/2026-12-12/audio/w-delhi-95640be7.mp3"}, "scroll": {"say": "skrohl", "def": "A long piece of paper or cloth that you roll up.", "zh": "卷軸", "audio": "assets/2026-12-12/audio/w-scroll-720e528c.mp3"}, "gold": {"say": "gohld", "def": "A shiny yellow metal.", "zh": "黃金", "audio": "assets/2026-12-12/audio/w-gold-7300dc14.mp3"}, "buses": {"say": "BUH-siz", "def": "Big vehicles that carry many people.", "zh": "巴士", "audio": "assets/2026-12-12/audio/w-buses-38112c39.mp3"}, "neil": {"say": "neel", "def": "The name of this clever, friendly seal.", "zh": "尼爾（海豹的名字）", "audio": "assets/2026-12-12/audio/w-neil-c4a7a61f.mp3"}, "seal": {"say": "seel", "def": "A big, smooth animal that lives near the sea.", "zh": "海豹", "audio": "assets/2026-12-12/audio/w-seal-02971ad5.mp3"}, "tasmania": {"say": "taz-MAY-nee-uh", "def": "An island state of Australia.", "zh": "塔斯曼尼亞", "audio": "assets/2026-12-12/audio/w-tasmania-29cd8360.mp3"}, "cones": {"say": "kohnz", "def": "Pointed orange shapes that stand on the road.", "zh": "（路）錐筒", "audio": "assets/2026-12-12/audio/w-cones-e34dda92.mp3"}, "popular": {"say": "POP-yuh-ler", "def": "Liked by a lot of people.", "zh": "受歡迎", "audio": "assets/2026-12-12/audio/w-popular-1bb4737e.mp3"}, "crocodile": {"say": "KROK-uh-dyle", "def": "A big reptile with a long snout and sharp teeth.", "zh": "鱷魚", "audio": "assets/2026-12-12/audio/w-crocodile-b6d9c696.mp3"}, "idaho": {"say": "EYE-duh-hoh", "def": "A state in the USA.", "zh": "愛達荷州", "audio": "assets/2026-12-12/audio/w-idaho-6934ff12.mp3"}, "lizards": {"say": "LIZ-erz", "def": "Small animals with four legs and a long tail.", "zh": "蜥蜴", "audio": "assets/2026-12-12/audio/w-lizards-f7e1a5c1.mp3"}, "dinosaurs": {"say": "DYE-nuh-sorz", "def": "Huge animals that lived long ago and are now gone.", "zh": "恐龍", "audio": "assets/2026-12-12/audio/w-dinosaurs-0ef56335.mp3"}, "astronomers": {"say": "uh-STRAH-nuh-merz", "def": "People who study the stars and planets.", "zh": "天文學家", "audio": "assets/2026-12-12/audio/w-astronomers-59debef4.mp3"}, "planet": {"say": "PLAN-et", "def": "A huge round thing that goes around the Sun.", "zh": "行星", "audio": "assets/2026-12-12/audio/w-planet-c673b883.mp3"}, "neptune": {"say": "NEP-tyoon", "def": "A big, far-away planet at the edge of our space.", "zh": "海王星", "audio": "assets/2026-12-12/audio/w-neptune-1f91dc52.mp3"}, "pluto": {"say": "PLOO-toh", "def": "A small dwarf planet.", "zh": "冥王星", "audio": "assets/2026-12-12/audio/w-pluto-6baf3e70.mp3"}, "space": {"say": "spays", "def": "The big area outside our planet where stars are.", "zh": "太空", "audio": "assets/2026-12-12/audio/w-space-15b485da.mp3"}, "astronaut": {"say": "AS-truh-nawt", "def": "A person who travels to space.", "zh": "太空人", "audio": "assets/2026-12-12/audio/w-astronaut-543df662.mp3"}, "marathon": {"say": "MAIR-uh-thon", "def": "A very long running race.", "zh": "馬拉松", "audio": "assets/2026-12-12/audio/w-marathon-fa04ecf3.mp3"}, "station": {"say": "STAY-shun", "def": "A base where machines and people stay in space.", "zh": "站／基地", "audio": "assets/2026-12-12/audio/w-station-80a8cd1e.mp3"}, "strap": {"say": "strap", "def": "A strong narrow band that holds things in place.", "zh": "綁帶", "audio": "assets/2026-12-12/audio/w-strap-6e1e8187.mp3"}, "float": {"say": "floht", "def": "To stay up in air without falling.", "zh": "漂浮", "audio": "assets/2026-12-12/audio/w-float-c558fdb1.mp3"}, "circled": {"say": "SUR-kuld", "def": "Went all the way around something.", "zh": "繞圈（環繞）", "audio": "assets/2026-12-12/audio/w-circled-0a08af25.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
