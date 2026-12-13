@@ -1,269 +1,257 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "Good News Network, BBC, Smithsonian, The Guardian",
+ "credits": "ESA, CNA, RTHK, Science News Explores",
  "stories": [
   {
-   "headline": "A Baby Elephant Rescue!",
-   "emoji": "🐘",
+   "headline": "A New Space Camera Sends Its First Pictures!",
+   "emoji": "🔭",
+   "place": "Deep Space",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+   "image_url": "https://media.esa.int/global/public/on-demand/image/2026/12/402972/image-thumb__402972__fit_medium/roman-galcen-4k.e34f9b54.webp",
+   "image_query": "Milky Way galaxy stars",
+   "body": [
+    "A big space camera called the Roman telescope just sent its first pictures to Earth!",
+    "One picture shows the middle of our galaxy, the Milky Way.",
+    "The picture has 300 million stars in it.",
+    "Scientists say the pictures will help them find new planets.",
+    "The telescope can also watch stars being born."
+   ],
+   "glossary": {
+    "Roman": {
+     "say": "ROH-mun",
+     "def": "The name of a big new space telescope. It is named after a scientist.",
+     "zh": "羅曼太空望遠鏡嘅名"
+    },
+    "telescope": {
+     "say": "TEH-luh-skohp",
+     "def": "A tool that looks at far-away things, like stars and planets.",
+     "zh": "望遠鏡"
+    },
+    "galaxy": {
+     "say": "GA-luk-see",
+     "def": "A giant family of stars. Our Sun lives in the Milky Way galaxy.",
+     "zh": "星系"
+    },
+    "million": {
+     "say": "MIL-yun",
+     "def": "A very big number. One million is one thousand thousand!",
+     "zh": "一百萬"
+    },
+    "planets": {
+     "say": "PLA-nits",
+     "def": "Big round worlds that go around a star, like Earth.",
+     "zh": "行星"
+    }
+   },
+   "fun_fact": "The biggest first picture has more than ten billion tiny dots of light called pixels!",
+   "image": "assets/2026-12-13/1-a-new-space-camera-sends-its-first-pictu.jpg"
+  },
+  {
+   "headline": "Two Spacecraft Finally Reach Mercury!",
+   "emoji": "🚀",
+   "place": "Mercury, in space",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+   "image_url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__frame_card/Separation_of_Mercury_Magnetospheric_Orbiter.77d4f915.webp",
+   "image_query": "Mercury planet",
+   "body": [
+    "Two spacecraft from Europe and Japan just arrived at Mercury!",
+    "They traveled through space for eight years to get there.",
+    "Mercury is the smallest planet and the closest to the Sun.",
+    "The two ships will fly around Mercury together.",
+    "They will study the hot little planet from two sides."
+   ],
+   "glossary": {
+    "Mercury": {
+     "say": "MUR-kyuh-ree",
+     "def": "The smallest planet in our solar system and the closest one to the Sun.",
+     "zh": "水星"
+    },
+    "Europe": {
+     "say": "YUR-up",
+     "def": "A group of countries far across the sea from Hong Kong.",
+     "zh": "歐洲"
+    },
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "A country in Asia, not far from Hong Kong.",
+     "zh": "日本"
+    },
+    "spacecraft": {
+     "say": "SPAYS-kraft",
+     "def": "A machine that travels in space, like a spaceship.",
+     "zh": "太空船"
+    }
+   },
+   "fun_fact": "The two spacecraft separated from each other on the night of 9 December, 8,847 km away from Mercury.",
+   "image": "assets/2026-12-13/2-two-spacecraft-finally-reach-mercury.jpg"
+  },
+  {
+   "headline": "Tiny Snakes Do Cartwheels to Escape!",
+   "emoji": "🐍",
+   "place": "Southeast Asia",
+   "flag": "🌏",
+   "article_url": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/101526_MT_cartwheelingsnake_main.jpeg?w=800",
+   "image_query": "tiny snake",
+   "body": [
+    "Some very small snakes in Southeast Asia do cartwheels to escape danger!",
+    "A scared snake curls its body into a C shape.",
+    "Then it flips its tail over its head and rolls away.",
+    "Scientists filmed the little snakes rolling down a track.",
+    "The acrobatic snakes moved as fast as a slow bicycle ride!"
+   ],
+   "glossary": {
+    "snakes": {
+     "say": "SNAYKS",
+     "def": "Long animals with no legs that slide along the ground.",
+     "zh": "蛇"
+    },
+    "Southeast Asia": {
+     "say": "sowth-EEST AY-zhuh",
+     "def": "The part of Asia near Hong Kong, with countries like Thailand and Malaysia.",
+     "zh": "東南亞"
+    },
+    "cartwheels": {
+     "say": "KART-weelz",
+     "def": "A trick where you flip your whole body around, like a wheel.",
+     "zh": "側手翻"
+    },
+    "danger": {
+     "say": "DAYN-jur",
+     "def": "Something that can hurt you is a danger.",
+     "zh": "危險"
+    },
+    "acrobatic": {
+     "say": "a-kruh-BA-tik",
+     "def": "Able to do amazing flips and tricks with your body.",
+     "zh": "雜技般嘅"
+    }
+   },
+   "fun_fact": "These athletes of the snake world can roll as fast as 3.7 metres every second!",
+   "image": "assets/2026-12-13/3-tiny-snakes-do-cartwheels-to-escape.jpg"
+  },
+  {
+   "headline": "Thailand's Fancy Dress Wins a World Honour!",
+   "emoji": "👗",
    "place": "Thailand",
    "flag": "🇹🇭",
-   "article_url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
-   "image_query": "baby elephant Thailand",
+   "article_url": "https://www.channelnewsasia.com/asia/thailand-silk-unesco-chud-thai-weaving-6644351",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--2-2YK0Wq--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/09/chudthai_silk-14.jpg?itok=0YtEgdI9",
+   "image_query": "Thai traditional dress silk",
    "body": [
-    "A baby elephant fell into a rocky crack in Thailand.",
-    "She could not move and cried for her mother.",
-    "Rangers heard her cries and came to help.",
-    "After thirty minutes, they lifted her out.",
-    "The little elephant ran back to her herd!"
+    "Thailand's pretty national dress just won a big world honour!",
+    "A group called UNESCO put the dress on a special world list.",
+    "The list keeps safe special things, like songs and dances.",
+    "Thai people wear the dress on happy days.",
+    "The dress is made of shiny silk, with gold on the edges."
    ],
    "glossary": {
     "Thailand": {
-     "say": "THAI-land",
-     "def": "A country in Asia where this rescue happened.",
+     "say": "TY-land",
+     "def": "A country in Southeast Asia, near Hong Kong.",
      "zh": "泰國"
     },
-    "crack": {
-     "say": "krak",
-     "def": "A narrow opening in the ground or a wall.",
-     "zh": "裂縫"
+    "UNESCO": {
+     "say": "yoo-NES-koh",
+     "def": "A big group from many countries. It helps keep special things from around the world safe.",
+     "zh": "聯合國教科文組織"
     },
-    "rangers": {
-     "say": "RAYN-jerz",
-     "def": "People who look after wild animals and nature.",
-     "zh": "護林員／巡邏員"
+    "national": {
+     "say": "NA-shuh-nul",
+     "def": "Something that belongs to a whole country.",
+     "zh": "國家嘅"
     },
-    "herd": {
-     "say": "hur-d",
-     "def": "A group of animals, like elephants, that stay together.",
-     "zh": "一群（動物）"
+    "silk": {
+     "say": "SILK",
+     "def": "A very smooth and shiny cloth, made by special worms.",
+     "zh": "絲綢"
     }
    },
-   "fun_fact": "The crack was about 1.2 metres deep — about as tall as a big 5-year-old!",
-   "image": "assets/2026-12-12/1-a-baby-elephant-rescue.jpg"
+   "fun_fact": "The dress is made of silk, which comes from the cocoons of silkworms!",
+   "image": "assets/2026-12-13/4-thailand-s-fancy-dress-wins-a-world-hono.jpg"
   },
   {
-   "headline": "A Story as Long as Buses!",
-   "emoji": "📜",
-   "place": "India",
-   "flag": "🇮🇳",
-   "article_url": "https://www.bbc.co.uk/news/articles/cmkgk9901074o",
-   "image_query": "Mahabharata scroll painting India",
+   "headline": "A Giant Machine Digs a Super Tunnel!",
+   "emoji": "🚇",
+   "place": "China",
+   "flag": "🇨🇳",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm",
+   "image_query": "tunnel boring machine shield",
    "body": [
-    "A very old story from India is on show in Delhi.",
-    "The whole story is on one very long scroll.",
-    "The scroll is 72 metres long — as long as six buses!",
-    "It has 68 little paintings with gold on them.",
-    "This scroll is more than 200 years old."
+    "The world's biggest tunnel machine just finished a giant dig in China!",
+    "The machine is called Linghang, which means leading the way.",
+    "It dug a tunnel under the Yangtze River.",
+    "The tunnel is as long as 3,000 big school buses.",
+    "Soon, fast trains will zoom through it."
    ],
    "glossary": {
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A country in Asia.",
-     "zh": "印度"
+    "tunnel": {
+     "say": "TU-nul",
+     "def": "A hole under the ground or under water that you can walk or drive through.",
+     "zh": "隧道"
     },
-    "Delhi": {
-     "say": "DEL-ee",
-     "def": "A big city in India where the scroll is shown.",
-     "zh": "德里"
+    "Linghang": {
+     "say": "LING-hang",
+     "def": "The name of the giant tunnel machine. It means leading the way in Chinese.",
+     "zh": "領航，機器嘅名"
     },
-    "scroll": {
-     "say": "skrohl",
-     "def": "A long piece of paper or cloth that you roll up.",
-     "zh": "卷軸"
+    "machine": {
+     "say": "muh-SHEEN",
+     "def": "A thing with moving parts that does work for people.",
+     "zh": "機器"
     },
-    "gold": {
-     "say": "gohld",
-     "def": "A shiny yellow metal.",
-     "zh": "黃金"
-    },
-    "buses": {
-     "say": "BUH-siz",
-     "def": "Big vehicles that carry many people.",
-     "zh": "巴士"
+    "Yangtze": {
+     "say": "YANG-see",
+     "def": "The longest river in China.",
+     "zh": "長江（揚子江）"
     }
    },
-   "fun_fact": "The scroll opens with a prayer to Ganesha, the elephant-headed god of wisdom.",
-   "image": "assets/2026-12-12/2-a-story-as-long-as-buses.jpg"
+   "fun_fact": "The cutterhead, the machine's giant spinning front, is 15.4 metres wide—as wide as a big house!",
+   "image": "assets/2026-12-13/5-a-giant-machine-digs-a-super-tunnel.jpg"
   },
   {
-   "headline": "Neil the Seal Visits Town!",
-   "emoji": "🦭",
-   "place": "Australia",
-   "flag": "🇦🇺",
-   "article_url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
-   "image_query": "elephant seal",
+   "headline": "A Tiny Fire Creature Loves Boiling Hot Water!",
+   "emoji": "🔬",
+   "place": "Deep in hot springs",
+   "flag": "🌋",
+   "article_url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/092126_JB_fireamoeba_main.jpg?w=798",
+   "image_query": "microscopic amoeba",
    "body": [
-    "A big seal named Neil loves to visit the town of Tasmania.",
-    "Neil rests on streets and bites traffic cones.",
-    "Now a plan will keep Neil and people safe.",
-    "The plan tells people to give Neil space.",
-    "Everyone loves Neil. He is very popular!"
+    "A tiny creature called the fire amoeba loves boiling hot water!",
+    "It can grow in water hotter than 60 degrees.",
+    "Other tiny creatures stop growing when water is warm.",
+    "But this one thinks hot water feels just right.",
+    "Science says it is the world record holder for loving heat."
    ],
    "glossary": {
-    "Neil": {
-     "say": "neel",
-     "def": "The name of this clever, friendly seal.",
-     "zh": "尼爾（海豹的名字）"
+    "amoeba": {
+     "say": "uh-MEE-buh",
+     "def": "A very tiny creature with just one cell. You can only see it with a microscope.",
+     "zh": "變形蟲（阿米巴蟲）"
     },
-    "seal": {
-     "say": "seel",
-     "def": "A big, smooth animal that lives near the sea.",
-     "zh": "海豹"
+    "boiling": {
+     "say": "BOY-ling",
+     "def": "Water is boiling when it is super hot and makes bubbles.",
+     "zh": "滾嘅，沸騰嘅"
     },
-    "Tasmania": {
-     "say": "taz-MAY-nee-uh",
-     "def": "An island state of Australia.",
-     "zh": "塔斯曼尼亞"
+    "degrees": {
+     "say": "dih-GREEZ",
+     "def": "The units we use to measure how hot or cold something is.",
+     "zh": "度（溫度）"
     },
-    "cones": {
-     "say": "kohnz",
-     "def": "Pointed orange shapes that stand on the road.",
-     "zh": "（路）錐筒"
-    },
-    "popular": {
-     "say": "POP-yuh-ler",
-     "def": "Liked by a lot of people.",
-     "zh": "受歡迎"
+    "record": {
+     "say": "REH-kord",
+     "def": "The very best result ever. A record holder is number one!",
+     "zh": "紀錄"
     }
    },
-   "fun_fact": "Southern elephant seals are the biggest seals in the world. Grown males can weigh more than 8,000 pounds — as heavy as a small truck!",
-   "image": "assets/2026-12-12/3-neil-the-seal-visits-town.jpg"
-  },
-  {
-   "headline": "A Crocodile as Small as a Cat!",
-   "emoji": "🐊",
-   "place": "USA",
-   "flag": "🇺🇸",
-   "article_url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
-   "image_query": "crocodile",
-   "body": [
-    "A long time ago, a tiny crocodile ran on land.",
-    "It was only as big as a house cat.",
-    "It lived in a place we now call Idaho.",
-    "It hunted bugs, lizards and baby dinosaurs.",
-    "Today's crocodiles like water. This one was different!"
-   ],
-   "glossary": {
-    "crocodile": {
-     "say": "KROK-uh-dyle",
-     "def": "A big reptile with a long snout and sharp teeth.",
-     "zh": "鱷魚"
-    },
-    "Idaho": {
-     "say": "EYE-duh-hoh",
-     "def": "A state in the USA.",
-     "zh": "愛達荷州"
-    },
-    "lizards": {
-     "say": "LIZ-erz",
-     "def": "Small animals with four legs and a long tail.",
-     "zh": "蜥蜴"
-    },
-    "dinosaurs": {
-     "say": "DYE-nuh-sorz",
-     "def": "Huge animals that lived long ago and are now gone.",
-     "zh": "恐龍"
-    }
-   },
-   "fun_fact": "It lived about 100 million years ago, when this area was part of a huge island continent.",
-   "image": "assets/2026-12-12/4-a-crocodile-as-small-as-a-cat.jpg"
-  },
-  {
-   "headline": "A New Tiny Planet Found!",
-   "emoji": "🪐",
-   "place": "Outer Space",
-   "flag": "🪐",
-   "article_url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
-   "image_query": "dwarf planet Pluto space",
-   "body": [
-    "Astronomers found a new tiny planet far away.",
-    "It sits far past Neptune.",
-    "Its name is Tess TNO-2.",
-    "It is only one-third as big as Pluto.",
-    "A clever computer helped scientists find it.",
-    "This is exciting news for everyone who loves space!"
-   ],
-   "glossary": {
-    "astronomers": {
-     "say": "uh-STRAH-nuh-merz",
-     "def": "People who study the stars and planets.",
-     "zh": "天文學家"
-    },
-    "planet": {
-     "say": "PLAN-et",
-     "def": "A huge round thing that goes around the Sun.",
-     "zh": "行星"
-    },
-    "Neptune": {
-     "say": "NEP-tyoon",
-     "def": "A big, far-away planet at the edge of our space.",
-     "zh": "海王星"
-    },
-    "Pluto": {
-     "say": "PLOO-toh",
-     "def": "A small dwarf planet.",
-     "zh": "冥王星"
-    },
-    "space": {
-     "say": "spays",
-     "def": "The big area outside our planet where stars are.",
-     "zh": "太空"
-    }
-   },
-   "fun_fact": "Cameras on a telescope in Hawaii took clear pictures that helped scientists check where the new planet is.",
-   "image": "assets/2026-12-12/5-a-new-tiny-planet-found.jpg"
-  },
-  {
-   "headline": "Run a Marathon in Space!",
-   "emoji": "🏃",
-   "place": "Space station (ISS)",
-   "flag": "🛰️",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6x291l24j05o",
-   "image_query": "astronaut running space station",
-   "body": [
-    "A real astronaut ran a race in space!",
-    "His name is Anil.",
-    "He ran a marathon on the space station.",
-    "A marathon is 26 miles long.",
-    "He wore a special strap so he would not float away.",
-    "He circled Earth about three times. What a runner!"
-   ],
-   "glossary": {
-    "astronaut": {
-     "say": "AS-truh-nawt",
-     "def": "A person who travels to space.",
-     "zh": "太空人"
-    },
-    "marathon": {
-     "say": "MAIR-uh-thon",
-     "def": "A very long running race.",
-     "zh": "馬拉松"
-    },
-    "station": {
-     "say": "STAY-shun",
-     "def": "A base where machines and people stay in space.",
-     "zh": "站／基地"
-    },
-    "strap": {
-     "say": "strap",
-     "def": "A strong narrow band that holds things in place.",
-     "zh": "綁帶"
-    },
-    "float": {
-     "say": "floht",
-     "def": "To stay up in air without falling.",
-     "zh": "漂浮"
-    },
-    "circled": {
-     "say": "SUR-kuld",
-     "def": "Went all the way around something.",
-     "zh": "繞圈（環繞）"
-    }
-   },
-   "fun_fact": "In space, sweat does not drip off — it stays on your skin in a thin layer!",
-   "image": "assets/2026-12-12/6-run-a-marathon-in-space.jpg"
+   "fun_fact": "The fire amoeba can live in water as hot as 63°C, so hot it would hurt your finger in one second!",
+   "image": "assets/2026-12-13/6-a-tiny-fire-creature-loves-boiling-hot-w.jpg"
   }
  ]
 }

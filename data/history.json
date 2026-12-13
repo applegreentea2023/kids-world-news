@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-13",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "A New Space Camera Sends Its First Pictures!",
+   "Two Spacecraft Finally Reach Mercury!",
+   "Tiny Snakes Do Cartwheels to Escape!",
+   "Thailand's Fancy Dress Wins a World Honour!",
+   "A Giant Machine Digs a Super Tunnel!",
+   "A Tiny Fire Creature Loves Boiling Hot Water!"
+  ],
+  "emoji": [
+   "🔭",
+   "🚀",
+   "🐍",
+   "👗",
+   "🚇",
+   "🔬"
+  ]
+ },
+ {
   "date": "2026-12-12",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",

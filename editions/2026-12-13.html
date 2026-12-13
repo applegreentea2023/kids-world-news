@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-13</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Sunday, 13 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A New Space Camera Sends Its First Pictures!. A big space camera called the Roman telescope just sent its first pictures to Earth! One picture shows the middle of our galaxy, the Milky Way. The picture has 300 million stars in it. Scientists say the pictures will help them find new planets. The telescope can also watch stars being born." data-audio="assets/2026-12-13/audio/s1-bcfb279d.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/1-a-new-space-camera-sends-its-first-pictu.jpg" alt="A New Space Camera Sends Its First Pictures!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🪐</span><span>Deep Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🔭 A New Space Camera Sends Its First Pictures!</h2>
+        <p class="txt">A big space camera called the <span class="word" data-w="Roman">Roman</span> <span class="word" data-w="telescope">telescope</span> just sent its first pictures to Earth!</p><p class="txt">One picture shows the middle of our <span class="word" data-w="galaxy">galaxy</span>, the Milky Way.</p><p class="txt">The picture has 300 <span class="word" data-w="million">million</span> stars in it.</p><p class="txt">Scientists say the pictures will help them find new <span class="word" data-w="planets">planets</span>.</p><p class="txt">The telescope can also watch stars being born.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The biggest first picture has more than ten billion tiny dots of light called pixels!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Two Spacecraft Finally Reach Mercury!. Two spacecraft from Europe and Japan just arrived at Mercury! They traveled through space for eight years to get there. Mercury is the smallest planet and the closest to the Sun. The two ships will fly around Mercury together. They will study the hot little planet from two sides." data-audio="assets/2026-12-13/audio/s2-7dd78afb.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/2-two-spacecraft-finally-reach-mercury.jpg" alt="Two Spacecraft Finally Reach Mercury!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🪐</span><span>Mercury, in space</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 Two Spacecraft Finally Reach Mercury!</h2>
+        <p class="txt">Two <span class="word" data-w="spacecraft">spacecraft</span> from <span class="word" data-w="Europe">Europe</span> and <span class="word" data-w="Japan">Japan</span> just arrived at <span class="word" data-w="Mercury">Mercury</span>!</p><p class="txt">They traveled through space for eight years to get there.</p><p class="txt">Mercury is the smallest planet and the closest to the Sun.</p><p class="txt">The two ships will fly around Mercury together.</p><p class="txt">They will study the hot little planet from two sides.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The two spacecraft separated from each other on the night of 9 December, 8,847 km away from Mercury.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Tiny Snakes Do Cartwheels to Escape!. Some very small snakes in Southeast Asia do cartwheels to escape danger! A scared snake curls its body into a C shape. Then it flips its tail over its head and rolls away. Scientists filmed the little snakes rolling down a track. The acrobatic snakes moved as fast as a slow bicycle ride!" data-audio="assets/2026-12-13/audio/s3-79bdfc9f.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/3-tiny-snakes-do-cartwheels-to-escape.jpg" alt="Tiny Snakes Do Cartwheels to Escape!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🌏</span><span>Southeast Asia</span></div>
+      </div>
+      <div class="body">
+        <h2>🐍 Tiny Snakes Do Cartwheels to Escape!</h2>
+        <p class="txt">Some very small <span class="word" data-w="snakes">snakes</span> in <span class="word" data-w="Southeast Asia">Southeast Asia</span> do <span class="word" data-w="cartwheels">cartwheels</span> to escape <span class="word" data-w="danger">danger</span>!</p><p class="txt">A scared snake curls its body into a C shape.</p><p class="txt">Then it flips its tail over its head and rolls away.</p><p class="txt">Scientists filmed the little snakes rolling down a track.</p><p class="txt">The <span class="word" data-w="acrobatic">acrobatic</span> snakes moved as fast as a slow bicycle ride!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> These athletes of the snake world can roll as fast as 3.7 metres every second!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/video-tiny-snakes-cartwheel" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Thailand&#x27;s Fancy Dress Wins a World Honour!. Thailand&#x27;s pretty national dress just won a big world honour! A group called UNESCO put the dress on a special world list. The list keeps safe special things, like songs and dances. Thai people wear the dress on happy days. The dress is made of shiny silk, with gold on the edges." data-audio="assets/2026-12-13/audio/s4-53acb7ac.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/4-thailand-s-fancy-dress-wins-a-world-hono.jpg" alt="Thailand&#x27;s Fancy Dress Wins a World Honour!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇹🇭</span><span>Thailand</span></div>
+      </div>
+      <div class="body">
+        <h2>👗 Thailand&#x27;s Fancy Dress Wins a World Honour!</h2>
+        <p class="txt">Thailand&#x27;s pretty <span class="word" data-w="national">national</span> dress just won a big world honour!</p><p class="txt">A group called <span class="word" data-w="UNESCO">UNESCO</span> put the dress on a special world list.</p><p class="txt">The list keeps safe special things, like songs and dances.</p><p class="txt">Thai people wear the dress on happy days.</p><p class="txt">The dress is made of shiny <span class="word" data-w="silk">silk</span>, with gold on the edges.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The dress is made of silk, which comes from the cocoons of silkworms!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.channelnewsasia.com/asia/thailand-silk-unesco-chud-thai-weaving-6644351" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Giant Machine Digs a Super Tunnel!. The world&#x27;s biggest tunnel machine just finished a giant dig in China! The machine is called Linghang, which means leading the way. It dug a tunnel under the Yangtze River. The tunnel is as long as 3,000 big school buses. Soon, fast trains will zoom through it." data-audio="assets/2026-12-13/audio/s5-8b09c91c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/5-a-giant-machine-digs-a-super-tunnel.jpg" alt="A Giant Machine Digs a Super Tunnel!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>🚇 A Giant Machine Digs a Super Tunnel!</h2>
+        <p class="txt">The world&#x27;s biggest <span class="word" data-w="tunnel">tunnel</span> <span class="word" data-w="machine">machine</span> just finished a giant dig in China!</p><p class="txt">The machine is called <span class="word" data-w="Linghang">Linghang</span>, which means leading the way.</p><p class="txt">It dug a tunnel under the <span class="word" data-w="Yangtze">Yangtze</span> River.</p><p class="txt">The tunnel is as long as 3,000 big school buses.</p><p class="txt">Soon, fast trains will zoom through it.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The cutterhead, the machine&#x27;s giant spinning front, is 15.4 metres wide—as wide as a big house!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1881007-20261210.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="A Tiny Fire Creature Loves Boiling Hot Water!. A tiny creature called the fire amoeba loves boiling hot water! It can grow in water hotter than 60 degrees. Other tiny creatures stop growing when water is warm. But this one thinks hot water feels just right. Science says it is the world record holder for loving heat." data-audio="assets/2026-12-13/audio/s6-05f61225.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-13/6-a-tiny-fire-creature-loves-boiling-hot-w.jpg" alt="A Tiny Fire Creature Loves Boiling Hot Water!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🌋</span><span>Deep in hot springs</span></div>
+      </div>
+      <div class="body">
+        <h2>🔬 A Tiny Fire Creature Loves Boiling Hot Water!</h2>
+        <p class="txt">A tiny creature called the fire <span class="word" data-w="amoeba">amoeba</span> loves <span class="word" data-w="boiling">boiling</span> hot water!</p><p class="txt">It can grow in water hotter than 60 <span class="word" data-w="degrees">degrees</span>.</p><p class="txt">Other tiny creatures stop growing when water is warm.</p><p class="txt">But this one thinks hot water feels just right.</p><p class="txt">Science says it is the world <span class="word" data-w="record">record</span> holder for loving heat.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The fire amoeba can live in water as hot as 63°C, so hot it would hurt your finger in one second!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/fire-amoeba-heat-record" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from ESA, CNA, RTHK, Science News Explores<br>
+    Made for a six-year-old reader · Sunday, 13 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"roman": {"say": "ROH-mun", "def": "The name of a big new space telescope. It is named after a scientist.", "zh": "羅曼太空望遠鏡嘅名", "audio": "assets/2026-12-13/audio/w-roman-6b10b9e9.mp3"}, "telescope": {"say": "TEH-luh-skohp", "def": "A tool that looks at far-away things, like stars and planets.", "zh": "望遠鏡", "audio": "assets/2026-12-13/audio/w-telescope-ec4898fd.mp3"}, "galaxy": {"say": "GA-luk-see", "def": "A giant family of stars. Our Sun lives in the Milky Way galaxy.", "zh": "星系", "audio": "assets/2026-12-13/audio/w-galaxy-486f077c.mp3"}, "million": {"say": "MIL-yun", "def": "A very big number. One million is one thousand thousand!", "zh": "一百萬", "audio": "assets/2026-12-13/audio/w-million-1aecca01.mp3"}, "planets": {"say": "PLA-nits", "def": "Big round worlds that go around a star, like Earth.", "zh": "行星", "audio": "assets/2026-12-13/audio/w-planets-63be7110.mp3"}, "mercury": {"say": "MUR-kyuh-ree", "def": "The smallest planet in our solar system and the closest one to the Sun.", "zh": "水星", "audio": "assets/2026-12-13/audio/w-mercury-70c86fad.mp3"}, "europe": {"say": "YUR-up", "def": "A group of countries far across the sea from Hong Kong.", "zh": "歐洲", "audio": "assets/2026-12-13/audio/w-europe-de6a9c39.mp3"}, "japan": {"say": "juh-PAN", "def": "A country in Asia, not far from Hong Kong.", "zh": "日本", "audio": "assets/2026-12-13/audio/w-japan-63570896.mp3"}, "spacecraft": {"say": "SPAYS-kraft", "def": "A machine that travels in space, like a spaceship.", "zh": "太空船", "audio": "assets/2026-12-13/audio/w-spacecraft-a3e9cb74.mp3"}, "snakes": {"say": "SNAYKS", "def": "Long animals with no legs that slide along the ground.", "zh": "蛇", "audio": "assets/2026-12-13/audio/w-snakes-03f6d021.mp3"}, "southeast asia": {"say": "sowth-EEST AY-zhuh", "def": "The part of Asia near Hong Kong, with countries like Thailand and Malaysia.", "zh": "東南亞", "audio": "assets/2026-12-13/audio/w-southeast-asia-087b872d.mp3"}, "cartwheels": {"say": "KART-weelz", "def": "A trick where you flip your whole body around, like a wheel.", "zh": "側手翻", "audio": "assets/2026-12-13/audio/w-cartwheels-840fa943.mp3"}, "danger": {"say": "DAYN-jur", "def": "Something that can hurt you is a danger.", "zh": "危險", "audio": "assets/2026-12-13/audio/w-danger-c90aee04.mp3"}, "acrobatic": {"say": "a-kruh-BA-tik", "def": "Able to do amazing flips and tricks with your body.", "zh": "雜技般嘅", "audio": "assets/2026-12-13/audio/w-acrobatic-9a874454.mp3"}, "thailand": {"say": "TY-land", "def": "A country in Southeast Asia, near Hong Kong.", "zh": "泰國", "audio": "assets/2026-12-13/audio/w-thailand-692733f6.mp3"}, "unesco": {"say": "yoo-NES-koh", "def": "A big group from many countries. It helps keep special things from around the world safe.", "zh": "聯合國教科文組織", "audio": "assets/2026-12-13/audio/w-unesco-5a15a69e.mp3"}, "national": {"say": "NA-shuh-nul", "def": "Something that belongs to a whole country.", "zh": "國家嘅", "audio": "assets/2026-12-13/audio/w-national-defa3ec0.mp3"}, "silk": {"say": "SILK", "def": "A very smooth and shiny cloth, made by special worms.", "zh": "絲綢", "audio": "assets/2026-12-13/audio/w-silk-43416007.mp3"}, "tunnel": {"say": "TU-nul", "def": "A hole under the ground or under water that you can walk or drive through.", "zh": "隧道", "audio": "assets/2026-12-13/audio/w-tunnel-e7f661b3.mp3"}, "linghang": {"say": "LING-hang", "def": "The name of the giant tunnel machine. It means leading the way in Chinese.", "zh": "領航，機器嘅名", "audio": "assets/2026-12-13/audio/w-linghang-f2339e20.mp3"}, "machine": {"say": "muh-SHEEN", "def": "A thing with moving parts that does work for people.", "zh": "機器", "audio": "assets/2026-12-13/audio/w-machine-613a1e1c.mp3"}, "yangtze": {"say": "YANG-see", "def": "The longest river in China.", "zh": "長江（揚子江）", "audio": "assets/2026-12-13/audio/w-yangtze-fbca59bb.mp3"}, "amoeba": {"say": "uh-MEE-buh", "def": "A very tiny creature with just one cell. You can only see it with a microscope.", "zh": "變形蟲（阿米巴蟲）", "audio": "assets/2026-12-13/audio/w-amoeba-88aaf0b3.mp3"}, "boiling": {"say": "BOY-ling", "def": "Water is boiling when it is super hot and makes bubbles.", "zh": "滾嘅，沸騰嘅", "audio": "assets/2026-12-13/audio/w-boiling-18988d10.mp3"}, "degrees": {"say": "dih-GREEZ", "def": "The units we use to measure how hot or cold something is.", "zh": "度（溫度）", "audio": "assets/2026-12-13/audio/w-degrees-58495fd9.mp3"}, "record": {"say": "REH-kord", "def": "The very best result ever. A record holder is number one!", "zh": "紀錄", "audio": "assets/2026-12-13/audio/w-record-018bd8f0.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
