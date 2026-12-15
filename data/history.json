@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-15",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "A True Blue Rose at Last!",
+   "New Moons Far, Far Away!",
+   "Snails Dress Up Their Shells!",
+   "Koalas Are Back in Brisbane!",
+   "Japan Picks a Word of the Year!",
+   "Old Bread Found in the Amazon!"
+  ],
+  "emoji": [
+   "🌹",
+   "🪐",
+   "🐌",
+   "🐨",
+   "🏮",
+   "🍞"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🐟",
    "🚕",
    "⛄"
-  ]
- },
- {
-  "date": "2026-12-01",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Cruise Ships Are Back in Hong Kong!",
-   "A Spaceship Made a Giant Crater!",
-   "Bugs Once Had 24 Legs!",
-   "Treasure from a Very Old Tomb!",
-   "Time for Advent Calendars!",
-   "Twin Boys Beat Wildfires!"
-  ],
-  "emoji": [
-   "🚢",
-   "🪐",
-   "🐛",
-   "🏺",
-   "🎄",
-   "🧯"
   ]
  }
 ]

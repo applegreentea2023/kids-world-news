@@ -1,253 +1,299 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "BBC, RTHK, SCMP, Good News Network, Swissinfo",
+ "credits": "Science News Explores, Smithsonian, BBC, Good News Network",
  "stories": [
   {
-   "headline": "Look Up! Shooting Stars Tonight!",
-   "emoji": "🌠",
-   "place": "The Night Sky",
+   "headline": "A True Blue Rose at Last!",
+   "emoji": "🌹",
+   "place": "Japan",
+   "flag": "🇯🇵",
+   "article_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/091626_TS_blueroses_main.jpg?w=800",
+   "image_query": "blue rose flower",
+   "body": [
+    "Scientists in Japan made a true blue rose.",
+    "For a long time, no one could make one.",
+    "Roses do not have the special parts that make blue.",
+    "Scientists added new parts from blue flowers.",
+    "Now the roses are blue like the sky.",
+    "They bloomed blue for seven years!"
+   ],
+   "glossary": {
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study and test how things work.",
+     "zh": "科學家"
+    },
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "An island country in Asia.",
+     "zh": "日本"
+    },
+    "true": {
+     "say": "TROO",
+     "def": "Real, not a trick.",
+     "zh": "真正的"
+    },
+    "special": {
+     "say": "SPESH-ul",
+     "def": "Different from the rest; made for one job.",
+     "zh": "特別的"
+    },
+    "bloomed": {
+     "say": "BLOOMD",
+     "def": "Opened into flowers.",
+     "zh": "開花"
+    }
+   },
+   "fun_fact": "The blue roses bloomed for seven years in greenhouses in Japan!",
+   "image": "assets/2026-12-15/1-a-true-blue-rose-at-last.jpg"
+  },
+  {
+   "headline": "New Moons Far, Far Away!",
+   "emoji": "🪐",
+   "place": "Space",
    "flag": "🪐",
-   "article_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
-   "image_query": "Geminid meteor shower night sky",
+   "article_url": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/u6s4uppYk1aUiS7tLfRMoBkFpQM=/1026x684/filters:focal(750x686:751x687)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/1c/531ce719-3869-493c-a1e7-3575bc91c110/orionnebulacropped.jpg",
+   "image_query": "exoplanet moons space",
    "body": [
-    "Tonight, look up at the sky!",
-    "You may see shooting stars.",
-    "They are called Geminids.",
-    "In one hour, you can see up to 120 of them!",
-    "They come from an asteroid in space.",
-    "Some are yellow, green, red, or blue."
+    "Scientists saw three new moons in space.",
+    "They are very, very far away.",
+    "They go around a lonely planet with no sun.",
+    "A big space telescope found them.",
+    "The moons are not certain yet.",
+    "More tests will come later."
    ],
    "glossary": {
-    "Geminids": {
-     "say": "JEM-uh-nidz",
-     "def": "Space rocks that make bright lines of light in the sky.",
-     "zh": "雙子座流星雨"
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study and test how things work.",
+     "zh": "科學家"
     },
-    "shooting stars": {
-     "say": "SHOO-ting STARZ",
-     "def": "Lines of light you see when a space rock burns in the sky.",
-     "zh": "流星"
+    "moons": {
+     "say": "MOONZ",
+     "def": "Rocks and worlds that go around a planet.",
+     "zh": "衛星／月亮（複數）"
     },
-    "asteroid": {
-     "say": "AS-tuh-royd",
-     "def": "A big rock that flies around in space.",
-     "zh": "小行星"
+    "planet": {
+     "say": "PLAN-et",
+     "def": "A big round world that goes around a star.",
+     "zh": "行星"
     },
-    "hour": {
-     "say": "OUR",
-     "def": "Sixty minutes. There are 24 hours in a day.",
-     "zh": "小時"
+    "lonely": {
+     "say": "LONE-lee",
+     "def": "All alone, with no friends.",
+     "zh": "孤單的"
+    },
+    "telescope": {
+     "say": "TEL-uh-skope",
+     "def": "A big tube that looks at far-away things in the sky.",
+     "zh": "望遠鏡"
+    },
+    "space": {
+     "say": "SPAYSS",
+     "def": "The huge dark area above the sky.",
+     "zh": "太空"
     }
    },
-   "fun_fact": "The Geminids come from a rocky space rock called 3200 Phaethon — not from a comet like most shooting-star shows!",
-   "image": "assets/2026-12-14/1-look-up-shooting-stars-tonight.jpg"
+   "fun_fact": "One of these moons goes all the way around its planet in less than one Earth day!",
+   "image": "assets/2026-12-15/2-new-moons-far-far-away.jpg"
   },
   {
-   "headline": "A Tiny Christmas Tree Made of Atoms!",
-   "emoji": "🎄",
-   "place": "Switzerland",
-   "flag": "🇨🇭",
-   "article_url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
-   "image_url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/50c111bf1ac3f21c86b8054ab531940f9028297d-92519045.jpg?ver=92d0bc41",
-   "image_query": "tiny christmas tree molecule atom",
+   "headline": "Snails Dress Up Their Shells!",
+   "emoji": "🐌",
+   "place": "Deep Sea",
+   "flag": "🌊",
+   "article_url": "https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/860o047T3AxIuWUIXvGcdtRBPVY=/1026x684/filters:focal(1000x571:1001x572)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/5f/c05f9374-7dfe-42dc-b1ef-93188af5fdd2/fit-check-how-the-carrier-snail-carefully-dresses-itself-xenop-c50cbaa29076cbe5bee76ae0a85b36ca.jpg",
+   "image_query": "carrier snail shell",
    "body": [
-    "Scientists made the world's tiniest Christmas tree.",
-    "It is one molecule.",
-    "It is made of 39 carbon atoms.",
-    "The tree is smaller than a hair.",
-    "You cannot see it without a special microscope.",
-    "It can even twinkle with tiny lights!"
+    "Some deep-sea snails wear decorations!",
+    "They stick shells and rocks on their own shells.",
+    "The snails are very picky.",
+    "Sticking one shell can take ten hours!",
+    "Some like rocks. Others like empty shells!",
+    "Each kind has its own style!"
    ],
    "glossary": {
-    "molecule": {
-     "say": "MOL-uh-kyool",
-     "def": "A very tiny piece of stuff, too small to see with your eyes.",
-     "zh": "分子"
+    "deep-sea": {
+     "say": "DEEP-see",
+     "def": "The very deep part of the ocean.",
+     "zh": "深海的"
     },
-    "atoms": {
-     "say": "AT-uhmz",
-     "def": "The tiny building blocks that make everything, even you!",
-     "zh": "原子"
+    "snails": {
+     "say": "SNAYLZ",
+     "def": "Slow animals with shells on their backs.",
+     "zh": "蝸牛"
     },
-    "microscope": {
-     "say": "MY-kroh-skohp",
-     "def": "A tool that makes very tiny things look big.",
-     "zh": "顯微鏡"
+    "decorations": {
+     "say": "dek-uh-RAY-shuns",
+     "def": "Pretty things that make something look nice.",
+     "zh": "裝飾"
     },
-    "twinkle": {
-     "say": "TWIN-kul",
-     "def": "To shine with little lights that go on and off.",
-     "zh": "閃爍"
+    "picky": {
+     "say": "PIK-ee",
+     "def": "Hard to please; very choosy.",
+     "zh": "挑剔的"
+    },
+    "style": {
+     "say": "STYLE",
+     "def": "The way someone likes things to look.",
+     "zh": "風格"
     }
    },
-   "fun_fact": "The tiny tree's name is 'Christmascene'! So many of them — 50,000 — would fit side by side across one hair.",
-   "image": "assets/2026-12-14/2-a-tiny-christmas-tree-made-of-atoms.jpg"
+   "fun_fact": "Carrier snails are the only animals that stick decorations on their bodies and keep them forever!",
+   "image": "assets/2026-12-15/3-snails-dress-up-their-shells.jpg"
   },
   {
-   "headline": "A New Bridge Helps Wild Animals!",
-   "emoji": "🦁",
-   "place": "California",
-   "flag": "🇺🇸",
-   "article_url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
-   "image_query": "wildlife crossing bridge animals highway",
+   "headline": "Koalas Are Back in Brisbane!",
+   "emoji": "🐨",
+   "place": "Australia",
+   "flag": "🇦🇺",
+   "article_url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chandler-a-koala-rescued-and-released-into-Pooh-Corner-Reserve-supplied-to-ABC-News-AU-by-Sean-FitzGibbon-1024x683.jpg",
+   "image_query": "koala with baby joey in tree Australia",
    "body": [
-    "Cars zoom on a big road in California.",
-    "Now wild animals can cross the road on a bridge!",
-    "It is the biggest animal bridge in the world.",
-    "It goes over 10 lanes of cars.",
-    "Mountain lions use it to walk safely.",
-    "Flowers on the bridge bring bees and birds too."
+    "Koalas are back in a park in Australia!",
+    "The park had no koalas for years.",
+    "Scientists moved five koala mums there.",
+    "Now there are more than 25 koalas!",
+    "Baby koalas were born, too.",
+    "A baby koala is called a joey."
    ],
    "glossary": {
-    "California": {
-     "say": "ka-luh-for-NEE-uh",
-     "def": "A state in America with lots of sunny weather.",
-     "zh": "加州（美國一州）"
+    "Koalas": {
+     "say": "koh-AH-luhz",
+     "def": "Soft grey animals from Australia that hold onto trees.",
+     "zh": "樹熊"
     },
-    "lanes": {
-     "say": "LAYNZ",
-     "def": "The strips of road where cars drive.",
-     "zh": "行車線"
+    "Australia": {
+     "say": "oss-TRAY-lee-uh",
+     "def": "A big country far away, with oceans around it.",
+     "zh": "澳洲"
     },
-    "Mountain lions": {
-     "say": "MOUN-tin LY-uhnz",
-     "def": "Big wild cats that live in America. They are also called pumas.",
-     "zh": "美洲獅"
+    "park": {
+     "say": "PARK",
+     "def": "A place with trees and grass where people can walk.",
+     "zh": "公園"
     },
-    "cross": {
-     "say": "KROSS",
-     "def": "To go from one side to the other side.",
-     "zh": "橫過"
+    "mums": {
+     "say": "MUMS",
+     "def": "Mothers.",
+     "zh": "媽咪"
+    },
+    "joey": {
+     "say": "JOH-ee",
+     "def": "A baby koala or kangaroo.",
+     "zh": "樹熊／袋鼠 BB"
     }
    },
-   "fun_fact": "Even before the bridge opened, cameras saw coyote pups playing on it at night!",
-   "image": "assets/2026-12-14/3-a-new-bridge-helps-wild-animals.jpg"
+   "fun_fact": "The park is called Pooh Corner Reserve, only 12 miles from the middle of Brisbane!",
+   "image": "assets/2026-12-15/4-koalas-are-back-in-brisbane.jpg"
   },
   {
-   "headline": "A Brave Boy Sets Running Records!",
-   "emoji": "🏃",
-   "place": "England",
-   "flag": "🇬🇧",
-   "article_url": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
-   "image_query": "boy running track race",
+   "headline": "Japan Picks a Word of the Year!",
+   "emoji": "🏮",
+   "place": "Japan",
+   "flag": "🇯🇵",
+   "article_url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25dc/live/dcdbf260-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+   "image_query": "kanji calligraphy board Japan temple",
    "body": [
-    "Balthazar is eight years old.",
-    "He cannot see well.",
-    "But he loves to run!",
-    "Last week, he ran four races.",
-    "He set new world records for blind kids his age.",
-    "Now he hopes other blind children will run too!"
+    "Japan picks one word every year.",
+    "This year, people chose 'storm'.",
+    "In Japanese, the word is 'arashi'.",
+    "Lots of people voted for it.",
+    "A priest writes the winning word on a big board.",
+    "People see it at a famous temple in Kyoto."
    ],
    "glossary": {
-    "Balthazar": {
-     "say": "BAL-thuh-zar",
-     "def": "The boy's name. It is an old, strong name.",
-     "zh": "巴爾薩澤（男孩名字）"
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "An island country in Asia.",
+     "zh": "日本"
     },
-    "records": {
-     "say": "REK-erdz",
-     "def": "The best times that no one has ever beaten.",
-     "zh": "紀錄"
+    "Japanese": {
+     "say": "jap-uh-NEEZ",
+     "def": "The language people speak in Japan.",
+     "zh": "日本語"
     },
-    "races": {
-     "say": "RAY-siz",
-     "def": "Runs where people try to be the fastest.",
-     "zh": "賽跑"
+    "arashi": {
+     "say": "ah-RAH-shee",
+     "def": "The Japanese word for 'storm'.",
+     "zh": "日文「嵐」，即暴風雨"
     },
-    "blind": {
-     "say": "BLYND",
-     "def": "When a person cannot see, or can see very little.",
-     "zh": "失明的"
+    "priest": {
+     "say": "PREEST",
+     "def": "A person who works for a temple.",
+     "zh": "僧人"
+    },
+    "temple": {
+     "say": "TEM-pul",
+     "def": "A special building where people pray.",
+     "zh": "寺廟"
+    },
+    "Kyoto": {
+     "say": "kee-OH-toh",
+     "def": "An old city in Japan.",
+     "zh": "京都"
     }
    },
-   "fun_fact": "Balthazar ran 2 kilometres in just 10 minutes and 7 seconds!",
-   "image": "assets/2026-12-14/4-a-brave-boy-sets-running-records.jpg"
+   "fun_fact": "More than 45,000 people voted for the word 'storm' in Japan!",
+   "image": "assets/2026-12-15/5-japan-picks-a-word-of-the-year.jpg"
   },
   {
-   "headline": "Hong Kong's Brain Scientist Stays!",
-   "emoji": "🧠",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881431-20261214.htm",
-   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/c4e302e0-2e6c-4f2e-bbc1-23e30bb53c01_eda0214b.jpg?itok=RE2ZNnvM&v=1797223532",
-   "image_query": "Nancy Ip Hong Kong scientist university",
+   "headline": "Old Bread Found in the Amazon!",
+   "emoji": "🍞",
+   "place": "Brazil",
+   "flag": "🇧🇷",
+   "article_url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/wMjf1YVTQ3Kk37wRWXt6mdxXf14=/1026x684/filters:focal(1408x939:1409x940)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d1/70/d1705f2c-0e8a-4a43-be5e-51a83c4e5046/abc_ramal_manacapuru_2.jpg",
+   "image_query": "ancient bread Amazon archaeology",
    "body": [
-    "Nancy Ip studies the brain.",
-    "She leads a top school in Hong Kong.",
-    "The school asked her to stay for five more years.",
-    "She helps students learn new science.",
-    "Hong Kong will also get a new medical school!"
+    "People found very old bread in the Amazon.",
+    "The bread is 750 years old!",
+    "Long ago, people made it from plants.",
+    "They used corn and palm fruit.",
+    "The bread stayed soft in the ground.",
+    "Scientists say it is real bread!"
    ],
    "glossary": {
-    "Nancy Ip": {
-     "say": "NAN-see IP",
-     "def": "A famous brain scientist in Hong Kong.",
-     "zh": "葉玉如（香港腦科學家）"
+    "Amazon": {
+     "say": "AM-uh-zon",
+     "def": "A giant rainforest in South America.",
+     "zh": "亞馬遜"
     },
-    "brain": {
-     "say": "BRAYN",
-     "def": "The part of your head that thinks, learns, and remembers.",
-     "zh": "大腦"
+    "bread": {
+     "say": "BRED",
+     "def": "A food made from flour, water and heat.",
+     "zh": "麵包"
     },
-    "students": {
-     "say": "STOO-dents",
-     "def": "People who go to school to learn.",
-     "zh": "學生"
+    "plants": {
+     "say": "PLANTS",
+     "def": "Living things like flowers, trees and corn.",
+     "zh": "植物"
     },
-    "medical school": {
-     "say": "MED-ih-kul SKOOL",
-     "def": "A school where people learn to be doctors.",
-     "zh": "醫學院"
+    "corn": {
+     "say": "KORN",
+     "def": "A yellow food plant with many kernels.",
+     "zh": "粟米"
+    },
+    "ground": {
+     "say": "GROWND",
+     "def": "The dirt under your feet.",
+     "zh": "地面"
+    },
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study and test how things work.",
+     "zh": "科學家"
     }
    },
-   "fun_fact": "Nancy has worked at the university since 1993 — that is more than 30 years of science!",
-   "image": "assets/2026-12-14/5-hong-kong-s-brain-scientist-stays.jpg"
-  },
-  {
-   "headline": "The Lost Tiger Is Found Safe!",
-   "emoji": "🐅",
-   "place": "India",
-   "flag": "🇮🇳",
-   "article_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-   "image_query": "Bengal tiger in grass",
-   "body": [
-    "A big tiger ran away from his home in India.",
-    "People looked for him for one week.",
-    "At last, they found him safe!",
-    "The tiger is healthy and strong.",
-    "Now he is back at his rescue centre.",
-    "The tiger is 12 years old."
-   ],
-   "glossary": {
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A big country in Asia.",
-     "zh": "印度"
-    },
-    "rescue centre": {
-     "say": "RES-kyoo SEN-ter",
-     "def": "A safe home where people take care of hurt or lost animals.",
-     "zh": "動物救援中心"
-    },
-    "healthy": {
-     "say": "HEL-thee",
-     "def": "Feeling good and not sick.",
-     "zh": "健康的"
-    },
-    "strong": {
-     "say": "STRONG",
-     "def": "Having a lot of power in your body.",
-     "zh": "強壯的"
-    }
-   },
-   "fun_fact": "The tiger has a special name — GFD22 — and he is 12 years old!",
-   "image": "assets/2026-12-14/6-the-lost-tiger-is-found-safe.jpg"
+   "fun_fact": "One loaf is 750 years old, and it still smells like Brazil nuts!",
+   "image": "assets/2026-12-15/6-old-bread-found-in-the-amazon.jpg"
   }
  ]
 }
