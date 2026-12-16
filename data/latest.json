@@ -146,6 +146,7 @@
    "place": "USA",
    "flag": "🇺🇸",
    "article_url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Iziko_fossil_crocodile_head.JPG/960px-Iziko_fossil_crocodile_head.JPG",
    "image_query": "crocodile fossil skeleton",
    "body": [
     "Long ago, a tiny crocodile ran on land!",
@@ -183,7 +184,7 @@
     }
    },
    "fun_fact": "Scientists named it after the band Florence and the Machine — the name sounds like the band's name!",
-   "image": "assets/placeholder.svg"
+   "image": "assets/2026-12-16/4-a-crocodile-as-big-as-a-cat.jpg"
   },
   {
    "headline": "Europe Wants Its Own Astronauts!",
