@@ -1,299 +1,282 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "Science News Explores, Smithsonian, BBC, Good News Network",
+ "credits": "RTHK, Science News Explores, Smithsonian, The Guardian, BBC",
  "stories": [
   {
-   "headline": "A True Blue Rose at Last!",
-   "emoji": "🌹",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/091626_TS_blueroses_main.jpg?w=800",
-   "image_query": "blue rose flower",
+   "headline": "Panda Twins Go Home to China!",
+   "emoji": "🐼",
+   "place": "South Korea",
+   "flag": "🇰🇷",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881666-20261215.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1881666_1_L_20261215223018.jpg",
+   "image_query": "giant panda twins",
    "body": [
-    "Scientists in Japan made a true blue rose.",
-    "For a long time, no one could make one.",
-    "Roses do not have the special parts that make blue.",
-    "Scientists added new parts from blue flowers.",
-    "Now the roses are blue like the sky.",
-    "They bloomed blue for seven years!"
+    "Two panda twins are going home!",
+    "Rui Bao and Hui Bao were born in South Korea.",
+    "Fans said goodbye at a big party.",
+    "Now China will take care of them.",
+    "The twins are cute, black and white, and very famous!"
    ],
    "glossary": {
-    "Scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study and test how things work.",
-     "zh": "科學家"
+    "Rui Bao": {
+     "say": "RWAY BOW",
+     "def": "One of the two baby pandas in this story.",
+     "zh": "睿寶（熊貓名）"
     },
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "An island country in Asia.",
-     "zh": "日本"
+    "Hui Bao": {
+     "say": "HWAY BOW",
+     "def": "The other baby panda, Rui Bao's twin.",
+     "zh": "輝寶（熊貓名）"
     },
-    "true": {
-     "say": "TROO",
-     "def": "Real, not a trick.",
-     "zh": "真正的"
+    "South Korea": {
+     "say": "south kuh-REE-uh",
+     "def": "A country in Asia, next to China.",
+     "zh": "韓國"
     },
-    "special": {
-     "say": "SPESH-ul",
-     "def": "Different from the rest; made for one job.",
-     "zh": "特別的"
+    "twins": {
+     "say": "TWINZ",
+     "def": "Two babies born together from the same mom.",
+     "zh": "雙胞胎"
     },
-    "bloomed": {
-     "say": "BLOOMD",
-     "def": "Opened into flowers.",
-     "zh": "開花"
+    "fans": {
+     "say": "FANZ",
+     "def": "People who love the pandas very much.",
+     "zh": "粉絲"
     }
    },
-   "fun_fact": "The blue roses bloomed for seven years in greenhouses in Japan!",
-   "image": "assets/2026-12-15/1-a-true-blue-rose-at-last.jpg"
+   "fun_fact": "The goodbye party was at Everland Resort in South Korea, where the twins were born.",
+   "image": "assets/2026-12-16/1-panda-twins-go-home-to-china.jpg"
   },
   {
-   "headline": "New Moons Far, Far Away!",
-   "emoji": "🪐",
-   "place": "Space",
-   "flag": "🪐",
-   "article_url": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/u6s4uppYk1aUiS7tLfRMoBkFpQM=/1026x684/filters:focal(750x686:751x687)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/1c/531ce719-3869-493c-a1e7-3575bc91c110/orionnebulacropped.jpg",
-   "image_query": "exoplanet moons space",
+   "headline": "Bugs Sang Songs Long Ago!",
+   "emoji": "🦗",
+   "place": "Jurassic Earth",
+   "flag": "🦕",
+   "article_url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/090326_CW_Jurassic_main.jpg?w=800",
+   "image_query": "katydid insect",
    "body": [
-    "Scientists saw three new moons in space.",
-    "They are very, very far away.",
-    "They go around a lonely planet with no sun.",
-    "A big space telescope found them.",
-    "The moons are not certain yet.",
-    "More tests will come later."
+    "Long, long ago, bugs sang in the Jurassic forest!",
+    "Scientists found old fossils of insect wings.",
+    "The wings were like tiny violins.",
+    "They made music to call their friends.",
+    "Now scientists can hear what the bugs said 165 million years ago."
    ],
    "glossary": {
-    "Scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study and test how things work.",
-     "zh": "科學家"
+    "Jurassic": {
+     "say": "juh-RASS-ik",
+     "def": "The time of the dinosaurs, very long ago.",
+     "zh": "侏羅紀（恐龍時代）"
     },
-    "moons": {
-     "say": "MOONZ",
-     "def": "Rocks and worlds that go around a planet.",
-     "zh": "衛星／月亮（複數）"
+    "fossils": {
+     "say": "FOSS-ulz",
+     "def": "Old shapes of animals, saved in rock for millions of years.",
+     "zh": "化石"
     },
-    "planet": {
-     "say": "PLAN-et",
-     "def": "A big round world that goes around a star.",
-     "zh": "行星"
+    "insect": {
+     "say": "IN-sekt",
+     "def": "A small animal with six legs, like a bug.",
+     "zh": "昆蟲"
     },
-    "lonely": {
-     "say": "LONE-lee",
-     "def": "All alone, with no friends.",
-     "zh": "孤單的"
+    "violins": {
+     "say": "vy-uh-LINZ",
+     "def": "Musical instruments you play with a bow.",
+     "zh": "小提琴"
     },
-    "telescope": {
-     "say": "TEL-uh-skope",
-     "def": "A big tube that looks at far-away things in the sky.",
-     "zh": "望遠鏡"
-    },
-    "space": {
-     "say": "SPAYSS",
-     "def": "The huge dark area above the sky.",
-     "zh": "太空"
+    "million": {
+     "say": "MIL-yun",
+     "def": "A very big number: one thousand thousands.",
+     "zh": "百萬"
     }
    },
-   "fun_fact": "One of these moons goes all the way around its planet in less than one Earth day!",
-   "image": "assets/2026-12-15/2-new-moons-far-far-away.jpg"
+   "fun_fact": "The bugs' wings had tiny teeth that made sounds, just like a tiny violin playing music!",
+   "image": "assets/2026-12-16/2-bugs-sang-songs-long-ago.jpg"
   },
   {
-   "headline": "Snails Dress Up Their Shells!",
-   "emoji": "🐌",
-   "place": "Deep Sea",
-   "flag": "🌊",
-   "article_url": "https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/860o047T3AxIuWUIXvGcdtRBPVY=/1026x684/filters:focal(1000x571:1001x572)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/5f/c05f9374-7dfe-42dc-b1ef-93188af5fdd2/fit-check-how-the-carrier-snail-carefully-dresses-itself-xenop-c50cbaa29076cbe5bee76ae0a85b36ca.jpg",
-   "image_query": "carrier snail shell",
+   "headline": "A Cougar Cub Is Back in Michigan!",
+   "emoji": "🐆",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/fd8ldOWUzZG1buv4y83UOvYiSCA=/1026x684/filters:focal(1920x1097:1921x1098)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/5a/d95a8c94-08b6-4386-9ec6-14703a63ffd9/cougar_cub.jpg",
+   "image_query": "cougar cub wild cat",
    "body": [
-    "Some deep-sea snails wear decorations!",
-    "They stick shells and rocks on their own shells.",
-    "The snails are very picky.",
-    "Sticking one shell can take ten hours!",
-    "Some like rocks. Others like empty shells!",
-    "Each kind has its own style!"
+    "A cougar cub was found in Michigan!",
+    "Cougars left this state a long time ago.",
+    "Now a baby cougar is back.",
+    "It walked with its mom in the forest.",
+    "A camera in the wild took the photo.",
+    "This is very good news for cougars!"
    ],
    "glossary": {
-    "deep-sea": {
-     "say": "DEEP-see",
-     "def": "The very deep part of the ocean.",
-     "zh": "深海的"
+    "cougar": {
+     "say": "KOO-ger",
+     "def": "A big wild cat, also called a mountain lion.",
+     "zh": "美洲獅"
     },
-    "snails": {
-     "say": "SNAYLZ",
-     "def": "Slow animals with shells on their backs.",
-     "zh": "蝸牛"
+    "cub": {
+     "say": "KUB",
+     "def": "A baby animal like a lion or a cougar.",
+     "zh": "幼獸"
     },
-    "decorations": {
-     "say": "dek-uh-RAY-shuns",
-     "def": "Pretty things that make something look nice.",
-     "zh": "裝飾"
+    "Michigan": {
+     "say": "MISH-i-gun",
+     "def": "A state in the USA, near the Great Lakes.",
+     "zh": "密歇根（美國州名）"
     },
-    "picky": {
-     "say": "PIK-ee",
-     "def": "Hard to please; very choosy.",
-     "zh": "挑剔的"
+    "camera": {
+     "say": "KAM-er-uh",
+     "def": "A machine that takes pictures.",
+     "zh": "相機"
     },
-    "style": {
-     "say": "STYLE",
-     "def": "The way someone likes things to look.",
-     "zh": "風格"
+    "wild": {
+     "say": "WYLD",
+     "def": "Living free in nature, not in a zoo.",
+     "zh": "野外"
     }
    },
-   "fun_fact": "Carrier snails are the only animals that stick decorations on their bodies and keep them forever!",
-   "image": "assets/2026-12-15/3-snails-dress-up-their-shells.jpg"
+   "fun_fact": "The cub was about three months old, and cougar babies stay with their mom for about two years.",
+   "image": "assets/2026-12-16/3-a-cougar-cub-is-back-in-michigan.jpg"
   },
   {
-   "headline": "Koalas Are Back in Brisbane!",
-   "emoji": "🐨",
-   "place": "Australia",
-   "flag": "🇦🇺",
-   "article_url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chandler-a-koala-rescued-and-released-into-Pooh-Corner-Reserve-supplied-to-ABC-News-AU-by-Sean-FitzGibbon-1024x683.jpg",
-   "image_query": "koala with baby joey in tree Australia",
+   "headline": "A Crocodile as Big as a Cat!",
+   "emoji": "🐊",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+   "image_query": "crocodile fossil skeleton",
    "body": [
-    "Koalas are back in a park in Australia!",
-    "The park had no koalas for years.",
-    "Scientists moved five koala mums there.",
-    "Now there are more than 25 koalas!",
-    "Baby koalas were born, too.",
-    "A baby koala is called a joey."
+    "Long ago, a tiny crocodile ran on land!",
+    "It was only as big as a house cat.",
+    "It lived in Idaho, in America.",
+    "Scientists found its fossil.",
+    "They named it Florencechampsa.",
+    "Now we know crocodiles did not always live in water."
    ],
    "glossary": {
-    "Koalas": {
-     "say": "koh-AH-luhz",
-     "def": "Soft grey animals from Australia that hold onto trees.",
-     "zh": "樹熊"
+    "crocodile": {
+     "say": "KROK-uh-dyle",
+     "def": "A big reptile with a long mouth and lots of teeth.",
+     "zh": "鱷魚"
     },
-    "Australia": {
-     "say": "oss-TRAY-lee-uh",
-     "def": "A big country far away, with oceans around it.",
-     "zh": "澳洲"
+    "fossil": {
+     "say": "FOSS-ul",
+     "def": "An old shape of an animal, saved in rock.",
+     "zh": "化石"
     },
-    "park": {
-     "say": "PARK",
-     "def": "A place with trees and grass where people can walk.",
-     "zh": "公園"
+    "Idaho": {
+     "say": "EYE-duh-hoh",
+     "def": "A state in the USA.",
+     "zh": "愛達荷（美國州名）"
     },
-    "mums": {
-     "say": "MUMS",
-     "def": "Mothers.",
-     "zh": "媽咪"
+    "America": {
+     "say": "uh-MAIR-ih-kuh",
+     "def": "A big country, also called the USA.",
+     "zh": "美國"
     },
-    "joey": {
-     "say": "JOH-ee",
-     "def": "A baby koala or kangaroo.",
-     "zh": "樹熊／袋鼠 BB"
+    "Florencechampsa": {
+     "say": "FLOR-ens-CHAMP-suh",
+     "def": "The special name scientists gave this tiny crocodile.",
+     "zh": "佛羅倫斯鱷（科學家改嘅名）"
     }
    },
-   "fun_fact": "The park is called Pooh Corner Reserve, only 12 miles from the middle of Brisbane!",
-   "image": "assets/2026-12-15/4-koalas-are-back-in-brisbane.jpg"
+   "fun_fact": "Scientists named it after the band Florence and the Machine — the name sounds like the band's name!",
+   "image": "assets/placeholder.svg"
   },
   {
-   "headline": "Japan Picks a Word of the Year!",
-   "emoji": "🏮",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25dc/live/dcdbf260-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
-   "image_query": "kanji calligraphy board Japan temple",
+   "headline": "Europe Wants Its Own Astronauts!",
+   "emoji": "🛰️",
+   "place": "Europe",
+   "flag": "🇪🇺",
+   "article_url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
+   "image_query": "astronaut moon rocket",
    "body": [
-    "Japan picks one word every year.",
-    "This year, people chose 'storm'.",
-    "In Japanese, the word is 'arashi'.",
-    "Lots of people voted for it.",
-    "A priest writes the winning word on a big board.",
-    "People see it at a famous temple in Kyoto."
+    "Europe has a big new plan!",
+    "It wants to send its own astronauts to space.",
+    "Soon European rockets can fly people to the Moon.",
+    "The plan will cost a lot of money.",
+    "But it will take a few years to build.",
+    "Space dreams are coming true!"
    ],
    "glossary": {
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "An island country in Asia.",
-     "zh": "日本"
+    "Europe": {
+     "say": "YOOR-up",
+     "def": "A big group of countries far away, across the sea.",
+     "zh": "歐洲"
     },
-    "Japanese": {
-     "say": "jap-uh-NEEZ",
-     "def": "The language people speak in Japan.",
-     "zh": "日本語"
+    "astronauts": {
+     "say": "AS-truh-nawts",
+     "def": "People who travel into space.",
+     "zh": "太空人"
     },
-    "arashi": {
-     "say": "ah-RAH-shee",
-     "def": "The Japanese word for 'storm'.",
-     "zh": "日文「嵐」，即暴風雨"
+    "rockets": {
+     "say": "ROK-its",
+     "def": "Big machines that fly into space.",
+     "zh": "火箭"
     },
-    "priest": {
-     "say": "PREEST",
-     "def": "A person who works for a temple.",
-     "zh": "僧人"
+    "Moon": {
+     "say": "MOON",
+     "def": "The round rock in the sky that shines at night.",
+     "zh": "月亮"
     },
-    "temple": {
-     "say": "TEM-pul",
-     "def": "A special building where people pray.",
-     "zh": "寺廟"
-    },
-    "Kyoto": {
-     "say": "kee-OH-toh",
-     "def": "An old city in Japan.",
-     "zh": "京都"
+    "plan": {
+     "say": "PLAN",
+     "def": "An idea about what you will do.",
+     "zh": "計劃"
     }
    },
-   "fun_fact": "More than 45,000 people voted for the word 'storm' in Japan!",
-   "image": "assets/2026-12-15/5-japan-picks-a-word-of-the-year.jpg"
+   "fun_fact": "The plan could cost 10 billion euros — that is 10,000,000,000! Europe will say yes or no in two years.",
+   "image": "assets/2026-12-16/5-europe-wants-its-own-astronauts.jpg"
   },
   {
-   "headline": "Old Bread Found in the Amazon!",
-   "emoji": "🍞",
-   "place": "Brazil",
-   "flag": "🇧🇷",
-   "article_url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/wMjf1YVTQ3Kk37wRWXt6mdxXf14=/1026x684/filters:focal(1408x939:1409x940)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d1/70/d1705f2c-0e8a-4a43-be5e-51a83c4e5046/abc_ramal_manacapuru_2.jpg",
-   "image_query": "ancient bread Amazon archaeology",
+   "headline": "New Signs for Robot Words!",
+   "emoji": "🤟",
+   "place": "UK",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+   "image_query": "sign language hands",
    "body": [
-    "People found very old bread in the Amazon.",
-    "The bread is 750 years old!",
-    "Long ago, people made it from plants.",
-    "They used corn and palm fruit.",
-    "The bread stayed soft in the ground.",
-    "Scientists say it is real bread!"
+    "Deaf people in the UK got a big present!",
+    "They made 100 new signs for robot words.",
+    "One sign means machine learning.",
+    "Another means deepfake.",
+    "Before, they spelled every word by hand.",
+    "Now they can talk about robots fast.",
+    "Sign language is getting bigger!"
    ],
    "glossary": {
-    "Amazon": {
-     "say": "AM-uh-zon",
-     "def": "A giant rainforest in South America.",
-     "zh": "亞馬遜"
+    "Deaf": {
+     "say": "DEF",
+     "def": "Not able to hear.",
+     "zh": "聽障／聾"
     },
-    "bread": {
-     "say": "BRED",
-     "def": "A food made from flour, water and heat.",
-     "zh": "麵包"
+    "signs": {
+     "say": "SYNZ",
+     "def": "Hand shapes that make words, like talking with your hands.",
+     "zh": "手語動作"
     },
-    "plants": {
-     "say": "PLANTS",
-     "def": "Living things like flowers, trees and corn.",
-     "zh": "植物"
+    "machine learning": {
+     "say": "muh-SHEEN LURN-ing",
+     "def": "When computers learn new things, like a robot brain.",
+     "zh": "機械學習（人工智能）"
     },
-    "corn": {
-     "say": "KORN",
-     "def": "A yellow food plant with many kernels.",
-     "zh": "粟米"
+    "deepfake": {
+     "say": "DEEP-fayk",
+     "def": "A fake video made by a computer.",
+     "zh": "深偽技術（電腦做嘅假片）"
     },
-    "ground": {
-     "say": "GROWND",
-     "def": "The dirt under your feet.",
-     "zh": "地面"
-    },
-    "Scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study and test how things work.",
-     "zh": "科學家"
+    "language": {
+     "say": "LANG-gwij",
+     "def": "Words people use to talk, like English or Cantonese.",
+     "zh": "語言"
     }
    },
-   "fun_fact": "One loaf is 750 years old, and it still smells like Brazil nuts!",
-   "image": "assets/2026-12-15/6-old-bread-found-in-the-amazon.jpg"
+   "fun_fact": "Deaf teachers and computer experts made the signs together, and there is a video showing every new sign!",
+   "image": "assets/2026-12-16/6-new-signs-for-robot-words.jpg"
   }
  ]
 }

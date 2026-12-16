@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-16</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Wednesday, 16 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Panda Twins Go Home to China!. Two panda twins are going home! Rui Bao and Hui Bao were born in South Korea. Fans said goodbye at a big party. Now China will take care of them. The twins are cute, black and white, and very famous!" data-audio="assets/2026-12-16/audio/s1-82f81e73.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-16/1-panda-twins-go-home-to-china.jpg" alt="Panda Twins Go Home to China!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇰🇷</span><span>South Korea</span></div>
+      </div>
+      <div class="body">
+        <h2>🐼 Panda Twins Go Home to China!</h2>
+        <p class="txt">Two panda <span class="word" data-w="twins">twins</span> are going home!</p><p class="txt"><span class="word" data-w="Rui Bao">Rui Bao</span> and <span class="word" data-w="Hui Bao">Hui Bao</span> were born in <span class="word" data-w="South Korea">South Korea</span>.</p><p class="txt"><span class="word" data-w="fans">Fans</span> said goodbye at a big party.</p><p class="txt">Now China will take care of them.</p><p class="txt">The twins are cute, black and white, and very famous!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The goodbye party was at Everland Resort in South Korea, where the twins were born.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1881666-20261215.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Bugs Sang Songs Long Ago!. Long, long ago, bugs sang in the Jurassic forest! Scientists found old fossils of insect wings. The wings were like tiny violins. They made music to call their friends. Now scientists can hear what the bugs said 165 million years ago." data-audio="assets/2026-12-16/audio/s2-03aeba0d.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-16/2-bugs-sang-songs-long-ago.jpg" alt="Bugs Sang Songs Long Ago!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🦕</span><span>Jurassic Earth</span></div>
+      </div>
+      <div class="body">
+        <h2>🦗 Bugs Sang Songs Long Ago!</h2>
+        <p class="txt">Long, long ago, bugs sang in the <span class="word" data-w="Jurassic">Jurassic</span> forest!</p><p class="txt">Scientists found old <span class="word" data-w="fossils">fossils</span> of <span class="word" data-w="insect">insect</span> wings.</p><p class="txt">The wings were like tiny <span class="word" data-w="violins">violins</span>.</p><p class="txt">They made music to call their friends.</p><p class="txt">Now scientists can hear what the bugs said 165 <span class="word" data-w="million">million</span> years ago.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The bugs&#x27; wings had tiny teeth that made sounds, just like a tiny violin playing music!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="A Cougar Cub Is Back in Michigan!. A cougar cub was found in Michigan! Cougars left this state a long time ago. Now a baby cougar is back. It walked with its mom in the forest. A camera in the wild took the photo. This is very good news for cougars!" data-audio="assets/2026-12-16/audio/s3-0a8643f2.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-16/3-a-cougar-cub-is-back-in-michigan.jpg" alt="A Cougar Cub Is Back in Michigan!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐆 A Cougar Cub Is Back in Michigan!</h2>
+        <p class="txt">A <span class="word" data-w="cougar">cougar</span> <span class="word" data-w="cub">cub</span> was found in <span class="word" data-w="Michigan">Michigan</span>!</p><p class="txt">Cougars left this state a long time ago.</p><p class="txt">Now a baby cougar is back.</p><p class="txt">It walked with its mom in the forest.</p><p class="txt">A <span class="word" data-w="camera">camera</span> in the <span class="word" data-w="wild">wild</span> took the photo.</p><p class="txt">This is very good news for cougars!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The cub was about three months old, and cougar babies stay with their mom for about two years.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Crocodile as Big as a Cat!. Long ago, a tiny crocodile ran on land! It was only as big as a house cat. It lived in Idaho, in America. Scientists found its fossil. They named it Florencechampsa. Now we know crocodiles did not always live in water." data-audio="assets/2026-12-16/audio/s4-2f1057b2.mp3">
+      <div class="photo">
+        <img src="../assets/placeholder.svg" alt="A Crocodile as Big as a Cat!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐊 A Crocodile as Big as a Cat!</h2>
+        <p class="txt">Long ago, a tiny <span class="word" data-w="crocodile">crocodile</span> ran on land!</p><p class="txt">It was only as big as a house cat.</p><p class="txt">It lived in <span class="word" data-w="Idaho">Idaho</span>, in <span class="word" data-w="America">America</span>.</p><p class="txt">Scientists found its <span class="word" data-w="fossil">fossil</span>.</p><p class="txt">They named it <span class="word" data-w="Florencechampsa">Florencechampsa</span>.</p><p class="txt">Now we know crocodiles did not always live in water.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Scientists named it after the band Florence and the Machine — the name sounds like the band&#x27;s name!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Europe Wants Its Own Astronauts!. Europe has a big new plan! It wants to send its own astronauts to space. Soon European rockets can fly people to the Moon. The plan will cost a lot of money. But it will take a few years to build. Space dreams are coming true!" data-audio="assets/2026-12-16/audio/s5-cdc6e7c6.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-16/5-europe-wants-its-own-astronauts.jpg" alt="Europe Wants Its Own Astronauts!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇪🇺</span><span>Europe</span></div>
+      </div>
+      <div class="body">
+        <h2>🛰️ Europe Wants Its Own Astronauts!</h2>
+        <p class="txt"><span class="word" data-w="Europe">Europe</span> has a big new <span class="word" data-w="plan">plan</span>!</p><p class="txt">It wants to send its own <span class="word" data-w="astronauts">astronauts</span> to space.</p><p class="txt">Soon European <span class="word" data-w="rockets">rockets</span> can fly people to the <span class="word" data-w="Moon">Moon</span>.</p><p class="txt">The plan will cost a lot of money.</p><p class="txt">But it will take a few years to build.</p><p class="txt">Space dreams are coming true!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The plan could cost 10 billion euros — that is 10,000,000,000! Europe will say yes or no in two years.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="New Signs for Robot Words!. Deaf people in the UK got a big present! They made 100 new signs for robot words. One sign means machine learning. Another means deepfake. Before, they spelled every word by hand. Now they can talk about robots fast. Sign language is getting bigger!" data-audio="assets/2026-12-16/audio/s6-4573a53f.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-16/6-new-signs-for-robot-words.jpg" alt="New Signs for Robot Words!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇬🇧</span><span>UK</span></div>
+      </div>
+      <div class="body">
+        <h2>🤟 New Signs for Robot Words!</h2>
+        <p class="txt"><span class="word" data-w="Deaf">Deaf</span> people in the UK got a big present!</p><p class="txt">They made 100 new <span class="word" data-w="signs">signs</span> for robot words.</p><p class="txt">One sign means <span class="word" data-w="machine learning">machine learning</span>.</p><p class="txt">Another means <span class="word" data-w="deepfake">deepfake</span>.</p><p class="txt">Before, they spelled every word by hand.</p><p class="txt">Now they can talk about robots fast.</p><p class="txt">Sign <span class="word" data-w="language">language</span> is getting bigger!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Deaf teachers and computer experts made the signs together, and there is a video showing every new sign!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/c6kg7leedxvlo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, Science News Explores, Smithsonian, The Guardian, BBC<br>
+    Made for a six-year-old reader · Wednesday, 16 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"rui bao": {"say": "RWAY BOW", "def": "One of the two baby pandas in this story.", "zh": "睿寶（熊貓名）", "audio": "assets/2026-12-16/audio/w-rui-bao-35e65187.mp3"}, "hui bao": {"say": "HWAY BOW", "def": "The other baby panda, Rui Bao's twin.", "zh": "輝寶（熊貓名）", "audio": "assets/2026-12-16/audio/w-hui-bao-73aa9b55.mp3"}, "south korea": {"say": "south kuh-REE-uh", "def": "A country in Asia, next to China.", "zh": "韓國", "audio": "assets/2026-12-16/audio/w-south-korea-770e9a51.mp3"}, "twins": {"say": "TWINZ", "def": "Two babies born together from the same mom.", "zh": "雙胞胎", "audio": "assets/2026-12-16/audio/w-twins-236fe720.mp3"}, "fans": {"say": "FANZ", "def": "People who love the pandas very much.", "zh": "粉絲", "audio": "assets/2026-12-16/audio/w-fans-3ff8b1af.mp3"}, "jurassic": {"say": "juh-RASS-ik", "def": "The time of the dinosaurs, very long ago.", "zh": "侏羅紀（恐龍時代）", "audio": "assets/2026-12-16/audio/w-jurassic-9b9246d8.mp3"}, "fossils": {"say": "FOSS-ulz", "def": "Old shapes of animals, saved in rock for millions of years.", "zh": "化石", "audio": "assets/2026-12-16/audio/w-fossils-19cd642a.mp3"}, "insect": {"say": "IN-sekt", "def": "A small animal with six legs, like a bug.", "zh": "昆蟲", "audio": "assets/2026-12-16/audio/w-insect-4dc15613.mp3"}, "violins": {"say": "vy-uh-LINZ", "def": "Musical instruments you play with a bow.", "zh": "小提琴", "audio": "assets/2026-12-16/audio/w-violins-1d385367.mp3"}, "million": {"say": "MIL-yun", "def": "A very big number: one thousand thousands.", "zh": "百萬", "audio": "assets/2026-12-16/audio/w-million-1aecca01.mp3"}, "cougar": {"say": "KOO-ger", "def": "A big wild cat, also called a mountain lion.", "zh": "美洲獅", "audio": "assets/2026-12-16/audio/w-cougar-f6a7048e.mp3"}, "cub": {"say": "KUB", "def": "A baby animal like a lion or a cougar.", "zh": "幼獸", "audio": "assets/2026-12-16/audio/w-cub-f54f273a.mp3"}, "michigan": {"say": "MISH-i-gun", "def": "A state in the USA, near the Great Lakes.", "zh": "密歇根（美國州名）", "audio": "assets/2026-12-16/audio/w-michigan-471a7893.mp3"}, "camera": {"say": "KAM-er-uh", "def": "A machine that takes pictures.", "zh": "相機", "audio": "assets/2026-12-16/audio/w-camera-7ca9f033.mp3"}, "wild": {"say": "WYLD", "def": "Living free in nature, not in a zoo.", "zh": "野外", "audio": "assets/2026-12-16/audio/w-wild-c837c8c4.mp3"}, "crocodile": {"say": "KROK-uh-dyle", "def": "A big reptile with a long mouth and lots of teeth.", "zh": "鱷魚", "audio": "assets/2026-12-16/audio/w-crocodile-b6d9c696.mp3"}, "fossil": {"say": "FOSS-ul", "def": "An old shape of an animal, saved in rock.", "zh": "化石", "audio": "assets/2026-12-16/audio/w-fossil-8a60901f.mp3"}, "idaho": {"say": "EYE-duh-hoh", "def": "A state in the USA.", "zh": "愛達荷（美國州名）", "audio": "assets/2026-12-16/audio/w-idaho-6934ff12.mp3"}, "america": {"say": "uh-MAIR-ih-kuh", "def": "A big country, also called the USA.", "zh": "美國", "audio": "assets/2026-12-16/audio/w-america-14990503.mp3"}, "florencechampsa": {"say": "FLOR-ens-CHAMP-suh", "def": "The special name scientists gave this tiny crocodile.", "zh": "佛羅倫斯鱷（科學家改嘅名）", "audio": "assets/2026-12-16/audio/w-florencechampsa-f1d79228.mp3"}, "europe": {"say": "YOOR-up", "def": "A big group of countries far away, across the sea.", "zh": "歐洲", "audio": "assets/2026-12-16/audio/w-europe-de6a9c39.mp3"}, "astronauts": {"say": "AS-truh-nawts", "def": "People who travel into space.", "zh": "太空人", "audio": "assets/2026-12-16/audio/w-astronauts-7a1daf2e.mp3"}, "rockets": {"say": "ROK-its", "def": "Big machines that fly into space.", "zh": "火箭", "audio": "assets/2026-12-16/audio/w-rockets-a678fef8.mp3"}, "moon": {"say": "MOON", "def": "The round rock in the sky that shines at night.", "zh": "月亮", "audio": "assets/2026-12-16/audio/w-moon-e3beb192.mp3"}, "plan": {"say": "PLAN", "def": "An idea about what you will do.", "zh": "計劃", "audio": "assets/2026-12-16/audio/w-plan-a7511f9d.mp3"}, "deaf": {"say": "DEF", "def": "Not able to hear.", "zh": "聽障／聾", "audio": "assets/2026-12-16/audio/w-deaf-1d636174.mp3"}, "signs": {"say": "SYNZ", "def": "Hand shapes that make words, like talking with your hands.", "zh": "手語動作", "audio": "assets/2026-12-16/audio/w-signs-b999c317.mp3"}, "machine learning": {"say": "muh-SHEEN LURN-ing", "def": "When computers learn new things, like a robot brain.", "zh": "機械學習（人工智能）", "audio": "assets/2026-12-16/audio/w-machine-learning-587c6240.mp3"}, "deepfake": {"say": "DEEP-fayk", "def": "A fake video made by a computer.", "zh": "深偽技術（電腦做嘅假片）", "audio": "assets/2026-12-16/audio/w-deepfake-a52289ad.mp3"}, "language": {"say": "LANG-gwij", "def": "Words people use to talk, like English or Cantonese.", "zh": "語言", "audio": "assets/2026-12-16/audio/w-language-32fa8545.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
