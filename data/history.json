@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-18",
+  "h1": "News for Me!",
+  "sub": "Six true stories from America, Brazil, the UK, and space",
+  "headlines": [
+   "A Tiny New Animal in America!",
+   "Big Cats Get a Big New Home!",
+   "Wales Says No to Plastic Wipes!",
+   "Two Little Spaceships Say Bye to Earth!",
+   "A Far Planet May Glow in the Dark!",
+   "The Gruffalo Lady Gets a Big Honour!"
+  ],
+  "emoji": [
+   "🐭",
+   "🐆",
+   "🧻",
+   "🛰️",
+   "🪐",
+   "📖"
+  ]
+ },
+ {
   "date": "2026-12-17",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🐆",
    "🚀",
    "♻️"
-  ]
- },
- {
-  "date": "2026-12-04",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Big Plane Flies to the Ice City!",
-   "Snow Leopard Count Rises!",
-   "Wood Is Going to Space!",
-   "New Star Map of the Sky!",
-   "Monkeys Care About Friends!",
-   "Cheese Is a Special Treasure!"
-  ],
-  "emoji": [
-   "✈️",
-   "🐆",
-   "🪵",
-   "🌌",
-   "🐵",
-   "🧀"
   ]
  }
 ]

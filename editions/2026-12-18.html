@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-18</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from America, Brazil, the UK, and space</div>
+    <div class="datepill">Friday, 18 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="A Tiny New Animal in America!. Scientists found a brand-new tiny animal in America. It is a shrew, a bit like a mouse. It is about 3 inches long, as long as your thumb. It weighs less than a coin! Its name, miipuvuchi, means &#x27;tiny&#x27; in the Ute language. It is the first new land mammal in the USA for 88 years." data-audio="assets/2026-12-18/audio/s1-e87f2663.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/1-a-tiny-new-animal-in-america.jpg" alt="A Tiny New Animal in America!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇺🇸</span><span>USA, Colorado</span></div>
+      </div>
+      <div class="body">
+        <h2>🐭 A Tiny New Animal in America!</h2>
+        <p class="txt">Scientists found a brand-new tiny animal in America.</p><p class="txt">It is a <span class="word" data-w="shrew">shrew</span>, a bit like a mouse.</p><p class="txt">It is about 3 inches long, as long as your thumb.</p><p class="txt">It weighs less than a coin!</p><p class="txt">Its name, <span class="word" data-w="miipuvuchi">miipuvuchi</span>, means &quot;tiny&quot; in the <span class="word" data-w="Ute">Ute</span> language.</p><p class="txt">It is the first new land <span class="word" data-w="mammal">mammal</span> in the USA for 88 years.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The miipuvuchi is now the smallest mammal in all of North America!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Big Cats Get a Big New Home!. Brazil made a big new home for jaguars. The new refuge is 110,000 acres big. That is about as big as a city! It joins other wild land into one giant corridor. The corridor is bigger than Belgium. Over 1,000 jaguars can now roam free." data-audio="assets/2026-12-18/audio/s2-17e1c38b.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/2-big-cats-get-a-big-new-home.jpg" alt="Big Cats Get a Big New Home!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇧🇷</span><span>Brazil</span></div>
+      </div>
+      <div class="body">
+        <h2>🐆 Big Cats Get a Big New Home!</h2>
+        <p class="txt"><span class="word" data-w="Brazil">Brazil</span> made a big new home for jaguars.</p><p class="txt">The new <span class="word" data-w="refuge">refuge</span> is 110,000 acres big.</p><p class="txt">That is about as big as a city!</p><p class="txt">It joins other wild land into one giant <span class="word" data-w="corridor">corridor</span>.</p><p class="txt">The corridor is bigger than <span class="word" data-w="Belgium">Belgium</span>.</p><p class="txt">Over 1,000 jaguars can now roam free.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Protecting jaguars also protects thousands of other animals that share their home!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Wales Says No to Plastic Wipes!. Wales is the first place in the UK to ban plastic wet wipes. Some wet wipes have tiny plastic bits inside. The plastic does not go away for many years. It blocks pipes and can hurt the sea. Now shops in Wales cannot sell plastic wipes. Clean nature makes everyone happy!" data-audio="assets/2026-12-18/audio/s3-090e245a.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/3-wales-says-no-to-plastic-wipes.jpg" alt="Wales Says No to Plastic Wipes!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁷󠁬󠁳󠁿</span><span>Wales</span></div>
+      </div>
+      <div class="body">
+        <h2>🧻 Wales Says No to Plastic Wipes!</h2>
+        <p class="txt"><span class="word" data-w="Wales">Wales</span> is the first place in the UK to <span class="word" data-w="ban">ban</span> <span class="word" data-w="plastic">plastic</span> wet <span class="word" data-w="wipes">wipes</span>.</p><p class="txt">Some wet wipes have tiny plastic bits inside.</p><p class="txt">The plastic does not go away for many years.</p><p class="txt">It <span class="word" data-w="blocks">blocks</span> pipes and can hurt the sea.</p><p class="txt">Now shops in Wales cannot sell plastic wipes.</p><p class="txt">Clean nature makes everyone happy!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Wet wipes cause about 9 out of 10 blocked pipes in Wales!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/cw1mddpmd47po" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Two Little Spaceships Say Bye to Earth!. NASA sent two little spaceships to Mars. Their names are Blue and Gold. Each one is about as big as a fridge! They swung around Earth to get a speed boost. Then they took a farewell photo of Earth. In the photo, Earth glows like gold!" data-audio="assets/2026-12-18/audio/s4-a28ccffa.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/4-two-little-spaceships-say-bye-to-earth.jpg" alt="Two Little Spaceships Say Bye to Earth!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🛰️ Two Little Spaceships Say Bye to Earth!</h2>
+        <p class="txt"><span class="word" data-w="NASA">NASA</span> sent two little spaceships to <span class="word" data-w="Mars">Mars</span>.</p><p class="txt">Their names are <span class="word" data-w="Blue">Blue</span> and <span class="word" data-w="Gold">Gold</span>.</p><p class="txt">Each one is about as big as a fridge!</p><p class="txt">They swung around Earth to get a speed boost.</p><p class="txt">Then they took a farewell photo of Earth.</p><p class="txt">In the photo, Earth glows like gold!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The camera sees heat, so in the photo Earth looks gold and the clouds look purple!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Far Planet May Glow in the Dark!. A big planet far, far away may glow like the northern lights! The planet is called Beta Pictoris b. It is 63 light-years from Earth. A light-year is how far light travels in one year. Scientists heard radio waves from the planet. Those waves look like the lights of an aurora!" data-audio="assets/2026-12-18/audio/s5-e0f80b42.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/5-a-far-planet-may-glow-in-the-dark.jpg" alt="A Far Planet May Glow in the Dark!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🪐</span><span>Deep space</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 A Far Planet May Glow in the Dark!</h2>
+        <p class="txt">A big planet far, far away may glow like the <span class="word" data-w="northern lights">northern lights</span>!</p><p class="txt">The planet is called <span class="word" data-w="Beta Pictoris b">Beta Pictoris b</span>.</p><p class="txt">It is 63 light-years from Earth.</p><p class="txt">A <span class="word" data-w="light-year">light-year</span> is how far light travels in one year.</p><p class="txt"><span class="word" data-w="scientists">Scientists</span> heard <span class="word" data-w="radio waves">radio waves</span> from the planet.</p><p class="txt">Those waves look like the lights of an <span class="word" data-w="aurora">aurora</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The planet&#x27;s magnetic field is more than 2,000 times stronger than Earth&#x27;s!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="The Gruffalo Lady Gets a Big Honour!. The lady who wrote The Gruffalo got a big honour! Her name is Julia Donaldson. She wrote more than 200 books for children. The King gave her a damehood at his castle. A damehood is like a huge thank-you! Boys and girls all over the world love her books." data-audio="assets/2026-12-18/audio/s6-b5e5803c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-18/6-the-gruffalo-lady-gets-a-big-honour.jpg" alt="The Gruffalo Lady Gets a Big Honour!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇬🇧</span><span>England</span></div>
+      </div>
+      <div class="body">
+        <h2>📖 The Gruffalo Lady Gets a Big Honour!</h2>
+        <p class="txt">The lady who wrote The <span class="word" data-w="Gruffalo">Gruffalo</span> got a big <span class="word" data-w="honour">honour</span>!</p><p class="txt">Her name is <span class="word" data-w="Julia Donaldson">Julia Donaldson</span>.</p><p class="txt">She wrote more than 200 books for children.</p><p class="txt">The <span class="word" data-w="King">King</span> gave her a <span class="word" data-w="damehood">damehood</span> at his <span class="word" data-w="castle">castle</span>.</p><p class="txt">A damehood is like a huge thank-you!</p><p class="txt">Boys and girls all over the world love her books.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> King Charles told Julia he wants to write a children&#x27;s book too — but he is too busy!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cm7922q9ddd7o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from NASA, BBC, Smithsonian, Good News Network, Science News Explores<br>
+    Made for a six-year-old reader · Friday, 18 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"shrew": {"say": "shroo", "def": "A tiny furry animal with a long nose that eats bugs.", "zh": "鼩鼱（細隻食蟲小動物）", "audio": "assets/2026-12-18/audio/w-shrew-414bae58.mp3"}, "miipuvuchi": {"say": "mee-poo-VOO-chee", "def": "The Ute word for tiny. It is the new shrew's name.", "zh": "名字（猶特語解作「細小」）", "audio": "assets/2026-12-18/audio/w-miipuvuchi-8a534f91.mp3"}, "ute": {"say": "YOOT", "def": "The Native American people who first lived in Colorado.", "zh": "猶特族（科羅拉多原住民）", "audio": "assets/2026-12-18/audio/w-ute-94487017.mp3"}, "mammal": {"say": "MAM-ul", "def": "An animal with fur or hair that feeds milk to its babies.", "zh": "哺乳動物", "audio": "assets/2026-12-18/audio/w-mammal-aa837b02.mp3"}, "scientist": {"say": "SYE-un-tist", "def": "A person who studies nature and finds new things.", "zh": "科學家", "audio": "assets/2026-12-18/audio/w-scientist-c8c8f972.mp3"}, "brazil": {"say": "bruh-ZIL", "def": "A big country in South America with lots of rainforest.", "zh": "巴西", "audio": "assets/2026-12-18/audio/w-brazil-444f2f24.mp3"}, "jaguar": {"say": "JAG-war", "def": "A big wild cat with spots, like a leopard.", "zh": "美洲虎", "audio": "assets/2026-12-18/audio/w-jaguar-2eb6c5ed.mp3"}, "refuge": {"say": "REF-yooj", "def": "A safe home where animals are protected.", "zh": "保育區（動物受保護的安全家園）", "audio": "assets/2026-12-18/audio/w-refuge-0a56ea94.mp3"}, "corridor": {"say": "KAIR-ih-dor", "def": "A long strip of land that connects places.", "zh": "走廊（連接兩片土地的地帶）", "audio": "assets/2026-12-18/audio/w-corridor-54224e62.mp3"}, "belgium": {"say": "BEL-jum", "def": "A small country in Europe.", "zh": "比利時", "audio": "assets/2026-12-18/audio/w-belgium-b33b8916.mp3"}, "wales": {"say": "waylz", "def": "A country in the United Kingdom.", "zh": "威爾斯", "audio": "assets/2026-12-18/audio/w-wales-0fb4c8f6.mp3"}, "ban": {"say": "ban", "def": "To say no and stop something.", "zh": "禁止", "audio": "assets/2026-12-18/audio/w-ban-c1eaf56d.mp3"}, "plastic": {"say": "PLAS-tik", "def": "A strong factory material that does not rot easily.", "zh": "塑膠", "audio": "assets/2026-12-18/audio/w-plastic-17169f29.mp3"}, "wipes": {"say": "wypes", "def": "Soft wet cloths people use to clean.", "zh": "濕紙巾", "audio": "assets/2026-12-18/audio/w-wipes-c47ae54b.mp3"}, "blocks": {"say": "bloks", "def": "Stops things from moving.", "zh": "堵塞", "audio": "assets/2026-12-18/audio/w-blocks-edbe8eb8.mp3"}, "nasa": {"say": "NAH-suh", "def": "The space group in America that sends machines to space.", "zh": "美國太空總署", "audio": "assets/2026-12-18/audio/w-nasa-b48f6728.mp3"}, "mars": {"say": "marz", "def": "The red planet, Earth's neighbour in space.", "zh": "火星", "audio": "assets/2026-12-18/audio/w-mars-9031a6d0.mp3"}, "spaceship": {"say": "SPAYS-ship", "def": "A machine that flies in space.", "zh": "太空船", "audio": "assets/2026-12-18/audio/w-spaceship-a0f74f6b.mp3"}, "blue": {"say": "bloo", "def": "One spaceship's name. Blue is also the color of the sky.", "zh": "藍色（其中一艘太空船的名字）", "audio": "assets/2026-12-18/audio/w-blue-7e4e029e.mp3"}, "gold": {"say": "gohld", "def": "One spaceship's name. Gold is also a shiny yellow metal.", "zh": "金色（另一艘太空船的名字）", "audio": "assets/2026-12-18/audio/w-gold-2c0596b7.mp3"}, "beta pictoris b": {"say": "BAY-tuh pik-TOR-is bee", "def": "The name of a giant planet far away.", "zh": "繪架座βb（一顆遙遠巨行星的名字）", "audio": "assets/2026-12-18/audio/w-beta-pictoris-b-a9bc7932.mp3"}, "light-year": {"say": "LYTE yeer", "def": "The distance light travels in one whole year.", "zh": "光年（光走一年的距離）", "audio": "assets/2026-12-18/audio/w-light-year-644babd0.mp3"}, "northern lights": {"say": "NOR-thurn lyghts", "def": "Colourful lights that dance in the night sky.", "zh": "北極光", "audio": "assets/2026-12-18/audio/w-northern-lights-0a2a9e7f.mp3"}, "aurora": {"say": "aw-ROAR-uh", "def": "Another name for the northern lights.", "zh": "極光", "audio": "assets/2026-12-18/audio/w-aurora-6de43e92.mp3"}, "radio waves": {"say": "RAY-dee-oh wayvz", "def": "Invisible signals that travel through space.", "zh": "無線電波", "audio": "assets/2026-12-18/audio/w-radio-waves-5dc31851.mp3"}, "scientists": {"say": "SYE-un-tists", "def": "People who study nature and space.", "zh": "科學家", "audio": "assets/2026-12-18/audio/w-scientists-e02a9788.mp3"}, "gruffalo": {"say": "GRUF-uh-lo", "def": "A funny monster in a famous children's book.", "zh": "古飛樂（著名童書裏的搞笑怪獸）", "audio": "assets/2026-12-18/audio/w-gruffalo-a72d0b73.mp3"}, "julia donaldson": {"say": "JOO-lee-uh DON-ul-sun", "def": "The lady who writes funny story books.", "zh": "茱莉亞·當奴遜（兒童故事作家）", "audio": "assets/2026-12-18/audio/w-julia-donaldson-d75be178.mp3"}, "damehood": {"say": "DAYM-hood", "def": "A very big prize the King gives to amazing people.", "zh": "女爵士勳銜（國王頒授的大榮譽）", "audio": "assets/2026-12-18/audio/w-damehood-bbffba00.mp3"}, "honour": {"say": "ON-ur", "def": "A special prize that says thank you for good work.", "zh": "榮譽", "audio": "assets/2026-12-18/audio/w-honour-e0e66606.mp3"}, "king": {"say": "king", "def": "The man who leads the United Kingdom.", "zh": "國王（英國的君主）", "audio": "assets/2026-12-18/audio/w-king-6a169814.mp3"}, "castle": {"say": "KAS-ul", "def": "A huge old stone home of kings and queens.", "zh": "城堡", "audio": "assets/2026-12-18/audio/w-castle-8c325bc1.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

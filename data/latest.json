@@ -1,277 +1,293 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, NASA, Good News Network, Smithsonian, WHO",
+ "sub": "Six true stories from America, Brazil, the UK, and space",
+ "credits": "NASA, BBC, Smithsonian, Good News Network, Science News Explores",
  "stories": [
   {
-   "headline": "A Tiny Train High Above Hong Kong!",
-   "emoji": "🚝",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1881780-20261216.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1881780_1_L_20261216191941.jpg",
-   "image_query": "Hong Kong elevated train skyline",
+   "headline": "A Tiny New Animal in America!",
+   "emoji": "🐭",
+   "place": "USA, Colorado",
+   "flag": "🇺🇸",
+   "article_url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/KEnhMcT2fdk8m5AUmEz0g486_EE=/1026x684/filters:focal(750x429:751x430)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/e0/d8e0659c-7218-44f2-9f66-33431a12dee1/shrew.png",
+   "image_query": "shrew tiny mammal",
    "body": [
-    "Hong Kong is getting a new little transit train!",
-    "It is called the Kai Tak system.",
-    "It will ride on an elevated track, high above the streets.",
-    "One stop is at the big cruise ships.",
-    "A short ride will cost about HK$6.",
-    "The train will open in 2031."
+    "Scientists found a brand-new tiny animal in America.",
+    "It is a shrew, a bit like a mouse.",
+    "It is about 3 inches long, as long as your thumb.",
+    "It weighs less than a coin!",
+    "Its name, miipuvuchi, means \"tiny\" in the Ute language.",
+    "It is the first new land mammal in the USA for 88 years."
    ],
    "glossary": {
-    "Kai Tak": {
-     "say": "KYE-tak",
-     "def": "A part of Hong Kong where the new train will be.",
-     "zh": "啟德（香港一個地區）"
+    "shrew": {
+     "say": "shroo",
+     "def": "A tiny furry animal with a long nose that eats bugs.",
+     "zh": "鼩鼱（細隻食蟲小動物）"
     },
-    "transit": {
-     "say": "TRAN-zit",
-     "def": "A group of buses or trains that carry people around.",
-     "zh": "公共交通系統"
+    "miipuvuchi": {
+     "say": "mee-poo-VOO-chee",
+     "def": "The Ute word for tiny. It is the new shrew's name.",
+     "zh": "名字（猶特語解作「細小」）"
     },
-    "elevated": {
-     "say": "EL-uh-vay-tid",
-     "def": "Raised up high, above the ground.",
-     "zh": "高架的"
+    "Ute": {
+     "say": "YOOT",
+     "def": "The Native American people who first lived in Colorado.",
+     "zh": "猶特族（科羅拉多原住民）"
     },
-    "cruise": {
-     "say": "KROOZ",
-     "def": "A fun trip on a very big boat.",
-     "zh": "海上巡遊"
-    }
-   },
-   "fun_fact": "A ride from the cruise terminal to the MTR station will cost about HK$6 — like a small snack!",
-   "image": "assets/2026-12-17/1-a-tiny-train-high-above-hong-kong.jpg"
-  },
-  {
-   "headline": "A Brave Old Satellite Says Goodbye!",
-   "emoji": "🛰️",
-   "place": "Space",
-   "flag": "🪐",
-   "article_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "image_url": "https://images-assets.nasa.gov/image/PIA03497/PIA03497~medium.jpg",
-   "image_query": "NASA Terra satellite Earth",
-   "body": [
-    "A brave old satellite said goodbye this week.",
-    "Its name is Terra, from NASA.",
-    "Terra watched Earth for nearly 27 years.",
-    "That is longer than you have been alive!",
-    "It took one last photo of the Mississippi river delta.",
-    "Then it rested for good."
-   ],
-   "glossary": {
-    "Terra": {
-     "say": "TAIR-uh",
-     "def": "The name of the satellite. It means Earth.",
-     "zh": "泰拉（衛星名字，拉丁文解「地球」）"
-    },
-    "NASA": {
-     "say": "NAH-suh",
-     "def": "The space group in America that sends rockets and satellites.",
-     "zh": "美國太空總署"
-    },
-    "satellite": {
-     "say": "SAT-uh-lyte",
-     "def": "A machine that circles Earth in space and takes pictures.",
-     "zh": "人造衛星"
-    },
-    "Mississippi": {
-     "say": "miss-ih-SIP-ee",
-     "def": "A super long river in America.",
-     "zh": "密西西比河"
-    },
-    "delta": {
-     "say": "DEL-tuh",
-     "def": "Land where a river spreads out to meet the sea.",
-     "zh": "三角洲（河流入海處的泥沙地）"
-    }
-   },
-   "fun_fact": "Terra launched in the year 2000 and took pictures of Earth every day for almost 27 years.",
-   "image": "assets/2026-12-17/2-a-brave-old-satellite-says-goodbye.jpg"
-  },
-  {
-   "headline": "A Big Farm Becomes a Wild Home!",
-   "emoji": "🦘",
-   "place": "Australia",
-   "flag": "🇦🇺",
-   "article_url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
-   "image_query": "Australian outback wildlife sanctuary",
-   "body": [
-    "A big ranch in Australia will become a wildlife sanctuary!",
-    "A kind family gave $25 million to buy the land.",
-    "The land is as big as a small country.",
-    "Birds love to live there; all 228 kinds!",
-    "Soon, shy animals like the bilby can come back, too."
-   ],
-   "glossary": {
-    "Australia": {
-     "say": "oss-TRAY-lee-uh",
-     "def": "A big country far away, full of special animals.",
-     "zh": "澳洲"
-    },
-    "ranch": {
-     "say": "ranch",
-     "def": "A very big farm for cows in the countryside.",
-     "zh": "大牧場"
-    },
-    "sanctuary": {
-     "say": "SANK-choo-air-ee",
-     "def": "A safe place where wild animals are protected.",
-     "zh": "動物保護區"
-    },
-    "bilby": {
-     "say": "BIL-bee",
-     "def": "A small shy Australian animal with long ears.",
-     "zh": "兔耳袋狸（澳洲小動物）"
-    }
-   },
-   "fun_fact": "This is the biggest gift a UK family has ever given to help nature in Australia.",
-   "image": "assets/2026-12-17/3-a-big-farm-becomes-a-wild-home.jpg"
-  },
-  {
-   "headline": "Museums Save 90 Old Bones!",
-   "emoji": "🦕",
-   "place": "England",
-   "flag": "🇬🇧",
-   "article_url": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/rV_QWKHnE7e-ZvF7S3JtNZ9bK98=/1026x684/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif",
-   "image_query": "ichthyosaur fossil",
-   "body": [
-    "Five museums in England saved 90 old bones!",
-    "The bones are fossils from dinosaur times.",
-    "They are about 200 million years old.",
-    "One fossil shows a big sea reptile with a flying reptile in its tummy!",
-    "People think the famous girl Mary Anning found some of them long ago."
-   ],
-   "glossary": {
-    "England": {
-     "say": "ING-gland",
-     "def": "A country in the United Kingdom, across the sea from Hong Kong.",
-     "zh": "英格蘭"
-    },
-    "museum": {
-     "say": "mew-ZEE-um",
-     "def": "A building where old and special things are kept for people to see.",
-     "zh": "博物館"
-    },
-    "fossil": {
-     "say": "FAH-sul",
-     "def": "The stone shape of an animal or plant from long, long ago.",
-     "zh": "化石"
-    },
-    "dinosaur": {
-     "say": "DYE-nuh-sore",
-     "def": "A giant animal that lived millions of years ago.",
-     "zh": "恐龍"
-    },
-    "reptile": {
-     "say": "REP-tyle",
-     "def": "An animal with scales, like a lizard or a turtle.",
-     "zh": "爬行動物"
-    },
-    "Mary Anning": {
-     "say": "MARY AN-ing",
-     "def": "A girl who found many fossils by the sea 200 years ago.",
-     "zh": "瑪麗·安寧（古生物化石獵人）"
-    }
-   },
-   "fun_fact": "This is the only known fossil that shows a sea reptile with a flying reptile inside it.",
-   "image": "assets/2026-12-17/4-museums-save-90-old-bones.jpg"
-  },
-  {
-   "headline": "A Small Country Beats a Big Bug!",
-   "emoji": "🦟",
-   "place": "Bhutan",
-   "flag": "🇧🇹",
-   "article_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
-   "image_url": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/malaria/malaria_2026.tmb-1200v.jpeg?sfvrsn=5229174b_2",
-   "image_query": "Bhutan Himalaya mountains",
-   "body": [
-    "A small country beat a very bad bug!",
-    "The country is called Bhutan, in the mountains.",
-    "The bug is malaria, and mosquitoes carry it.",
-    "In 1994, almost 40,000 people were sick there.",
-    "Now Bhutan has zero malaria cases at all!",
-    "The WHO gave Bhutan a big certificate."
-   ],
-   "glossary": {
-    "Bhutan": {
-     "say": "boo-TAHN",
-     "def": "A small happy country high in the mountains.",
-     "zh": "不丹"
-    },
-    "malaria": {
-     "say": "muh-LAIR-ee-uh",
-     "def": "A very bad sickness that mosquitoes can carry.",
-     "zh": "瘧疾"
-    },
-    "mosquito": {
-     "say": "muh-SKEE-toe",
-     "def": "A tiny flying insect that bites people.",
-     "zh": "蚊"
-    },
-    "WHO": {
-     "say": "Double-U Aitch Oh",
-     "def": "The World Health Organization; the group that helps people stay healthy.",
-     "zh": "世界衛生組織"
-    },
-    "certificate": {
-     "say": "ser-TIF-ih-kit",
-     "def": "A special paper that says you did something great.",
-     "zh": "證書"
-    }
-   },
-   "fun_fact": "Bhutan went from almost 40,000 malaria cases in 1994 to zero today.",
-   "image": "assets/2026-12-17/5-a-small-country-beats-a-big-bug.jpg"
-  },
-  {
-   "headline": "A Jellyfish That Lives Forever!",
-   "emoji": "🌊",
-   "place": "The ocean",
-   "flag": "🌊",
-   "article_url": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/Q0DY7-UC-aoZZW1DcFKzTjrZk38=/1026x684/filters:focal(4334x2890:4335x2891)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/33/93/33936a1b-450d-4f08-a4d6-c01e9486af15/immortal-jelly.jpg",
-   "image_query": "immortal jellyfish ocean",
-   "body": [
-    "Have you heard of the jellyfish that can live forever?",
-    "Its long name is Turritopsis dohrnii.",
-    "It is smaller than your pinky fingernail!",
-    "When it is stressed, it can turn back into a baby jellyfish.",
-    "Then it grows up all over again!",
-    "Scientists call it the immortal jellyfish."
-   ],
-   "glossary": {
-    "jellyfish": {
-     "say": "JEL-ee-fish",
-     "def": "A soft sea animal that looks like a wobbly umbrella.",
-     "zh": "水母"
-    },
-    "Turritopsis dohrnii": {
-     "say": "tur-ih-TOP-sis DOR-nee-eye",
-     "def": "The scientific name of the immortal jellyfish.",
-     "zh": "燈塔水母（永生水母的學名）"
-    },
-    "stressed": {
-     "say": "strest",
-     "def": "Feeling scared or too worried.",
-     "zh": "受壓、感到害怕或緊張"
-    },
-    "immortal": {
-     "say": "im-MOR-tul",
-     "def": "Can live forever and never die of old age.",
-     "zh": "不朽、永生"
+    "mammal": {
+     "say": "MAM-ul",
+     "def": "An animal with fur or hair that feeds milk to its babies.",
+     "zh": "哺乳動物"
     },
     "scientist": {
      "say": "SYE-un-tist",
-     "def": "A person who studies how things work.",
+     "def": "A person who studies nature and finds new things.",
      "zh": "科學家"
     }
    },
-   "fun_fact": "Scientists studied these jellyfish in a lab for eight years to learn their secret.",
-   "image": "assets/2026-12-17/6-a-jellyfish-that-lives-forever.jpg"
+   "fun_fact": "The miipuvuchi is now the smallest mammal in all of North America!",
+   "image": "assets/2026-12-18/1-a-tiny-new-animal-in-america.jpg"
+  },
+  {
+   "headline": "Big Cats Get a Big New Home!",
+   "emoji": "🐆",
+   "place": "Brazil",
+   "flag": "🇧🇷",
+   "article_url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
+   "image_query": "jaguar pantanal wetland",
+   "body": [
+    "Brazil made a big new home for jaguars.",
+    "The new refuge is 110,000 acres big.",
+    "That is about as big as a city!",
+    "It joins other wild land into one giant corridor.",
+    "The corridor is bigger than Belgium.",
+    "Over 1,000 jaguars can now roam free."
+   ],
+   "glossary": {
+    "Brazil": {
+     "say": "bruh-ZIL",
+     "def": "A big country in South America with lots of rainforest.",
+     "zh": "巴西"
+    },
+    "jaguar": {
+     "say": "JAG-war",
+     "def": "A big wild cat with spots, like a leopard.",
+     "zh": "美洲虎"
+    },
+    "refuge": {
+     "say": "REF-yooj",
+     "def": "A safe home where animals are protected.",
+     "zh": "保育區（動物受保護的安全家園）"
+    },
+    "corridor": {
+     "say": "KAIR-ih-dor",
+     "def": "A long strip of land that connects places.",
+     "zh": "走廊（連接兩片土地的地帶）"
+    },
+    "Belgium": {
+     "say": "BEL-jum",
+     "def": "A small country in Europe.",
+     "zh": "比利時"
+    }
+   },
+   "fun_fact": "Protecting jaguars also protects thousands of other animals that share their home!",
+   "image": "assets/2026-12-18/2-big-cats-get-a-big-new-home.jpg"
+  },
+  {
+   "headline": "Wales Says No to Plastic Wipes!",
+   "emoji": "🧻",
+   "place": "Wales",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "article_url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
+   "image_query": "wet wipes plastic pollution",
+   "body": [
+    "Wales is the first place in the UK to ban plastic wet wipes.",
+    "Some wet wipes have tiny plastic bits inside.",
+    "The plastic does not go away for many years.",
+    "It blocks pipes and can hurt the sea.",
+    "Now shops in Wales cannot sell plastic wipes.",
+    "Clean nature makes everyone happy!"
+   ],
+   "glossary": {
+    "Wales": {
+     "say": "waylz",
+     "def": "A country in the United Kingdom.",
+     "zh": "威爾斯"
+    },
+    "ban": {
+     "say": "ban",
+     "def": "To say no and stop something.",
+     "zh": "禁止"
+    },
+    "plastic": {
+     "say": "PLAS-tik",
+     "def": "A strong factory material that does not rot easily.",
+     "zh": "塑膠"
+    },
+    "wipes": {
+     "say": "wypes",
+     "def": "Soft wet cloths people use to clean.",
+     "zh": "濕紙巾"
+    },
+    "blocks": {
+     "say": "bloks",
+     "def": "Stops things from moving.",
+     "zh": "堵塞"
+    }
+   },
+   "fun_fact": "Wet wipes cause about 9 out of 10 blocked pipes in Wales!",
+   "image": "assets/2026-12-18/3-wales-says-no-to-plastic-wipes.jpg"
+  },
+  {
+   "headline": "Two Little Spaceships Say Bye to Earth!",
+   "emoji": "🛰️",
+   "place": "Space",
+   "flag": "🪐",
+   "article_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
+   "image_query": "Earth viewed from space",
+   "body": [
+    "NASA sent two little spaceships to Mars.",
+    "Their names are Blue and Gold.",
+    "Each one is about as big as a fridge!",
+    "They swung around Earth to get a speed boost.",
+    "Then they took a farewell photo of Earth.",
+    "In the photo, Earth glows like gold!"
+   ],
+   "glossary": {
+    "NASA": {
+     "say": "NAH-suh",
+     "def": "The space group in America that sends machines to space.",
+     "zh": "美國太空總署"
+    },
+    "Mars": {
+     "say": "marz",
+     "def": "The red planet, Earth's neighbour in space.",
+     "zh": "火星"
+    },
+    "spaceship": {
+     "say": "SPAYS-ship",
+     "def": "A machine that flies in space.",
+     "zh": "太空船"
+    },
+    "Blue": {
+     "say": "bloo",
+     "def": "One spaceship's name. Blue is also the color of the sky.",
+     "zh": "藍色（其中一艘太空船的名字）"
+    },
+    "Gold": {
+     "say": "gohld",
+     "def": "One spaceship's name. Gold is also a shiny yellow metal.",
+     "zh": "金色（另一艘太空船的名字）"
+    }
+   },
+   "fun_fact": "The camera sees heat, so in the photo Earth looks gold and the clouds look purple!",
+   "image": "assets/2026-12-18/4-two-little-spaceships-say-bye-to-earth.jpg"
+  },
+  {
+   "headline": "A Far Planet May Glow in the Dark!",
+   "emoji": "🪐",
+   "place": "Deep space",
+   "flag": "🪐",
+   "article_url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+   "image_query": "aurora borealis night sky",
+   "body": [
+    "A big planet far, far away may glow like the northern lights!",
+    "The planet is called Beta Pictoris b.",
+    "It is 63 light-years from Earth.",
+    "A light-year is how far light travels in one year.",
+    "Scientists heard radio waves from the planet.",
+    "Those waves look like the lights of an aurora!"
+   ],
+   "glossary": {
+    "Beta Pictoris b": {
+     "say": "BAY-tuh pik-TOR-is bee",
+     "def": "The name of a giant planet far away.",
+     "zh": "繪架座βb（一顆遙遠巨行星的名字）"
+    },
+    "light-year": {
+     "say": "LYTE yeer",
+     "def": "The distance light travels in one whole year.",
+     "zh": "光年（光走一年的距離）"
+    },
+    "northern lights": {
+     "say": "NOR-thurn lyghts",
+     "def": "Colourful lights that dance in the night sky.",
+     "zh": "北極光"
+    },
+    "aurora": {
+     "say": "aw-ROAR-uh",
+     "def": "Another name for the northern lights.",
+     "zh": "極光"
+    },
+    "radio waves": {
+     "say": "RAY-dee-oh wayvz",
+     "def": "Invisible signals that travel through space.",
+     "zh": "無線電波"
+    },
+    "scientists": {
+     "say": "SYE-un-tists",
+     "def": "People who study nature and space.",
+     "zh": "科學家"
+    }
+   },
+   "fun_fact": "The planet's magnetic field is more than 2,000 times stronger than Earth's!",
+   "image": "assets/2026-12-18/5-a-far-planet-may-glow-in-the-dark.jpg"
+  },
+  {
+   "headline": "The Gruffalo Lady Gets a Big Honour!",
+   "emoji": "📖",
+   "place": "England",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cm7922q9ddd7o",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a234/live/1870ae40-fa0e-11f1-9bd3-41cc38a77406.jpg",
+   "image_query": "Gruffalo book cover",
+   "body": [
+    "The lady who wrote The Gruffalo got a big honour!",
+    "Her name is Julia Donaldson.",
+    "She wrote more than 200 books for children.",
+    "The King gave her a damehood at his castle.",
+    "A damehood is like a huge thank-you!",
+    "Boys and girls all over the world love her books."
+   ],
+   "glossary": {
+    "Gruffalo": {
+     "say": "GRUF-uh-lo",
+     "def": "A funny monster in a famous children's book.",
+     "zh": "古飛樂（著名童書裏的搞笑怪獸）"
+    },
+    "Julia Donaldson": {
+     "say": "JOO-lee-uh DON-ul-sun",
+     "def": "The lady who writes funny story books.",
+     "zh": "茱莉亞·當奴遜（兒童故事作家）"
+    },
+    "damehood": {
+     "say": "DAYM-hood",
+     "def": "A very big prize the King gives to amazing people.",
+     "zh": "女爵士勳銜（國王頒授的大榮譽）"
+    },
+    "honour": {
+     "say": "ON-ur",
+     "def": "A special prize that says thank you for good work.",
+     "zh": "榮譽"
+    },
+    "King": {
+     "say": "king",
+     "def": "The man who leads the United Kingdom.",
+     "zh": "國王（英國的君主）"
+    },
+    "castle": {
+     "say": "KAS-ul",
+     "def": "A huge old stone home of kings and queens.",
+     "zh": "城堡"
+    }
+   },
+   "fun_fact": "King Charles told Julia he wants to write a children's book too — but he is too busy!",
+   "image": "assets/2026-12-18/6-the-gruffalo-lady-gets-a-big-honour.jpg"
   }
  ]
 }
