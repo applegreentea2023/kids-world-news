@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-19",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Shooting Stars Are Coming Tonight!",
+   "A New Dinosaur Skull in a Museum!",
+   "Wrinkly Animals Can Breathe Through Skin!",
+   "A Flying Robot Heads to Saturn's Moon!",
+   "India Builds the World's Biggest Museum!",
+   "Vietnam Gets 14 Big New Planes!"
+  ],
+  "emoji": [
+   "🌠",
+   "🦕",
+   "🐀",
+   "🚁",
+   "🏛️",
+   "✈️"
+  ]
+ },
+ {
   "date": "2026-12-18",
   "h1": "News for Me!",
   "sub": "Six true stories from America, Brazil, the UK, and space",
@@ -270,27 +291,6 @@
    "🦁",
    "🦂",
    "🏃"
-  ]
- },
- {
-  "date": "2026-12-05",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Dolphins Break a Big Record!",
-   "A Worm Named After a Singer!",
-   "Scorpion Hair to the Rescue!",
-   "A Green Bridge for Big Cats!",
-   "A Home on the Moon Is Coming!",
-   "Return a Bottle, Get Money Back!"
-  ],
-  "emoji": [
-   "🐬",
-   "🪱",
-   "🦂",
-   "🐆",
-   "🚀",
-   "♻️"
   ]
  }
 ]

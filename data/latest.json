@@ -1,293 +1,273 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "h1": "News for Me!",
- "sub": "Six true stories from America, Brazil, the UK, and space",
- "credits": "NASA, BBC, Smithsonian, Good News Network, Science News Explores",
+ "sub": "Six true stories from Hong Kong, Asia, and the world",
+ "credits": "RTHK, CNA, BBC, NASA, Science News Explores",
  "stories": [
   {
-   "headline": "A Tiny New Animal in America!",
-   "emoji": "🐭",
-   "place": "USA, Colorado",
-   "flag": "🇺🇸",
-   "article_url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/KEnhMcT2fdk8m5AUmEz0g486_EE=/1026x684/filters:focal(750x429:751x430)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/e0/d8e0659c-7218-44f2-9f66-33431a12dee1/shrew.png",
-   "image_query": "shrew tiny mammal",
+   "headline": "Shooting Stars Are Coming Tonight!",
+   "emoji": "🌠",
+   "place": "United Kingdom",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
+   "image_query": "meteor shower night sky",
    "body": [
-    "Scientists found a brand-new tiny animal in America.",
-    "It is a shrew, a bit like a mouse.",
-    "It is about 3 inches long, as long as your thumb.",
-    "It weighs less than a coin!",
-    "Its name, miipuvuchi, means \"tiny\" in the Ute language.",
-    "It is the first new land mammal in the USA for 88 years."
+    "Look up at the night sky this week!",
+    "Tiny bits of a comet make streaks of light.",
+    "We call these streaks shooting stars.",
+    "They are the Ursid meteors.",
+    "They shine the most on 22 December.",
+    "Find a dark place, away from city lights, to see them."
    ],
    "glossary": {
-    "shrew": {
-     "say": "shroo",
-     "def": "A tiny furry animal with a long nose that eats bugs.",
-     "zh": "鼩鼱（細隻食蟲小動物）"
+    "Ursid": {
+     "say": "UR-sid",
+     "def": "The Ursid meteors are bits of dust that make shooting stars in December.",
+     "zh": "小熊座流星雨"
     },
-    "miipuvuchi": {
-     "say": "mee-poo-VOO-chee",
-     "def": "The Ute word for tiny. It is the new shrew's name.",
-     "zh": "名字（猶特語解作「細小」）"
+    "comet": {
+     "say": "KOM-it",
+     "def": "A big ball of ice and dust that flies around the Sun.",
+     "zh": "彗星"
     },
-    "Ute": {
-     "say": "YOOT",
-     "def": "The Native American people who first lived in Colorado.",
-     "zh": "猶特族（科羅拉多原住民）"
+    "streaks": {
+     "say": "STREEKS",
+     "def": "Long thin lines of light.",
+     "zh": "一條條光線"
     },
-    "mammal": {
-     "say": "MAM-ul",
-     "def": "An animal with fur or hair that feeds milk to its babies.",
+    "meteors": {
+     "say": "MEE-tee-erz",
+     "def": "Shooting stars that flash across the sky.",
+     "zh": "流星"
+    }
+   },
+   "fun_fact": "The dust comes from a comet called 8P/Tuttle, which is about the size of Manhattan.",
+   "image": "assets/2026-12-19/1-shooting-stars-are-coming-tonight.jpg"
+  },
+  {
+   "headline": "A New Dinosaur Skull in a Museum!",
+   "emoji": "🦕",
+   "place": "United States",
+   "flag": "🇺🇸",
+   "article_url": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
+   "image_query": "ankylosaurus dinosaur skull fossil",
+   "body": [
+    "An amazing new dinosaur skull is in a museum in America.",
+    "It is an Ankylosaurus.",
+    "This dinosaur was like a big walking tank.",
+    "It had bony plates all over its back.",
+    "It lived about 67 million years ago.",
+    "This is only the fourth skull of its kind ever found!"
+   ],
+   "glossary": {
+    "Ankylosaurus": {
+     "say": "AN-ky-loh-SOR-us",
+     "def": "A big plant-eating dinosaur covered with bony plates.",
+     "zh": "甲龍"
+    },
+    "skull": {
+     "say": "SKUL",
+     "def": "The hard bones that make up your head.",
+     "zh": "頭骨"
+    },
+    "bony": {
+     "say": "BOH-nee",
+     "def": "Made of bone, hard and strong.",
+     "zh": "骨質的"
+    },
+    "plates": {
+     "say": "PLAYTS",
+     "def": "Flat, hard pieces on the body.",
+     "zh": "骨板"
+    },
+    "museum": {
+     "say": "myoo-ZEE-um",
+     "def": "A place that keeps and shows old and amazing things.",
+     "zh": "博物館"
+    }
+   },
+   "fun_fact": "Its tail ended in a heavy club, and it could swing it to keep safe.",
+   "image": "assets/2026-12-19/2-a-new-dinosaur-skull-in-a-museum.jpg"
+  },
+  {
+   "headline": "Wrinkly Animals Can Breathe Through Skin!",
+   "emoji": "🐀",
+   "place": "Canada",
+   "flag": "🇨🇦",
+   "article_url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+   "image_query": "naked mole rat",
+   "body": [
+    "Naked mole-rats are funny-looking animals.",
+    "They have wrinkly, pink skin and no fur.",
+    "New science says they can breathe through their skin!",
+    "Frogs do this too.",
+    "This is very rare for mammals.",
+    "Scientists are amazed by these clever little animals."
+   ],
+   "glossary": {
+    "wrinkly": {
+     "say": "RINK-lee",
+     "def": "Covered in small folds and lines.",
+     "zh": "皺皺的"
+    },
+    "mammals": {
+     "say": "MAM-ulz",
+     "def": "Warm-blooded animals that feed milk to their babies, like dogs, cats and people.",
      "zh": "哺乳動物"
     },
-    "scientist": {
-     "say": "SYE-un-tist",
-     "def": "A person who studies nature and finds new things.",
-     "zh": "科學家"
+    "breathe": {
+     "say": "BREETH",
+     "def": "To take air in and out of your body.",
+     "zh": "呼吸"
+    },
+    "rare": {
+     "say": "RAIR",
+     "def": "Not common; very few do it.",
+     "zh": "罕見"
+    },
+    "science": {
+     "say": "SY-ens",
+     "def": "The study of how the world and nature work.",
+     "zh": "科學"
     }
    },
-   "fun_fact": "The miipuvuchi is now the smallest mammal in all of North America!",
-   "image": "assets/2026-12-18/1-a-tiny-new-animal-in-america.jpg"
+   "fun_fact": "Naked mole-rats can live up to 37 years, and they never seem to feel pain from hot chili.",
+   "image": "assets/2026-12-19/3-wrinkly-animals-can-breathe-through-skin.jpg"
   },
   {
-   "headline": "Big Cats Get a Big New Home!",
-   "emoji": "🐆",
-   "place": "Brazil",
-   "flag": "🇧🇷",
-   "article_url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
-   "image_query": "jaguar pantanal wetland",
-   "body": [
-    "Brazil made a big new home for jaguars.",
-    "The new refuge is 110,000 acres big.",
-    "That is about as big as a city!",
-    "It joins other wild land into one giant corridor.",
-    "The corridor is bigger than Belgium.",
-    "Over 1,000 jaguars can now roam free."
-   ],
-   "glossary": {
-    "Brazil": {
-     "say": "bruh-ZIL",
-     "def": "A big country in South America with lots of rainforest.",
-     "zh": "巴西"
-    },
-    "jaguar": {
-     "say": "JAG-war",
-     "def": "A big wild cat with spots, like a leopard.",
-     "zh": "美洲虎"
-    },
-    "refuge": {
-     "say": "REF-yooj",
-     "def": "A safe home where animals are protected.",
-     "zh": "保育區（動物受保護的安全家園）"
-    },
-    "corridor": {
-     "say": "KAIR-ih-dor",
-     "def": "A long strip of land that connects places.",
-     "zh": "走廊（連接兩片土地的地帶）"
-    },
-    "Belgium": {
-     "say": "BEL-jum",
-     "def": "A small country in Europe.",
-     "zh": "比利時"
-    }
-   },
-   "fun_fact": "Protecting jaguars also protects thousands of other animals that share their home!",
-   "image": "assets/2026-12-18/2-big-cats-get-a-big-new-home.jpg"
-  },
-  {
-   "headline": "Wales Says No to Plastic Wipes!",
-   "emoji": "🧻",
-   "place": "Wales",
-   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
-   "article_url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
-   "image_query": "wet wipes plastic pollution",
-   "body": [
-    "Wales is the first place in the UK to ban plastic wet wipes.",
-    "Some wet wipes have tiny plastic bits inside.",
-    "The plastic does not go away for many years.",
-    "It blocks pipes and can hurt the sea.",
-    "Now shops in Wales cannot sell plastic wipes.",
-    "Clean nature makes everyone happy!"
-   ],
-   "glossary": {
-    "Wales": {
-     "say": "waylz",
-     "def": "A country in the United Kingdom.",
-     "zh": "威爾斯"
-    },
-    "ban": {
-     "say": "ban",
-     "def": "To say no and stop something.",
-     "zh": "禁止"
-    },
-    "plastic": {
-     "say": "PLAS-tik",
-     "def": "A strong factory material that does not rot easily.",
-     "zh": "塑膠"
-    },
-    "wipes": {
-     "say": "wypes",
-     "def": "Soft wet cloths people use to clean.",
-     "zh": "濕紙巾"
-    },
-    "blocks": {
-     "say": "bloks",
-     "def": "Stops things from moving.",
-     "zh": "堵塞"
-    }
-   },
-   "fun_fact": "Wet wipes cause about 9 out of 10 blocked pipes in Wales!",
-   "image": "assets/2026-12-18/3-wales-says-no-to-plastic-wipes.jpg"
-  },
-  {
-   "headline": "Two Little Spaceships Say Bye to Earth!",
-   "emoji": "🛰️",
-   "place": "Space",
+   "headline": "A Flying Robot Heads to Saturn's Moon!",
+   "emoji": "🚁",
+   "place": "Titan, a moon of Saturn",
    "flag": "🪐",
-   "article_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
-   "image_query": "Earth viewed from space",
+   "article_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "image_query": "NASA Dragonfly Titan spacecraft",
    "body": [
-    "NASA sent two little spaceships to Mars.",
-    "Their names are Blue and Gold.",
-    "Each one is about as big as a fridge!",
-    "They swung around Earth to get a speed boost.",
-    "Then they took a farewell photo of Earth.",
-    "In the photo, Earth glows like gold!"
+    "NASA is building a flying robot called Dragonfly.",
+    "It will fly on Titan, a moon of Saturn.",
+    "Titan has a thick, hazy sky.",
+    "The robot will land on the ground and study it.",
+    "Dragonfly will launch in 2028 and arrive in 2034.",
+    "How exciting!"
    ],
    "glossary": {
-    "NASA": {
-     "say": "NAH-suh",
-     "def": "The space group in America that sends machines to space.",
-     "zh": "美國太空總署"
+    "Dragonfly": {
+     "say": "DRAG-on-fly",
+     "def": "NASA's flying robot that will explore Titan.",
+     "zh": "蜻蜓號"
     },
-    "Mars": {
-     "say": "marz",
-     "def": "The red planet, Earth's neighbour in space.",
-     "zh": "火星"
+    "Titan": {
+     "say": "TY-tan",
+     "def": "A big moon that circles the planet Saturn.",
+     "zh": "泰坦衛星"
     },
-    "spaceship": {
-     "say": "SPAYS-ship",
-     "def": "A machine that flies in space.",
-     "zh": "太空船"
+    "Saturn": {
+     "say": "SAT-ern",
+     "def": "A huge planet with beautiful rings.",
+     "zh": "土星"
     },
-    "Blue": {
-     "say": "bloo",
-     "def": "One spaceship's name. Blue is also the color of the sky.",
-     "zh": "藍色（其中一艘太空船的名字）"
+    "robot": {
+     "say": "ROH-bot",
+     "def": "A machine that can move and do jobs by itself.",
+     "zh": "機械人"
     },
-    "Gold": {
-     "say": "gohld",
-     "def": "One spaceship's name. Gold is also a shiny yellow metal.",
-     "zh": "金色（另一艘太空船的名字）"
+    "launch": {
+     "say": "LAWNSH",
+     "def": "To send a spaceship up into space.",
+     "zh": "發射"
     }
    },
-   "fun_fact": "The camera sees heat, so in the photo Earth looks gold and the clouds look purple!",
-   "image": "assets/2026-12-18/4-two-little-spaceships-say-bye-to-earth.jpg"
+   "fun_fact": "Titan is so cold that the robot can cool its special parts just by sitting in the air — no fridge needed!",
+   "image": "assets/2026-12-19/4-a-flying-robot-heads-to-saturn-s-moon.jpg"
   },
   {
-   "headline": "A Far Planet May Glow in the Dark!",
-   "emoji": "🪐",
-   "place": "Deep space",
-   "flag": "🪐",
-   "article_url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-   "image_query": "aurora borealis night sky",
+   "headline": "India Builds the World's Biggest Museum!",
+   "emoji": "🏛️",
+   "place": "India",
+   "flag": "🇮🇳",
+   "article_url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-sprawling-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+   "image_query": "India museum New Delhi",
    "body": [
-    "A big planet far, far away may glow like the northern lights!",
-    "The planet is called Beta Pictoris b.",
-    "It is 63 light-years from Earth.",
-    "A light-year is how far light travels in one year.",
-    "Scientists heard radio waves from the planet.",
-    "Those waves look like the lights of an aurora!"
+    "India is building the biggest museum in the world.",
+    "It is in New Delhi.",
+    "The museum will show 5,000 years of history.",
+    "It will have about 1.8 million old things!",
+    "The first part opens in 2027.",
+    "This is a big, wonderful idea."
    ],
    "glossary": {
-    "Beta Pictoris b": {
-     "say": "BAY-tuh pik-TOR-is bee",
-     "def": "The name of a giant planet far away.",
-     "zh": "繪架座βb（一顆遙遠巨行星的名字）"
+    "India": {
+     "say": "IN-dee-uh",
+     "def": "A big country in Asia.",
+     "zh": "印度"
     },
-    "light-year": {
-     "say": "LYTE yeer",
-     "def": "The distance light travels in one whole year.",
-     "zh": "光年（光走一年的距離）"
+    "museum": {
+     "say": "myoo-ZEE-um",
+     "def": "A place that keeps and shows old and amazing things.",
+     "zh": "博物館"
     },
-    "northern lights": {
-     "say": "NOR-thurn lyghts",
-     "def": "Colourful lights that dance in the night sky.",
-     "zh": "北極光"
+    "history": {
+     "say": "HIS-tuh-ree",
+     "def": "The story of things that happened long ago.",
+     "zh": "歷史"
     },
-    "aurora": {
-     "say": "aw-ROAR-uh",
-     "def": "Another name for the northern lights.",
-     "zh": "極光"
+    "New Delhi": {
+     "say": "noo DEL-ee",
+     "def": "The capital city of India.",
+     "zh": "新德里"
     },
-    "radio waves": {
-     "say": "RAY-dee-oh wayvz",
-     "def": "Invisible signals that travel through space.",
-     "zh": "無線電波"
-    },
-    "scientists": {
-     "say": "SYE-un-tists",
-     "def": "People who study nature and space.",
-     "zh": "科學家"
+    "million": {
+     "say": "MIL-yun",
+     "def": "A very big number; one million is 1,000,000.",
+     "zh": "百萬"
     }
    },
-   "fun_fact": "The planet's magnetic field is more than 2,000 times stronger than Earth's!",
-   "image": "assets/2026-12-18/5-a-far-planet-may-glow-in-the-dark.jpg"
+   "fun_fact": "The museum will be about one million square feet — bigger than the Louvre and the British Museum!",
+   "image": "assets/2026-12-19/5-india-builds-the-world-s-biggest-museum.jpg"
   },
   {
-   "headline": "The Gruffalo Lady Gets a Big Honour!",
-   "emoji": "📖",
-   "place": "England",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/cm7922q9ddd7o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a234/live/1870ae40-fa0e-11f1-9bd3-41cc38a77406.jpg",
-   "image_query": "Gruffalo book cover",
+   "headline": "Vietnam Gets 14 Big New Planes!",
+   "emoji": "✈️",
+   "place": "Vietnam",
+   "flag": "🇻🇳",
+   "article_url": "https://www.channelnewsasia.com/business/vietnam-vietjet-aviation-airbus-international-routes-6726556",
+   "image_query": "Vietjet airplane",
    "body": [
-    "The lady who wrote The Gruffalo got a big honour!",
-    "Her name is Julia Donaldson.",
-    "She wrote more than 200 books for children.",
-    "The King gave her a damehood at his castle.",
-    "A damehood is like a huge thank-you!",
-    "Boys and girls all over the world love her books."
+    "Vietjet is an airline in Vietnam.",
+    "It is getting 14 new planes!",
+    "They come in the next two weeks.",
+    "Some are huge, wide planes.",
+    "They will help the airline fly to new places far away.",
+    "Flying is so fun to watch!"
    ],
    "glossary": {
-    "Gruffalo": {
-     "say": "GRUF-uh-lo",
-     "def": "A funny monster in a famous children's book.",
-     "zh": "古飛樂（著名童書裏的搞笑怪獸）"
+    "Vietjet": {
+     "say": "vee-ET-jet",
+     "def": "The name of an airline in Vietnam.",
+     "zh": "越捷航空"
     },
-    "Julia Donaldson": {
-     "say": "JOO-lee-uh DON-ul-sun",
-     "def": "The lady who writes funny story books.",
-     "zh": "茱莉亞·當奴遜（兒童故事作家）"
+    "Vietnam": {
+     "say": "vee-et-NAM",
+     "def": "A country in Southeast Asia.",
+     "zh": "越南"
     },
-    "damehood": {
-     "say": "DAYM-hood",
-     "def": "A very big prize the King gives to amazing people.",
-     "zh": "女爵士勳銜（國王頒授的大榮譽）"
+    "airline": {
+     "say": "AIR-line",
+     "def": "A company that flies planes to carry people.",
+     "zh": "航空公司"
     },
-    "honour": {
-     "say": "ON-ur",
-     "def": "A special prize that says thank you for good work.",
-     "zh": "榮譽"
+    "planes": {
+     "say": "PLAYNS",
+     "def": "Flying machines with wings that carry people.",
+     "zh": "飛機"
     },
-    "King": {
-     "say": "king",
-     "def": "The man who leads the United Kingdom.",
-     "zh": "國王（英國的君主）"
-    },
-    "castle": {
-     "say": "KAS-ul",
-     "def": "A huge old stone home of kings and queens.",
-     "zh": "城堡"
+    "huge": {
+     "say": "HYOOJ",
+     "def": "Very, very big.",
+     "zh": "巨大"
     }
    },
-   "fun_fact": "King Charles told Julia he wants to write a children's book too — but he is too busy!",
-   "image": "assets/2026-12-18/6-the-gruffalo-lady-gets-a-big-honour.jpg"
+   "fun_fact": "Two of the new planes are the very first Airbus A330neo wide-body jets for Vietjet.",
+   "image": "assets/2026-12-19/6-vietnam-gets-14-big-new-planes.jpg"
   }
  ]
 }
