@@ -1,273 +1,282 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, CNA, BBC, NASA, Science News Explores",
+ "sub": "Six true stories from Hong Kong, India, Wales, Colombia, and space",
+ "credits": "SCMP, BBC, ESA, Science News Explores, Good News Network",
  "stories": [
   {
-   "headline": "Shooting Stars Are Coming Tonight!",
-   "emoji": "🌠",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
-   "image_query": "meteor shower night sky",
+   "headline": "A New Walkway in Hong Kong!",
+   "emoji": "🚶",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3378746/jog-snack-and-play-1km-west-kowloon-waterfront-walkway-open-next-week",
+   "image_query": "Hong Kong Victoria Harbour waterfront promenade",
    "body": [
-    "Look up at the night sky this week!",
-    "Tiny bits of a comet make streaks of light.",
-    "We call these streaks shooting stars.",
-    "They are the Ursid meteors.",
-    "They shine the most on 22 December.",
-    "Find a dark place, away from city lights, to see them."
+    "A new walkway by the sea opens in Hong Kong next week!",
+    "It is one kilometre long, so you can jog, snack and play.",
+    "The walkway links two fun areas in West Kowloon.",
+    "It is part of a big plan to make the harbour prettier.",
+    "Many more walkways will come!"
    ],
    "glossary": {
-    "Ursid": {
-     "say": "UR-sid",
-     "def": "The Ursid meteors are bits of dust that make shooting stars in December.",
-     "zh": "小熊座流星雨"
+    "walkway": {
+     "say": "WAWK-way",
+     "def": "A path made for people to walk on.",
+     "zh": "行人步道"
     },
-    "comet": {
-     "say": "KOM-it",
-     "def": "A big ball of ice and dust that flies around the Sun.",
-     "zh": "彗星"
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "A busy city in Asia.",
+     "zh": "香港"
     },
-    "streaks": {
-     "say": "STREEKS",
-     "def": "Long thin lines of light.",
-     "zh": "一條條光線"
+    "kilometre": {
+     "say": "KIL-oh-mee-tuh",
+     "def": "A measure for long distances. You can walk it in about 15 minutes.",
+     "zh": "公里"
     },
-    "meteors": {
-     "say": "MEE-tee-erz",
-     "def": "Shooting stars that flash across the sky.",
-     "zh": "流星"
+    "West Kowloon": {
+     "say": "WEST koh-LOON",
+     "def": "A part of Hong Kong next to the sea.",
+     "zh": "西九龍"
+    },
+    "harbour": {
+     "say": "HAR-buh",
+     "def": "A safe place by the sea where ships stop.",
+     "zh": "海港"
     }
    },
-   "fun_fact": "The dust comes from a comet called 8P/Tuttle, which is about the size of Manhattan.",
-   "image": "assets/2026-12-19/1-shooting-stars-are-coming-tonight.jpg"
+   "fun_fact": "The big plan costs 6.5 billion Hong Kong dollars, and it builds walkways on both sides of the harbour.",
+   "image": "assets/2026-12-20/1-a-new-walkway-in-hong-kong.jpg"
   },
   {
-   "headline": "A New Dinosaur Skull in a Museum!",
-   "emoji": "🦕",
-   "place": "United States",
-   "flag": "🇺🇸",
-   "article_url": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
-   "image_query": "ankylosaurus dinosaur skull fossil",
-   "body": [
-    "An amazing new dinosaur skull is in a museum in America.",
-    "It is an Ankylosaurus.",
-    "This dinosaur was like a big walking tank.",
-    "It had bony plates all over its back.",
-    "It lived about 67 million years ago.",
-    "This is only the fourth skull of its kind ever found!"
-   ],
-   "glossary": {
-    "Ankylosaurus": {
-     "say": "AN-ky-loh-SOR-us",
-     "def": "A big plant-eating dinosaur covered with bony plates.",
-     "zh": "甲龍"
-    },
-    "skull": {
-     "say": "SKUL",
-     "def": "The hard bones that make up your head.",
-     "zh": "頭骨"
-    },
-    "bony": {
-     "say": "BOH-nee",
-     "def": "Made of bone, hard and strong.",
-     "zh": "骨質的"
-    },
-    "plates": {
-     "say": "PLAYTS",
-     "def": "Flat, hard pieces on the body.",
-     "zh": "骨板"
-    },
-    "museum": {
-     "say": "myoo-ZEE-um",
-     "def": "A place that keeps and shows old and amazing things.",
-     "zh": "博物館"
-    }
-   },
-   "fun_fact": "Its tail ended in a heavy club, and it could swing it to keep safe.",
-   "image": "assets/2026-12-19/2-a-new-dinosaur-skull-in-a-museum.jpg"
-  },
-  {
-   "headline": "Wrinkly Animals Can Breathe Through Skin!",
-   "emoji": "🐀",
-   "place": "Canada",
-   "flag": "🇨🇦",
-   "article_url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
-   "image_query": "naked mole rat",
-   "body": [
-    "Naked mole-rats are funny-looking animals.",
-    "They have wrinkly, pink skin and no fur.",
-    "New science says they can breathe through their skin!",
-    "Frogs do this too.",
-    "This is very rare for mammals.",
-    "Scientists are amazed by these clever little animals."
-   ],
-   "glossary": {
-    "wrinkly": {
-     "say": "RINK-lee",
-     "def": "Covered in small folds and lines.",
-     "zh": "皺皺的"
-    },
-    "mammals": {
-     "say": "MAM-ulz",
-     "def": "Warm-blooded animals that feed milk to their babies, like dogs, cats and people.",
-     "zh": "哺乳動物"
-    },
-    "breathe": {
-     "say": "BREETH",
-     "def": "To take air in and out of your body.",
-     "zh": "呼吸"
-    },
-    "rare": {
-     "say": "RAIR",
-     "def": "Not common; very few do it.",
-     "zh": "罕見"
-    },
-    "science": {
-     "say": "SY-ens",
-     "def": "The study of how the world and nature work.",
-     "zh": "科學"
-    }
-   },
-   "fun_fact": "Naked mole-rats can live up to 37 years, and they never seem to feel pain from hot chili.",
-   "image": "assets/2026-12-19/3-wrinkly-animals-can-breathe-through-skin.jpg"
-  },
-  {
-   "headline": "A Flying Robot Heads to Saturn's Moon!",
-   "emoji": "🚁",
-   "place": "Titan, a moon of Saturn",
-   "flag": "🪐",
-   "article_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "image_query": "NASA Dragonfly Titan spacecraft",
-   "body": [
-    "NASA is building a flying robot called Dragonfly.",
-    "It will fly on Titan, a moon of Saturn.",
-    "Titan has a thick, hazy sky.",
-    "The robot will land on the ground and study it.",
-    "Dragonfly will launch in 2028 and arrive in 2034.",
-    "How exciting!"
-   ],
-   "glossary": {
-    "Dragonfly": {
-     "say": "DRAG-on-fly",
-     "def": "NASA's flying robot that will explore Titan.",
-     "zh": "蜻蜓號"
-    },
-    "Titan": {
-     "say": "TY-tan",
-     "def": "A big moon that circles the planet Saturn.",
-     "zh": "泰坦衛星"
-    },
-    "Saturn": {
-     "say": "SAT-ern",
-     "def": "A huge planet with beautiful rings.",
-     "zh": "土星"
-    },
-    "robot": {
-     "say": "ROH-bot",
-     "def": "A machine that can move and do jobs by itself.",
-     "zh": "機械人"
-    },
-    "launch": {
-     "say": "LAWNSH",
-     "def": "To send a spaceship up into space.",
-     "zh": "發射"
-    }
-   },
-   "fun_fact": "Titan is so cold that the robot can cool its special parts just by sitting in the air — no fridge needed!",
-   "image": "assets/2026-12-19/4-a-flying-robot-heads-to-saturn-s-moon.jpg"
-  },
-  {
-   "headline": "India Builds the World's Biggest Museum!",
-   "emoji": "🏛️",
+   "headline": "A Boy's Letter Goes to the Oscars!",
+   "emoji": "✉️",
    "place": "India",
    "flag": "🇮🇳",
-   "article_url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-sprawling-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
-   "image_query": "India museum New Delhi",
+   "article_url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+   "image_query": "Ladakh school children letter dragon",
    "body": [
-    "India is building the biggest museum in the world.",
-    "It is in New Delhi.",
-    "The museum will show 5,000 years of history.",
-    "It will have about 1.8 million old things!",
-    "The first part opens in 2027.",
-    "This is a big, wonderful idea."
+    "A little film about a schoolboy is going to the Oscars!",
+    "The schoolboy lives high in the mountains of Ladakh, in India.",
+    "He must write a thank-you letter to his sponsor in Spain.",
+    "The letter must have a perfect dragon drawing.",
+    "A filmmaker turned the boy's story into a short film.",
+    "Now the film is one step away from the big prize!"
    ],
    "glossary": {
+    "Oscars": {
+     "say": "OSS-karz",
+     "def": "The big film prizes given every year in America.",
+     "zh": "奧斯卡獎"
+    },
+    "Ladakh": {
+     "say": "luh-DAHK",
+     "def": "A cold, high mountain place in the north of India.",
+     "zh": "拉達克"
+    },
     "India": {
      "say": "IN-dee-uh",
      "def": "A big country in Asia.",
      "zh": "印度"
     },
-    "museum": {
-     "say": "myoo-ZEE-um",
-     "def": "A place that keeps and shows old and amazing things.",
-     "zh": "博物館"
+    "sponsor": {
+     "say": "SPON-suh",
+     "def": "A person who pays for something, like school, for someone else.",
+     "zh": "贊助人"
     },
-    "history": {
-     "say": "HIS-tuh-ree",
-     "def": "The story of things that happened long ago.",
-     "zh": "歷史"
+    "dragon": {
+     "say": "DRAG-un",
+     "def": "A make-believe animal with wings that can breathe fire. In Ladakh, it is a lucky sign.",
+     "zh": "龍"
     },
-    "New Delhi": {
-     "say": "noo DEL-ee",
-     "def": "The capital city of India.",
-     "zh": "新德里"
-    },
-    "million": {
-     "say": "MIL-yun",
-     "def": "A very big number; one million is 1,000,000.",
-     "zh": "百萬"
+    "filmmaker": {
+     "say": "FILM-may-kuh",
+     "def": "A person who makes films.",
+     "zh": "電影製作人"
     }
    },
-   "fun_fact": "The museum will be about one million square feet — bigger than the Louvre and the British Museum!",
-   "image": "assets/2026-12-19/5-india-builds-the-world-s-biggest-museum.jpg"
+   "fun_fact": "The filmmaker used to draw dragons for his friends when he was a schoolboy, just like the boy in the film.",
+   "image": "assets/2026-12-20/2-a-boy-s-letter-goes-to-the-oscars.jpg"
   },
   {
-   "headline": "Vietnam Gets 14 Big New Planes!",
-   "emoji": "✈️",
-   "place": "Vietnam",
-   "flag": "🇻🇳",
-   "article_url": "https://www.channelnewsasia.com/business/vietnam-vietjet-aviation-airbus-international-routes-6726556",
-   "image_query": "Vietjet airplane",
+   "headline": "The Universe's First Stars Found!",
+   "emoji": "🔭",
+   "place": "Deep space",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "image_query": "James Webb Space Telescope galaxy stars",
    "body": [
-    "Vietjet is an airline in Vietnam.",
-    "It is getting 14 new planes!",
-    "They come in the next two weeks.",
-    "Some are huge, wide planes.",
-    "They will help the airline fly to new places far away.",
-    "Flying is so fun to watch!"
+    "The Webb telescope found the very first stars of the Universe!",
+    "These stars were born when the Universe was very young.",
+    "They live in a galaxy called Hebe.",
+    "The stars are very big and very, very bright.",
+    "They are made of hydrogen and helium.",
+    "This is the first real proof for scientists."
    ],
    "glossary": {
-    "Vietjet": {
-     "say": "vee-ET-jet",
-     "def": "The name of an airline in Vietnam.",
-     "zh": "越捷航空"
+    "Webb": {
+     "say": "WEB",
+     "def": "A giant space telescope that looks very far into the sky.",
+     "zh": "韋伯望遠鏡"
     },
-    "Vietnam": {
-     "say": "vee-et-NAM",
-     "def": "A country in Southeast Asia.",
-     "zh": "越南"
+    "Universe": {
+     "say": "YOO-nih-vurs",
+     "def": "Everything that exists: all the stars, planets and space.",
+     "zh": "宇宙"
     },
-    "airline": {
-     "say": "AIR-line",
-     "def": "A company that flies planes to carry people.",
-     "zh": "航空公司"
+    "galaxy": {
+     "say": "GAL-ax-ee",
+     "def": "A giant group of stars. Our Sun is in one too.",
+     "zh": "星系"
     },
-    "planes": {
-     "say": "PLAYNS",
-     "def": "Flying machines with wings that carry people.",
-     "zh": "飛機"
+    "Hebe": {
+     "say": "HEE-bee",
+     "def": "A young galaxy named after a Greek goddess.",
+     "zh": "赫柏星系"
     },
-    "huge": {
-     "say": "HYOOJ",
-     "def": "Very, very big.",
-     "zh": "巨大"
+    "hydrogen": {
+     "say": "HY-dro-jen",
+     "def": "The lightest gas in the world. Stars are full of it.",
+     "zh": "氫"
     }
    },
-   "fun_fact": "Two of the new planes are the very first Airbus A330neo wide-body jets for Vietjet.",
-   "image": "assets/2026-12-19/6-vietnam-gets-14-big-new-planes.jpg"
+   "fun_fact": "These first stars are so heavy that one could weigh as much as 100 of our Suns!",
+   "image": "assets/2026-12-20/3-the-universe-s-first-stars-found.jpg"
+  },
+  {
+   "headline": "A Smart Computer Solves a Math Puzzle!",
+   "emoji": "🤖",
+   "place": "United States",
+   "flag": "🇺🇸",
+   "article_url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+   "image_query": "prime numbers math puzzle",
+   "body": [
+    "A person and a smart computer solved a giant math puzzle!",
+    "The puzzle is called the Riemann hypothesis.",
+    "It is all about prime numbers.",
+    "Prime numbers are 2, 3, 5, 7 and 11.",
+    "People tried this puzzle for 167 years.",
+    "Now math experts say the answer is right!"
+   ],
+   "glossary": {
+    "Riemann": {
+     "say": "REE-mahn",
+     "def": "The name of the mathematician who made this puzzle.",
+     "zh": "黎曼"
+    },
+    "hypothesis": {
+     "say": "hy-POTH-ih-sis",
+     "def": "A guess about what is true, that people try to prove.",
+     "zh": "猜想"
+    },
+    "prime": {
+     "say": "PRY-m",
+     "def": "A number you can only divide by 1 and itself, like 2, 3 and 5.",
+     "zh": "質數"
+    },
+    "puzzle": {
+     "say": "PUZ-ul",
+     "def": "A hard question that is fun to figure out, like a game for your brain.",
+     "zh": "謎題"
+    },
+    "experts": {
+     "say": "EK-spurts",
+     "def": "People who know a lot about one thing.",
+     "zh": "專家"
+    }
+   },
+   "fun_fact": "A helper computer called Claude checked the answer with special math software, and the person worked with it for six weeks.",
+   "image": "assets/placeholder.svg"
+  },
+  {
+   "headline": "Giant Crocodiles Go Home!",
+   "emoji": "🐊",
+   "place": "Colombia",
+   "flag": "🇨🇴",
+   "article_url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+   "image_query": "Orinoco crocodile river",
+   "body": [
+    "Big crocodiles are going back to a river in Colombia!",
+    "They are Orinoco crocodiles, and they almost disappeared.",
+    "Scientists took care of them for 15 years.",
+    "Now 19 big crocodiles are free in the river again.",
+    "Each one weighs more than 550 pounds!",
+    "People call it a miracle."
+   ],
+   "glossary": {
+    "crocodiles": {
+     "say": "KROK-oh-dylez",
+     "def": "Big reptiles with long mouths and sharp teeth. They live near water.",
+     "zh": "鱷魚"
+    },
+    "Colombia": {
+     "say": "koh-LUM-bee-uh",
+     "def": "A country in South America.",
+     "zh": "哥倫比亞"
+    },
+    "Orinoco": {
+     "say": "or-ih-NOH-koh",
+     "def": "The name of a big river in South America, and of the crocodiles that live there.",
+     "zh": "奧里諾科"
+    },
+    "disappeared": {
+     "say": "dis-uh-PEERD",
+     "def": "Gone. Not there anymore.",
+     "zh": "消失"
+    },
+    "pounds": {
+     "say": "POWNDZ",
+     "def": "How we count how heavy something is. A big bag of rice is about 10 pounds.",
+     "zh": "磅"
+    }
+   },
+   "fun_fact": "The crocodiles flew part of the way home in a big air force plane!",
+   "image": "assets/2026-12-20/5-giant-crocodiles-go-home.jpg"
+  },
+  {
+   "headline": "Twin Baby Donkeys Are Here!",
+   "emoji": "🐴",
+   "place": "Wales",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cqm2lde930mwo",
+   "image_query": "donkey with twin foals",
+   "body": [
+    "A donkey in Wales had a big surprise!",
+    "She gave birth to twin baby donkeys.",
+    "Twin donkeys are very rare.",
+    "The twins are called Holly and Ivy.",
+    "Mum and her twins are doing great!",
+    "It is a Christmas miracle, says their owner."
+   ],
+   "glossary": {
+    "donkey": {
+     "say": "DON-kee",
+     "def": "An animal like a small horse, with long ears.",
+     "zh": "驢"
+    },
+    "Wales": {
+     "say": "waylz",
+     "def": "A small country next to England.",
+     "zh": "威爾斯"
+    },
+    "twins": {
+     "say": "TWINZ",
+     "def": "Two babies born at the same time to the same mother.",
+     "zh": "雙胞胎"
+    },
+    "rare": {
+     "say": "RAIR",
+     "def": "Very special because there are only a few.",
+     "zh": "罕見"
+    },
+    "miracle": {
+     "say": "MEER-uh-kul",
+     "def": "A wonderful thing that is hard to believe.",
+     "zh": "奇蹟"
+    }
+   },
+   "fun_fact": "Donkey twins are so rare that usually only one of them lives.",
+   "image": "assets/2026-12-20/6-twin-baby-donkeys-are-here.jpg"
   }
  ]
 }

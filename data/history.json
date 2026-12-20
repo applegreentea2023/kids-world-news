@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-20",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, India, Wales, Colombia, and space",
+  "headlines": [
+   "A New Walkway in Hong Kong!",
+   "A Boy's Letter Goes to the Oscars!",
+   "The Universe's First Stars Found!",
+   "A Smart Computer Solves a Math Puzzle!",
+   "Giant Crocodiles Go Home!",
+   "Twin Baby Donkeys Are Here!"
+  ],
+  "emoji": [
+   "🚶",
+   "✉️",
+   "🔭",
+   "🤖",
+   "🐊",
+   "🐴"
+  ]
+ },
+ {
   "date": "2026-12-19",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🐐",
    "🏃",
    "🌋"
-  ]
- },
- {
-  "date": "2026-12-06",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "A Spaceship Tastes an Asteroid!",
-   "He's the Fastest Swimmer Ever!",
-   "So Many Dolphins in Scotland!",
-   "A Bridge for Big Cats!",
-   "A Hairy Trick for Healthy Lungs!",
-   "Running a Marathon in Space!"
-  ],
-  "emoji": [
-   "🚀",
-   "🏊",
-   "🐬",
-   "🦁",
-   "🦂",
-   "🏃"
   ]
  }
 ]
