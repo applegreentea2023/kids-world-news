@@ -149,6 +149,7 @@
    "place": "United States",
    "flag": "🇺🇸",
    "article_url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg",
    "image_query": "prime numbers math puzzle",
    "body": [
     "A person and a smart computer solved a giant math puzzle!",
@@ -186,7 +187,7 @@
     }
    },
    "fun_fact": "A helper computer called Claude checked the answer with special math software, and the person worked with it for six weeks.",
-   "image": "assets/placeholder.svg"
+   "image": "assets/2026-12-20/4-a-smart-computer-solves-a-math-puzzle.jpg"
   },
   {
    "headline": "Giant Crocodiles Go Home!",
