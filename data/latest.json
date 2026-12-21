@@ -1,283 +1,264 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, India, Wales, Colombia, and space",
- "credits": "SCMP, BBC, ESA, Science News Explores, Good News Network",
+ "sub": "Six true stories from Hong Kong, Asia, and the world",
+ "credits": "RTHK, BBC, NASA, Science News Explores, The Guardian, Good News Network",
  "stories": [
   {
-   "headline": "A New Walkway in Hong Kong!",
-   "emoji": "🚶",
+   "headline": "Today Is the Shortest Day!",
+   "emoji": "🎄",
+   "place": "United Kingdom",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c6233lvxrr07o",
+   "image_query": "winter solstice Stonehenge sunrise",
+   "body": [
+    "Today is the winter solstice.",
+    "It is the shortest day of the year.",
+    "The night is the longest.",
+    "Earth is tilted away from the Sun.",
+    "In the UK, people gather at Stonehenge.",
+    "They watch the sun rise and cheer.",
+    "After today, the days grow longer again."
+   ],
+   "glossary": {
+    "solstice": {
+     "say": "SOL-stiss",
+     "def": "The shortest or longest day of the year.",
+     "zh": "冬至，一年中白天最短嘅一日"
+    },
+    "Stonehenge": {
+     "say": "STONE-henj",
+     "def": "An old circle of big stones in England.",
+     "zh": "英格蘭巨石陣"
+    },
+    "tilted": {
+     "say": "TIL-ted",
+     "def": "Leaning to one side.",
+     "zh": "傾斜"
+    },
+    "gather": {
+     "say": "GATH-er",
+     "def": "To come together in one place.",
+     "zh": "聚集"
+    }
+   },
+   "fun_fact": "Last year, about 8,500 people came to Stonehenge to watch the winter solstice sunrise.",
+   "image": "assets/2026-12-21/1-today-is-the-shortest-day.jpg"
+  },
+  {
+   "headline": "A Big Bright Moon for Christmas!",
+   "emoji": "🌕",
+   "place": "Earth",
+   "flag": "🌍",
+   "article_url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+   "image_query": "supermoon full moon night sky",
+   "body": [
+    "A supermoon is coming!",
+    "It is the year's last full moon.",
+    "It will look bigger and brighter.",
+    "It will be the closest to Earth in eight years.",
+    "It shines brightest just before Christmas Eve.",
+    "Look up at the sky on Christmas Eve night!"
+   ],
+   "glossary": {
+    "supermoon": {
+     "say": "SOO-per-moon",
+     "def": "A full moon that looks extra big and bright.",
+     "zh": "超級月亮"
+    },
+    "full moon": {
+     "say": "ful moon",
+     "def": "The moon when it looks like a bright circle.",
+     "zh": "滿月"
+    },
+    "closest": {
+     "say": "KLOH-sest",
+     "def": "Nearest to something.",
+     "zh": "最接近"
+    },
+    "brightest": {
+     "say": "BRY-test",
+     "def": "Shining the most.",
+     "zh": "最光亮"
+    }
+   },
+   "fun_fact": "It is the closest full moon to Earth in eight years, peaking just before Christmas Eve.",
+   "image": "assets/placeholder.svg"
+  },
+  {
+   "headline": "A True Blue Rose Grows!",
+   "emoji": "🌹",
+   "place": "Japan",
+   "flag": "🇯🇵",
+   "article_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+   "image_query": "blue rose flower",
+   "body": [
+    "Scientists in Japan made a blue rose.",
+    "For a long time, people wanted a real blue flower.",
+    "Blue paint was not enough.",
+    "The scientists added helper molecules too.",
+    "Now the rose blooms a soft violet-blue.",
+    "It is a dream that came true!"
+   ],
+   "glossary": {
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study the world and test ideas.",
+     "zh": "科學家"
+    },
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "A country in Asia.",
+     "zh": "日本"
+    },
+    "molecules": {
+     "say": "MOL-uh-kyoolz",
+     "def": "Tiny pieces that make up things.",
+     "zh": "分子"
+    },
+    "blooms": {
+     "say": "bloomz",
+     "def": "When a flower opens.",
+     "zh": "開花"
+    },
+    "violet": {
+     "say": "VY-oh-let",
+     "def": "A light purple color.",
+     "zh": "淡紫色"
+    }
+   },
+   "fun_fact": "The scientists had to add colorless helper molecules, not just blue color, to make the rose turn blue.",
+   "image": "assets/2026-12-21/3-a-true-blue-rose-grows.jpg"
+  },
+  {
+   "headline": "Why Do Dogs Make That Cute Face?",
+   "emoji": "🐶",
+   "place": "United Kingdom",
+   "flag": "🇬🇧",
+   "article_url": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
+   "image_query": "puppy dog eyes",
+   "body": [
+    "Do you love a puppy's cute face?",
+    "Scientists want to know why dogs make it.",
+    "Dogs pull a special look that melts our hearts.",
+    "Researchers want retriever owners to help.",
+    "They will find out when dogs learn this look.",
+    "It may be a trick to get treats!"
+   ],
+   "glossary": {
+    "puppy": {
+     "say": "PUP-ee",
+     "def": "A baby dog.",
+     "zh": "小狗"
+    },
+    "melts": {
+     "say": "melts",
+     "def": "Makes soft, here means makes us feel very loving.",
+     "zh": "融化，令我心軟"
+    },
+    "Researchers": {
+     "say": "REE-serch-ers",
+     "def": "Scientists who look for answers.",
+     "zh": "研究人員"
+    },
+    "retriever": {
+     "say": "rih-TREE-ver",
+     "def": "A kind of dog, like a golden dog.",
+     "zh": "尋回犬"
+    },
+    "treats": {
+     "say": "treets",
+     "def": "Yummy snacks for dogs.",
+     "zh": "零食"
+    }
+   },
+   "fun_fact": "Researchers want retriever owners to help them find out at what age dogs start to pull the cute look.",
+   "image": "assets/placeholder.svg"
+  },
+  {
+   "headline": "5,000 Drones Light Up Hong Kong!",
+   "emoji": "🎆",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3378746/jog-snack-and-play-1km-west-kowloon-waterfront-walkway-open-next-week",
-   "image_query": "Hong Kong Victoria Harbour waterfront promenade",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882209-20261220.htm",
+   "image_query": "drone show night sky lights",
    "body": [
-    "A new walkway by the sea opens in Hong Kong next week!",
-    "It is one kilometre long, so you can jog, snack and play.",
-    "The walkway links two fun areas in West Kowloon.",
-    "It is part of a big plan to make the harbour prettier.",
-    "Many more walkways will come!"
+    "A big drone show is coming to Hong Kong!",
+    "On December 30, 5,000 drones will fly.",
+    "They will make pictures over the harbour.",
+    "It is the first time so many drones fly together.",
+    "On New Year's Day, fireworks will join in.",
+    "It will be a very bright party!"
    ],
    "glossary": {
-    "walkway": {
-     "say": "WAWK-way",
-     "def": "A path made for people to walk on.",
-     "zh": "行人步道"
-    },
-    "Hong Kong": {
-     "say": "HONG KONG",
-     "def": "A busy city in Asia.",
-     "zh": "香港"
-    },
-    "kilometre": {
-     "say": "KIL-oh-mee-tuh",
-     "def": "A measure for long distances. You can walk it in about 15 minutes.",
-     "zh": "公里"
-    },
-    "West Kowloon": {
-     "say": "WEST koh-LOON",
-     "def": "A part of Hong Kong next to the sea.",
-     "zh": "西九龍"
+    "drones": {
+     "say": "drohnz",
+     "def": "Small flying machines with no pilot inside.",
+     "zh": "無人機"
     },
     "harbour": {
-     "say": "HAR-buh",
-     "def": "A safe place by the sea where ships stop.",
+     "say": "HAR-ber",
+     "def": "A safe place on the sea where boats stop.",
      "zh": "海港"
+    },
+    "fireworks": {
+     "say": "FY-er-wurks",
+     "def": "Bright lights that burst in the sky.",
+     "zh": "煙花"
+    },
+    "together": {
+     "say": "tuh-GETH-er",
+     "def": "With each other, all at once.",
+     "zh": "一齊"
     }
    },
-   "fun_fact": "The big plan costs 6.5 billion Hong Kong dollars, and it builds walkways on both sides of the harbour.",
-   "image": "assets/2026-12-20/1-a-new-walkway-in-hong-kong.jpg"
+   "fun_fact": "The drone show at the Hung Hom harbourfront will use 5,000 drones for the first time on December 30.",
+   "image": "assets/2026-12-21/5-5-000-drones-light-up-hong-kong.jpg"
   },
   {
-   "headline": "A Boy's Letter Goes to the Oscars!",
-   "emoji": "✉️",
-   "place": "India",
-   "flag": "🇮🇳",
-   "article_url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
-   "image_query": "Ladakh school children letter dragon",
-   "body": [
-    "A little film about a schoolboy is going to the Oscars!",
-    "The schoolboy lives high in the mountains of Ladakh, in India.",
-    "He must write a thank-you letter to his sponsor in Spain.",
-    "The letter must have a perfect dragon drawing.",
-    "A filmmaker turned the boy's story into a short film.",
-    "Now the film is one step away from the big prize!"
-   ],
-   "glossary": {
-    "Oscars": {
-     "say": "OSS-karz",
-     "def": "The big film prizes given every year in America.",
-     "zh": "奧斯卡獎"
-    },
-    "Ladakh": {
-     "say": "luh-DAHK",
-     "def": "A cold, high mountain place in the north of India.",
-     "zh": "拉達克"
-    },
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A big country in Asia.",
-     "zh": "印度"
-    },
-    "sponsor": {
-     "say": "SPON-suh",
-     "def": "A person who pays for something, like school, for someone else.",
-     "zh": "贊助人"
-    },
-    "dragon": {
-     "say": "DRAG-un",
-     "def": "A make-believe animal with wings that can breathe fire. In Ladakh, it is a lucky sign.",
-     "zh": "龍"
-    },
-    "filmmaker": {
-     "say": "FILM-may-kuh",
-     "def": "A person who makes films.",
-     "zh": "電影製作人"
-    }
-   },
-   "fun_fact": "The filmmaker used to draw dragons for his friends when he was a schoolboy, just like the boy in the film.",
-   "image": "assets/2026-12-20/2-a-boy-s-letter-goes-to-the-oscars.jpg"
-  },
-  {
-   "headline": "The Universe's First Stars Found!",
-   "emoji": "🔭",
-   "place": "Deep space",
+   "headline": "Stars Make a Christmas Tree!",
+   "emoji": "🎄",
+   "place": "Space",
    "flag": "🪐",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-   "image_query": "James Webb Space Telescope galaxy stars",
+   "article_url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+   "image_query": "Christmas tree nebula NASA",
    "body": [
-    "The Webb telescope found the very first stars of the Universe!",
-    "These stars were born when the Universe was very young.",
-    "They live in a galaxy called Hebe.",
-    "The stars are very big and very, very bright.",
-    "They are made of hydrogen and helium.",
-    "This is the first real proof for scientists."
+    "NASA found festive shapes in space!",
+    "Some stars look like a Christmas tree.",
+    "Others look like a snow angel and a reindeer.",
+    "The pictures come from the Chandra telescope.",
+    "A nebula is a big cloud of gas and dust.",
+    "Space says Merry Christmas too!"
    ],
    "glossary": {
-    "Webb": {
-     "say": "WEB",
-     "def": "A giant space telescope that looks very far into the sky.",
-     "zh": "韋伯望遠鏡"
+    "NASA": {
+     "say": "NA-sa",
+     "def": "The space group in America that sends rockets and telescopes.",
+     "zh": "美國太空總署"
     },
-    "Universe": {
-     "say": "YOO-nih-vurs",
-     "def": "Everything that exists: all the stars, planets and space.",
-     "zh": "宇宙"
+    "festive": {
+     "say": "FES-tiv",
+     "def": "Happy and like a holiday.",
+     "zh": "有節日氣氛嘅"
     },
-    "galaxy": {
-     "say": "GAL-ax-ee",
-     "def": "A giant group of stars. Our Sun is in one too.",
-     "zh": "星系"
+    "reindeer": {
+     "say": "RAYN-deer",
+     "def": "A deer that pulls Santa's sleigh.",
+     "zh": "馴鹿"
     },
-    "Hebe": {
-     "say": "HEE-bee",
-     "def": "A young galaxy named after a Greek goddess.",
-     "zh": "赫柏星系"
+    "telescope": {
+     "say": "TEL-eh-skohp",
+     "def": "A big tube that looks at faraway things in space.",
+     "zh": "望遠鏡"
     },
-    "hydrogen": {
-     "say": "HY-dro-jen",
-     "def": "The lightest gas in the world. Stars are full of it.",
-     "zh": "氫"
+    "nebula": {
+     "say": "NEB-yuh-luh",
+     "def": "A big cloud of gas and dust in space.",
+     "zh": "星雲"
     }
    },
-   "fun_fact": "These first stars are so heavy that one could weigh as much as 100 of our Suns!",
-   "image": "assets/2026-12-20/3-the-universe-s-first-stars-found.jpg"
-  },
-  {
-   "headline": "A Smart Computer Solves a Math Puzzle!",
-   "emoji": "🤖",
-   "place": "United States",
-   "flag": "🇺🇸",
-   "article_url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
-   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg",
-   "image_query": "prime numbers math puzzle",
-   "body": [
-    "A person and a smart computer solved a giant math puzzle!",
-    "The puzzle is called the Riemann hypothesis.",
-    "It is all about prime numbers.",
-    "Prime numbers are 2, 3, 5, 7 and 11.",
-    "People tried this puzzle for 167 years.",
-    "Now math experts say the answer is right!"
-   ],
-   "glossary": {
-    "Riemann": {
-     "say": "REE-mahn",
-     "def": "The name of the mathematician who made this puzzle.",
-     "zh": "黎曼"
-    },
-    "hypothesis": {
-     "say": "hy-POTH-ih-sis",
-     "def": "A guess about what is true, that people try to prove.",
-     "zh": "猜想"
-    },
-    "prime": {
-     "say": "PRY-m",
-     "def": "A number you can only divide by 1 and itself, like 2, 3 and 5.",
-     "zh": "質數"
-    },
-    "puzzle": {
-     "say": "PUZ-ul",
-     "def": "A hard question that is fun to figure out, like a game for your brain.",
-     "zh": "謎題"
-    },
-    "experts": {
-     "say": "EK-spurts",
-     "def": "People who know a lot about one thing.",
-     "zh": "專家"
-    }
-   },
-   "fun_fact": "A helper computer called Claude checked the answer with special math software, and the person worked with it for six weeks.",
-   "image": "assets/2026-12-20/4-a-smart-computer-solves-a-math-puzzle.jpg"
-  },
-  {
-   "headline": "Giant Crocodiles Go Home!",
-   "emoji": "🐊",
-   "place": "Colombia",
-   "flag": "🇨🇴",
-   "article_url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-   "image_query": "Orinoco crocodile river",
-   "body": [
-    "Big crocodiles are going back to a river in Colombia!",
-    "They are Orinoco crocodiles, and they almost disappeared.",
-    "Scientists took care of them for 15 years.",
-    "Now 19 big crocodiles are free in the river again.",
-    "Each one weighs more than 550 pounds!",
-    "People call it a miracle."
-   ],
-   "glossary": {
-    "crocodiles": {
-     "say": "KROK-oh-dylez",
-     "def": "Big reptiles with long mouths and sharp teeth. They live near water.",
-     "zh": "鱷魚"
-    },
-    "Colombia": {
-     "say": "koh-LUM-bee-uh",
-     "def": "A country in South America.",
-     "zh": "哥倫比亞"
-    },
-    "Orinoco": {
-     "say": "or-ih-NOH-koh",
-     "def": "The name of a big river in South America, and of the crocodiles that live there.",
-     "zh": "奧里諾科"
-    },
-    "disappeared": {
-     "say": "dis-uh-PEERD",
-     "def": "Gone. Not there anymore.",
-     "zh": "消失"
-    },
-    "pounds": {
-     "say": "POWNDZ",
-     "def": "How we count how heavy something is. A big bag of rice is about 10 pounds.",
-     "zh": "磅"
-    }
-   },
-   "fun_fact": "The crocodiles flew part of the way home in a big air force plane!",
-   "image": "assets/2026-12-20/5-giant-crocodiles-go-home.jpg"
-  },
-  {
-   "headline": "Twin Baby Donkeys Are Here!",
-   "emoji": "🐴",
-   "place": "Wales",
-   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/cqm2lde930mwo",
-   "image_query": "donkey with twin foals",
-   "body": [
-    "A donkey in Wales had a big surprise!",
-    "She gave birth to twin baby donkeys.",
-    "Twin donkeys are very rare.",
-    "The twins are called Holly and Ivy.",
-    "Mum and her twins are doing great!",
-    "It is a Christmas miracle, says their owner."
-   ],
-   "glossary": {
-    "donkey": {
-     "say": "DON-kee",
-     "def": "An animal like a small horse, with long ears.",
-     "zh": "驢"
-    },
-    "Wales": {
-     "say": "waylz",
-     "def": "A small country next to England.",
-     "zh": "威爾斯"
-    },
-    "twins": {
-     "say": "TWINZ",
-     "def": "Two babies born at the same time to the same mother.",
-     "zh": "雙胞胎"
-    },
-    "rare": {
-     "say": "RAIR",
-     "def": "Very special because there are only a few.",
-     "zh": "罕見"
-    },
-    "miracle": {
-     "say": "MEER-uh-kul",
-     "def": "A wonderful thing that is hard to believe.",
-     "zh": "奇蹟"
-    }
-   },
-   "fun_fact": "Donkey twins are so rare that usually only one of them lives.",
-   "image": "assets/2026-12-20/6-twin-baby-donkeys-are-here.jpg"
+   "fun_fact": "One star cloud is nicknamed the Christmas Tree Nebula, and a red-nosed reindeer shape is in the sky too.",
+   "image": "assets/2026-12-21/6-stars-make-a-christmas-tree.jpg"
   }
  ]
 }

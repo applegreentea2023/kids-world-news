@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-21",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Today Is the Shortest Day!",
+   "A Big Bright Moon for Christmas!",
+   "A True Blue Rose Grows!",
+   "Why Do Dogs Make That Cute Face?",
+   "5,000 Drones Light Up Hong Kong!",
+   "Stars Make a Christmas Tree!"
+  ],
+  "emoji": [
+   "🎄",
+   "🌕",
+   "🌹",
+   "🐶",
+   "🎆",
+   "🎄"
+  ]
+ },
+ {
   "date": "2026-12-20",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, India, Wales, Colombia, and space",
@@ -270,27 +291,6 @@
    "🐱",
    "🎓",
    "🛵"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "A Spaceship Bites a Space Rock!",
-   "A Toy Surprise Inside Sweets!",
-   "Otters Are Back in the Rivers!",
-   "Four Goats, One Tiny Jumper!",
-   "A Marathon Run in Space!",
-   "A Volcano Turned Green Again!"
-  ],
-  "emoji": [
-   "🚀",
-   "🍬",
-   "🦦",
-   "🐐",
-   "🏃",
-   "🌋"
   ]
  }
 ]

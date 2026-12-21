@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-21</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Monday, 21 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Today Is the Shortest Day!. Today is the winter solstice. It is the shortest day of the year. The night is the longest. Earth is tilted away from the Sun. In the UK, people gather at Stonehenge. They watch the sun rise and cheer. After today, the days grow longer again." data-audio="assets/2026-12-21/audio/s1-13a64857.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-21/1-today-is-the-shortest-day.jpg" alt="Today Is the Shortest Day!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇬🇧</span><span>United Kingdom</span></div>
+      </div>
+      <div class="body">
+        <h2>🎄 Today Is the Shortest Day!</h2>
+        <p class="txt">Today is the winter <span class="word" data-w="solstice">solstice</span>.</p><p class="txt">It is the shortest day of the year.</p><p class="txt">The night is the longest.</p><p class="txt">Earth is <span class="word" data-w="tilted">tilted</span> away from the Sun.</p><p class="txt">In the UK, people <span class="word" data-w="gather">gather</span> at <span class="word" data-w="Stonehenge">Stonehenge</span>.</p><p class="txt">They watch the sun rise and cheer.</p><p class="txt">After today, the days grow longer again.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Last year, about 8,500 people came to Stonehenge to watch the winter solstice sunrise.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6233lvxrr07o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Big Bright Moon for Christmas!. A supermoon is coming! It is the year&#x27;s last full moon. It will look bigger and brighter. It will be the closest to Earth in eight years. It shines brightest just before Christmas Eve. Look up at the sky on Christmas Eve night!" data-audio="assets/2026-12-21/audio/s2-09d13a81.mp3">
+      <div class="photo">
+        <img src="../assets/placeholder.svg" alt="A Big Bright Moon for Christmas!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🌍</span><span>Earth</span></div>
+      </div>
+      <div class="body">
+        <h2>🌕 A Big Bright Moon for Christmas!</h2>
+        <p class="txt">A <span class="word" data-w="supermoon">supermoon</span> is coming!</p><p class="txt">It is the year&#x27;s last <span class="word" data-w="full moon">full moon</span>.</p><p class="txt">It will look bigger and brighter.</p><p class="txt">It will be the <span class="word" data-w="closest">closest</span> to Earth in eight years.</p><p class="txt">It shines <span class="word" data-w="brightest">brightest</span> just before Christmas Eve.</p><p class="txt">Look up at the sky on Christmas Eve night!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> It is the closest full moon to Earth in eight years, peaking just before Christmas Eve.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="A True Blue Rose Grows!. Scientists in Japan made a blue rose. For a long time, people wanted a real blue flower. Blue paint was not enough. The scientists added helper molecules too. Now the rose blooms a soft violet-blue. It is a dream that came true!" data-audio="assets/2026-12-21/audio/s3-934ae718.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-21/3-a-true-blue-rose-grows.jpg" alt="A True Blue Rose Grows!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇯🇵</span><span>Japan</span></div>
+      </div>
+      <div class="body">
+        <h2>🌹 A True Blue Rose Grows!</h2>
+        <p class="txt"><span class="word" data-w="Scientists">Scientists</span> in <span class="word" data-w="Japan">Japan</span> made a blue rose.</p><p class="txt">For a long time, people wanted a real blue flower.</p><p class="txt">Blue paint was not enough.</p><p class="txt">The scientists added helper <span class="word" data-w="molecules">molecules</span> too.</p><p class="txt">Now the rose <span class="word" data-w="blooms">blooms</span> a soft violet-blue.</p><p class="txt">It is a dream that came true!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The scientists had to add colorless helper molecules, not just blue color, to make the rose turn blue.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.snexplores.org/article/true-blue-rose-flower-genes" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Why Do Dogs Make That Cute Face?. Do you love a puppy&#x27;s cute face? Scientists want to know why dogs make it. Dogs pull a special look that melts our hearts. Researchers want retriever owners to help. They will find out when dogs learn this look. It may be a trick to get treats!" data-audio="assets/2026-12-21/audio/s4-6b019eab.mp3">
+      <div class="photo">
+        <img src="../assets/placeholder.svg" alt="Why Do Dogs Make That Cute Face?" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇬🇧</span><span>United Kingdom</span></div>
+      </div>
+      <div class="body">
+        <h2>🐶 Why Do Dogs Make That Cute Face?</h2>
+        <p class="txt">Do you love a puppy&#x27;s cute face?</p><p class="txt">Scientists want to know why dogs make it.</p><p class="txt">Dogs pull a special look that <span class="word" data-w="melts">melts</span> our hearts.</p><p class="txt"><span class="word" data-w="Researchers">Researchers</span> want <span class="word" data-w="retriever">retriever</span> owners to help.</p><p class="txt">They will find out when dogs learn this look.</p><p class="txt">It may be a trick to get <span class="word" data-w="treats">treats</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Researchers want retriever owners to help them find out at what age dogs start to pull the cute look.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="5,000 Drones Light Up Hong Kong!. A big drone show is coming to Hong Kong! On December 30, 5,000 drones will fly. They will make pictures over the harbour. It is the first time so many drones fly together. On New Year&#x27;s Day, fireworks will join in. It will be a very bright party!" data-audio="assets/2026-12-21/audio/s5-19d92a85.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-21/5-5-000-drones-light-up-hong-kong.jpg" alt="5,000 Drones Light Up Hong Kong!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🎆 5,000 Drones Light Up Hong Kong!</h2>
+        <p class="txt">A big drone show is coming to Hong Kong!</p><p class="txt">On December 30, 5,000 <span class="word" data-w="drones">drones</span> will fly.</p><p class="txt">They will make pictures over the <span class="word" data-w="harbour">harbour</span>.</p><p class="txt">It is the first time so many drones fly <span class="word" data-w="together">together</span>.</p><p class="txt">On New Year&#x27;s Day, <span class="word" data-w="fireworks">fireworks</span> will join in.</p><p class="txt">It will be a very bright party!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The drone show at the Hung Hom harbourfront will use 5,000 drones for the first time on December 30.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1882209-20261220.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Stars Make a Christmas Tree!. NASA found festive shapes in space! Some stars look like a Christmas tree. Others look like a snow angel and a reindeer. The pictures come from the Chandra telescope. A nebula is a big cloud of gas and dust. Space says Merry Christmas too!" data-audio="assets/2026-12-21/audio/s6-5a2d3deb.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-21/6-stars-make-a-christmas-tree.jpg" alt="Stars Make a Christmas Tree!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🎄 Stars Make a Christmas Tree!</h2>
+        <p class="txt"><span class="word" data-w="NASA">NASA</span> found <span class="word" data-w="festive">festive</span> shapes in space!</p><p class="txt">Some stars look like a Christmas tree.</p><p class="txt">Others look like a snow angel and a <span class="word" data-w="reindeer">reindeer</span>.</p><p class="txt">The pictures come from the Chandra <span class="word" data-w="telescope">telescope</span>.</p><p class="txt">A <span class="word" data-w="nebula">nebula</span> is a big cloud of gas and dust.</p><p class="txt">Space says Merry Christmas too!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> One star cloud is nicknamed the Christmas Tree Nebula, and a red-nosed reindeer shape is in the sky too.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, BBC, NASA, Science News Explores, The Guardian, Good News Network<br>
+    Made for a six-year-old reader · Monday, 21 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"solstice": {"say": "SOL-stiss", "def": "The shortest or longest day of the year.", "zh": "冬至，一年中白天最短嘅一日", "audio": "assets/2026-12-21/audio/w-solstice-241725e3.mp3"}, "stonehenge": {"say": "STONE-henj", "def": "An old circle of big stones in England.", "zh": "英格蘭巨石陣", "audio": "assets/2026-12-21/audio/w-stonehenge-a8a52f0a.mp3"}, "tilted": {"say": "TIL-ted", "def": "Leaning to one side.", "zh": "傾斜", "audio": "assets/2026-12-21/audio/w-tilted-9eef6ba0.mp3"}, "gather": {"say": "GATH-er", "def": "To come together in one place.", "zh": "聚集", "audio": "assets/2026-12-21/audio/w-gather-0d52eb43.mp3"}, "supermoon": {"say": "SOO-per-moon", "def": "A full moon that looks extra big and bright.", "zh": "超級月亮", "audio": "assets/2026-12-21/audio/w-supermoon-f31e48d0.mp3"}, "full moon": {"say": "ful moon", "def": "The moon when it looks like a bright circle.", "zh": "滿月", "audio": "assets/2026-12-21/audio/w-full-moon-3dbb520b.mp3"}, "closest": {"say": "KLOH-sest", "def": "Nearest to something.", "zh": "最接近", "audio": "assets/2026-12-21/audio/w-closest-86132d44.mp3"}, "brightest": {"say": "BRY-test", "def": "Shining the most.", "zh": "最光亮", "audio": "assets/2026-12-21/audio/w-brightest-f5b6a34d.mp3"}, "scientists": {"say": "SY-en-tists", "def": "People who study the world and test ideas.", "zh": "科學家", "audio": "assets/2026-12-21/audio/w-scientists-0c755bbd.mp3"}, "japan": {"say": "juh-PAN", "def": "A country in Asia.", "zh": "日本", "audio": "assets/2026-12-21/audio/w-japan-63570896.mp3"}, "molecules": {"say": "MOL-uh-kyoolz", "def": "Tiny pieces that make up things.", "zh": "分子", "audio": "assets/2026-12-21/audio/w-molecules-3f912baa.mp3"}, "blooms": {"say": "bloomz", "def": "When a flower opens.", "zh": "開花", "audio": "assets/2026-12-21/audio/w-blooms-aba078b6.mp3"}, "violet": {"say": "VY-oh-let", "def": "A light purple color.", "zh": "淡紫色", "audio": "assets/2026-12-21/audio/w-violet-988603af.mp3"}, "puppy": {"say": "PUP-ee", "def": "A baby dog.", "zh": "小狗", "audio": "assets/2026-12-21/audio/w-puppy-0dd922c0.mp3"}, "melts": {"say": "melts", "def": "Makes soft, here means makes us feel very loving.", "zh": "融化，令我心軟", "audio": "assets/2026-12-21/audio/w-melts-ce90a365.mp3"}, "researchers": {"say": "REE-serch-ers", "def": "Scientists who look for answers.", "zh": "研究人員", "audio": "assets/2026-12-21/audio/w-researchers-c31fbe76.mp3"}, "retriever": {"say": "rih-TREE-ver", "def": "A kind of dog, like a golden dog.", "zh": "尋回犬", "audio": "assets/2026-12-21/audio/w-retriever-bf5e7cfb.mp3"}, "treats": {"say": "treets", "def": "Yummy snacks for dogs.", "zh": "零食", "audio": "assets/2026-12-21/audio/w-treats-bacb504e.mp3"}, "drones": {"say": "drohnz", "def": "Small flying machines with no pilot inside.", "zh": "無人機", "audio": "assets/2026-12-21/audio/w-drones-c0e5ff41.mp3"}, "harbour": {"say": "HAR-ber", "def": "A safe place on the sea where boats stop.", "zh": "海港", "audio": "assets/2026-12-21/audio/w-harbour-21433f01.mp3"}, "fireworks": {"say": "FY-er-wurks", "def": "Bright lights that burst in the sky.", "zh": "煙花", "audio": "assets/2026-12-21/audio/w-fireworks-b38fa595.mp3"}, "together": {"say": "tuh-GETH-er", "def": "With each other, all at once.", "zh": "一齊", "audio": "assets/2026-12-21/audio/w-together-24c7ae9e.mp3"}, "nasa": {"say": "NA-sa", "def": "The space group in America that sends rockets and telescopes.", "zh": "美國太空總署", "audio": "assets/2026-12-21/audio/w-nasa-b48f6728.mp3"}, "festive": {"say": "FES-tiv", "def": "Happy and like a holiday.", "zh": "有節日氣氛嘅", "audio": "assets/2026-12-21/audio/w-festive-1c5d6bcd.mp3"}, "reindeer": {"say": "RAYN-deer", "def": "A deer that pulls Santa's sleigh.", "zh": "馴鹿", "audio": "assets/2026-12-21/audio/w-reindeer-3806d1d8.mp3"}, "telescope": {"say": "TEL-eh-skohp", "def": "A big tube that looks at faraway things in space.", "zh": "望遠鏡", "audio": "assets/2026-12-21/audio/w-telescope-ec4898fd.mp3"}, "nebula": {"say": "NEB-yuh-luh", "def": "A big cloud of gas and dust in space.", "zh": "星雲", "audio": "assets/2026-12-21/audio/w-nebula-23a34209.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
