@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-22</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Tuesday, 22 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Who Is Sending That Space Signal?. Scientists hear a strange radio signal from a far star. The star is called GJ 725A and it is 11.5 light years away. Nobody knows what sends the signal. It might come from a hidden planet. A giant telescope called LOFAR caught the signal." data-audio="assets/2026-12-22/audio/s1-8d713e55.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/1-who-is-sending-that-space-signal.jpg" alt="Who Is Sending That Space Signal?" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🪐</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>📡 Who Is Sending That Space Signal?</h2>
+        <p class="txt">Scientists hear a strange radio <span class="word" data-w="signal">signal</span> from a far star.</p><p class="txt">The star is called <span class="word" data-w="GJ 725A">GJ 725A</span> and it is 11.5 <span class="word" data-w="light years">light years</span> away.</p><p class="txt">Nobody knows what sends the signal.</p><p class="txt">It might come from a hidden <span class="word" data-w="planet">planet</span>.</p><p class="txt">A giant telescope called <span class="word" data-w="LOFAR">LOFAR</span> caught the signal.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Radio signals are invisible waves. They can be made by people or naturally by stars and planets.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c8g46435w4e4o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Huge New Home for Nature!. A giant new nature reserve just opened in southern England. It covers almost 2,000 hectares of land. Colourful butterflies and wild orchids live there. More than 750,000 people can now enjoy this green space. Bigger and better places of nature help everyone." data-audio="assets/2026-12-22/audio/s2-84df3bdf.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/2-a-huge-new-home-for-nature.jpg" alt="A Huge New Home for Nature!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><span>England</span></div>
+      </div>
+      <div class="body">
+        <h2>🦋 A Huge New Home for Nature!</h2>
+        <p class="txt">A giant new nature <span class="word" data-w="reserve">reserve</span> just opened in southern <span class="word" data-w="England">England</span>.</p><p class="txt">It covers almost 2,000 <span class="word" data-w="hectares">hectares</span> of land.</p><p class="txt">Colourful <span class="word" data-w="butterflies">butterflies</span> and wild <span class="word" data-w="orchids">orchids</span> live there.</p><p class="txt">More than 750,000 people can now enjoy this green space.</p><p class="txt">Bigger and better places of nature help everyone.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The reserve joins more than 20 newly connected areas and 750 hectares of newly-protected land.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/ckr5gyvdy432o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Hot Pot Warms the Coldest Day!. Today is the winter solstice, the shortest day of the year. In Hong Kong, many families eat a big warm dinner together. Some people spend over HK$3,000 on hot pot food. They buy beef, seafood and vegetables for the feast. A hot pot meal is a warm way to share with family." data-audio="assets/2026-12-22/audio/s3-7b4329b1.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/3-hot-pot-warms-the-coldest-day.jpg" alt="Hot Pot Warms the Coldest Day!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🍲 Hot Pot Warms the Coldest Day!</h2>
+        <p class="txt">Today is the <span class="word" data-w="winter solstice">winter solstice</span>, the shortest day of the year.</p><p class="txt">In <span class="word" data-w="Hong Kong">Hong Kong</span>, many families eat a big warm dinner together.</p><p class="txt">Some people spend over HK$3,000 on <span class="word" data-w="hot pot">hot pot</span> food.</p><p class="txt">They buy beef, <span class="word" data-w="seafood">seafood</span> and vegetables for the <span class="word" data-w="feast">feast</span>.</p><p class="txt">A hot pot meal is a warm way to share with family.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> At Kowloon City Market, one vegetable seller said her business went up by 10 to 20 percent on Tuesday.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Kids&#x27; Drawings Light Up the City!. Children&#x27;s drawings now glow as Christmas lights in Prague. Little kids drew a reindeer, a snowman and Santa. The city copied their pictures into twelve big lights. The lights hang on busy streets for everyone to see. Kids&#x27; imaginations become part of their neighbourhood." data-audio="assets/2026-12-22/audio/s4-9f9b5410.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/4-kids-drawings-light-up-the-city.jpg" alt="Kids&#x27; Drawings Light Up the City!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇨🇿</span><span>Prague</span></div>
+      </div>
+      <div class="body">
+        <h2>🎨 Kids&#x27; Drawings Light Up the City!</h2>
+        <p class="txt">Children&#x27;s drawings now glow as <span class="word" data-w="Christmas">Christmas</span> lights in <span class="word" data-w="Prague">Prague</span>.</p><p class="txt">Little kids drew a <span class="word" data-w="reindeer">reindeer</span>, a <span class="word" data-w="snowman">snowman</span> and Santa.</p><p class="txt">The city copied their pictures into twelve big lights.</p><p class="txt">The lights hang on busy streets for everyone to see.</p><p class="txt">Kids&#x27; imaginations become part of their <span class="word" data-w="neighbourhood">neighbourhood</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Six of the light designs hang along Seifertova Street, one of the most important streets in the old district of Žižkov.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Solar Panels Float on Water!. Solar panels now float on a reservoir in Ohio, USA. They catch sunlight and make electricity for a water plant. The floating panels save lots of land. Cool water helps the panels stay cool in summer. The city hopes to save $10 million in energy costs." data-audio="assets/2026-12-22/audio/s5-7251faf5.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/5-solar-panels-float-on-water.jpg" alt="Solar Panels Float on Water!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇸</span><span>Ohio, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>☀️ Solar Panels Float on Water!</h2>
+        <p class="txt"><span class="word" data-w="solar">Solar</span> <span class="word" data-w="panels">panels</span> now float on a <span class="word" data-w="reservoir">reservoir</span> in <span class="word" data-w="Ohio">Ohio</span>, USA.</p><p class="txt">They catch sunlight and make <span class="word" data-w="electricity">electricity</span> for a water plant.</p><p class="txt">The floating panels save lots of land.</p><p class="txt">Cool water helps the panels stay cool in summer.</p><p class="txt">The city hopes to save $10 million in energy costs.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This 2 megawatt array uses only half the land of a normal solar farm and saved the city 3.5 acres for other projects.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Plastic Made From Air!. Scientists in Japan make plastic from the air. They use a gas called carbon dioxide from the air. They mix two liquids, and the mix turns into plastic. The plastic is hard, and you can recycle it. This could help clean the air and help the Earth." data-audio="assets/2026-12-22/audio/s6-870d7a61.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-22/6-plastic-made-from-air.jpg" alt="Plastic Made From Air!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇯🇵</span><span>Japan</span></div>
+      </div>
+      <div class="body">
+        <h2>♻️ Plastic Made From Air!</h2>
+        <p class="txt">Scientists in <span class="word" data-w="Japan">Japan</span> make <span class="word" data-w="plastic">plastic</span> from the air.</p><p class="txt">They use a gas called <span class="word" data-w="carbon dioxide">carbon dioxide</span> from the air.</p><p class="txt">They mix two <span class="word" data-w="liquids">liquids</span>, and the mix turns into plastic.</p><p class="txt">The plastic is hard, and you can <span class="word" data-w="recycle">recycle</span> it.</p><p class="txt">This could help clean the air and help the Earth.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The plastic can hold up to 19 percent carbon dioxide by weight, and it stays stable up to 140 degrees Celsius.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, BBC, Good News Network, The Guardian<br>
+    Made for a six-year-old reader · Tuesday, 22 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"signal": {"say": "SIG-nul", "def": "A sound or wave that carries a message through space.", "zh": "訊號，穿過太空傳送訊息嘅聲波", "audio": "assets/2026-12-22/audio/w-signal-9ee26a91.mp3"}, "gj 725a": {"say": "GEE-JAY seven-two-five-A", "def": "The name of the far star that sends the strange signal.", "zh": "發出奇怪訊號嗰顆遙遠恆星嘅名稱", "audio": "assets/2026-12-22/audio/w-gj-725a-ef27b62f.mp3"}, "light years": {"say": "LYTE yeers", "def": "The distance light travels in one year. It is a way to measure far places in space.", "zh": "光年，光行一年嘅距離，量度太空遠近", "audio": "assets/2026-12-22/audio/w-light-years-703888ab.mp3"}, "planet": {"say": "PLAN-et", "def": "A big round world that goes around a star.", "zh": "行星，繞住恆星轉嘅大圓世界", "audio": "assets/2026-12-22/audio/w-planet-c673b883.mp3"}, "lofar": {"say": "LOH-far", "def": "A giant radio telescope in Europe that listens to space.", "zh": "LOFAR，歐洲一座聽住太空嘅巨型射電望遠鏡", "audio": "assets/2026-12-22/audio/w-lofar-0435dfcd.mp3"}, "england": {"say": "ING-glund", "def": "A country in the United Kingdom in Europe.", "zh": "英格蘭，歐洲英國嘅一個地區", "audio": "assets/2026-12-22/audio/w-england-14f4988f.mp3"}, "reserve": {"say": "ree-ZURV", "def": "A safe place where nature, animals and plants are protected.", "zh": "保護區，保護大自然、動物同植物嘅地方", "audio": "assets/2026-12-22/audio/w-reserve-753d0e61.mp3"}, "hectares": {"say": "HEK-tairs", "def": "A way to measure big areas of land. One hectare is about as big as a football field.", "zh": "公頃，量度土地嘅單位，一公頃約等於一個足球場", "audio": "assets/2026-12-22/audio/w-hectares-f9c1fd5d.mp3"}, "orchids": {"say": "OR-kids", "def": "Beautiful wild flowers that grow in the ground.", "zh": "蘭花，喺地上生長嘅美麗野花", "audio": "assets/2026-12-22/audio/w-orchids-89d08f7c.mp3"}, "butterflies": {"say": "BUT-er-flyz", "def": "Insects with bright wings that fly around flowers.", "zh": "蝴蝶，有彩色翅膀、喺花叢飛嘅昆蟲", "audio": "assets/2026-12-22/audio/w-butterflies-2025f78c.mp3"}, "winter solstice": {"say": "WIN-ter sol-STIS", "def": "The shortest day of the year, when the night is longest.", "zh": "冬至，一年中日照最短、夜晚最長嘅一日", "audio": "assets/2026-12-22/audio/w-winter-solstice-a39a7f65.mp3"}, "hong kong": {"say": "HONG KONG", "def": "A busy city in Asia where many people live.", "zh": "香港，亞洲一個繁華城市", "audio": "assets/2026-12-22/audio/w-hong-kong-0c3f0c08.mp3"}, "hot pot": {"say": "HOT pot", "def": "A big pot of hot soup that everyone cooks food in together.", "zh": "火鍋，一大鍋熱湯，大家一齊煮嘢食", "audio": "assets/2026-12-22/audio/w-hot-pot-a7480965.mp3"}, "seafood": {"say": "SEE-food", "def": "Food from the sea, like fish and shrimps.", "zh": "海鮮，來自海裡嘅食物，好似魚同蝦", "audio": "assets/2026-12-22/audio/w-seafood-f1a64d8e.mp3"}, "feast": {"say": "FEEST", "def": "A big, special meal for many people.", "zh": "盛宴，好豐富嘅大餐", "audio": "assets/2026-12-22/audio/w-feast-17831aa7.mp3"}, "prague": {"say": "PRAHG", "def": "The capital city of the Czech Republic in Europe.", "zh": "布拉格，歐洲捷克共和國嘅首都", "audio": "assets/2026-12-22/audio/w-prague-4aa891df.mp3"}, "reindeer": {"say": "RAYN-deer", "def": "A big deer with large antlers that lives in cold places.", "zh": "馴鹿，生活喺寒冷地方、有大角嘅鹿", "audio": "assets/2026-12-22/audio/w-reindeer-3806d1d8.mp3"}, "snowman": {"say": "SNO-man", "def": "A shape made of snow that looks like a person.", "zh": "雪人，用雪堆成、似人嘅形狀", "audio": "assets/2026-12-22/audio/w-snowman-89563d79.mp3"}, "christmas": {"say": "KRIS-mus", "def": "A happy holiday in December when people give gifts.", "zh": "聖誕節，十二月交換禮物嘅快樂節日", "audio": "assets/2026-12-22/audio/w-christmas-f2f92b77.mp3"}, "neighbourhood": {"say": "NAY-ber-hood", "def": "The area where you live and the people around you.", "zh": "社區，你居住嘅地方同附近嘅人", "audio": "assets/2026-12-22/audio/w-neighbourhood-a12f1b18.mp3"}, "solar": {"say": "SO-lar", "def": "To do with the Sun, or power made from sunlight.", "zh": "太陽能，同太陽有關、用陽光造嘅能量", "audio": "assets/2026-12-22/audio/w-solar-40340e7f.mp3"}, "panels": {"say": "PAN-uls", "def": "Flat boards that catch sunlight and make electricity.", "zh": "太陽能板，吸收陽光製造電力嘅平板", "audio": "assets/2026-12-22/audio/w-panels-289719fc.mp3"}, "electricity": {"say": "ee-lek-TRIS-i-tee", "def": "Power that makes lights and machines work.", "zh": "電力，令電燈同機器運行嘅能量", "audio": "assets/2026-12-22/audio/w-electricity-e336dde0.mp3"}, "ohio": {"say": "oh-HY-oh", "def": "A state in the United States of America.", "zh": "俄亥俄州，美國一個州", "audio": "assets/2026-12-22/audio/w-ohio-a2add1b0.mp3"}, "reservoir": {"say": "REZ-er-vwahr", "def": "A big lake that stores water for people to use.", "zh": "水庫，儲存食水俾人用嘅大湖", "audio": "assets/2026-12-22/audio/w-reservoir-cc834e7c.mp3"}, "japan": {"say": "juh-PAN", "def": "An island country in Asia.", "zh": "日本，亞洲一個島國", "audio": "assets/2026-12-22/audio/w-japan-63570896.mp3"}, "carbon dioxide": {"say": "KAR-bun dy-OK-side", "def": "A gas in the air that plants use and that warms the Earth.", "zh": "二氧化碳，空氣中嘅氣體，會令地球變暖", "audio": "assets/2026-12-22/audio/w-carbon-dioxide-f4791572.mp3"}, "liquids": {"say": "LIK-wids", "def": "Things that pour and flow, like water.", "zh": "液體，會流動嘅嘢，好似水", "audio": "assets/2026-12-22/audio/w-liquids-8d41427b.mp3"}, "recycle": {"say": "ree-SY-kul", "def": "To use something again instead of throwing it away.", "zh": "回收再用，唔好掉咗而係再用", "audio": "assets/2026-12-22/audio/w-recycle-4d77f85d.mp3"}, "plastic": {"say": "PLAS-tik", "def": "A strong material that we use to make toys and bottles.", "zh": "塑膠，用嚟造玩具同樽嘅堅固物料", "audio": "assets/2026-12-22/audio/w-plastic-17169f29.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

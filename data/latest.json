@@ -1,264 +1,273 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, BBC, NASA, Science News Explores, The Guardian, Good News Network",
+ "credits": "RTHK, BBC, Good News Network, The Guardian",
  "stories": [
   {
-   "headline": "Today Is the Shortest Day!",
-   "emoji": "🎄",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6233lvxrr07o",
-   "image_query": "winter solstice Stonehenge sunrise",
-   "body": [
-    "Today is the winter solstice.",
-    "It is the shortest day of the year.",
-    "The night is the longest.",
-    "Earth is tilted away from the Sun.",
-    "In the UK, people gather at Stonehenge.",
-    "They watch the sun rise and cheer.",
-    "After today, the days grow longer again."
-   ],
-   "glossary": {
-    "solstice": {
-     "say": "SOL-stiss",
-     "def": "The shortest or longest day of the year.",
-     "zh": "冬至，一年中白天最短嘅一日"
-    },
-    "Stonehenge": {
-     "say": "STONE-henj",
-     "def": "An old circle of big stones in England.",
-     "zh": "英格蘭巨石陣"
-    },
-    "tilted": {
-     "say": "TIL-ted",
-     "def": "Leaning to one side.",
-     "zh": "傾斜"
-    },
-    "gather": {
-     "say": "GATH-er",
-     "def": "To come together in one place.",
-     "zh": "聚集"
-    }
-   },
-   "fun_fact": "Last year, about 8,500 people came to Stonehenge to watch the winter solstice sunrise.",
-   "image": "assets/2026-12-21/1-today-is-the-shortest-day.jpg"
-  },
-  {
-   "headline": "A Big Bright Moon for Christmas!",
-   "emoji": "🌕",
-   "place": "Earth",
-   "flag": "🌍",
-   "article_url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-   "image_query": "supermoon full moon night sky",
-   "body": [
-    "A supermoon is coming!",
-    "It is the year's last full moon.",
-    "It will look bigger and brighter.",
-    "It will be the closest to Earth in eight years.",
-    "It shines brightest just before Christmas Eve.",
-    "Look up at the sky on Christmas Eve night!"
-   ],
-   "glossary": {
-    "supermoon": {
-     "say": "SOO-per-moon",
-     "def": "A full moon that looks extra big and bright.",
-     "zh": "超級月亮"
-    },
-    "full moon": {
-     "say": "ful moon",
-     "def": "The moon when it looks like a bright circle.",
-     "zh": "滿月"
-    },
-    "closest": {
-     "say": "KLOH-sest",
-     "def": "Nearest to something.",
-     "zh": "最接近"
-    },
-    "brightest": {
-     "say": "BRY-test",
-     "def": "Shining the most.",
-     "zh": "最光亮"
-    }
-   },
-   "fun_fact": "It is the closest full moon to Earth in eight years, peaking just before Christmas Eve.",
-   "image": "assets/placeholder.svg"
-  },
-  {
-   "headline": "A True Blue Rose Grows!",
-   "emoji": "🌹",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-   "image_query": "blue rose flower",
-   "body": [
-    "Scientists in Japan made a blue rose.",
-    "For a long time, people wanted a real blue flower.",
-    "Blue paint was not enough.",
-    "The scientists added helper molecules too.",
-    "Now the rose blooms a soft violet-blue.",
-    "It is a dream that came true!"
-   ],
-   "glossary": {
-    "Scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study the world and test ideas.",
-     "zh": "科學家"
-    },
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "A country in Asia.",
-     "zh": "日本"
-    },
-    "molecules": {
-     "say": "MOL-uh-kyoolz",
-     "def": "Tiny pieces that make up things.",
-     "zh": "分子"
-    },
-    "blooms": {
-     "say": "bloomz",
-     "def": "When a flower opens.",
-     "zh": "開花"
-    },
-    "violet": {
-     "say": "VY-oh-let",
-     "def": "A light purple color.",
-     "zh": "淡紫色"
-    }
-   },
-   "fun_fact": "The scientists had to add colorless helper molecules, not just blue color, to make the rose turn blue.",
-   "image": "assets/2026-12-21/3-a-true-blue-rose-grows.jpg"
-  },
-  {
-   "headline": "Why Do Dogs Make That Cute Face?",
-   "emoji": "🐶",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
-   "image_query": "puppy dog eyes",
-   "body": [
-    "Do you love a puppy's cute face?",
-    "Scientists want to know why dogs make it.",
-    "Dogs pull a special look that melts our hearts.",
-    "Researchers want retriever owners to help.",
-    "They will find out when dogs learn this look.",
-    "It may be a trick to get treats!"
-   ],
-   "glossary": {
-    "puppy": {
-     "say": "PUP-ee",
-     "def": "A baby dog.",
-     "zh": "小狗"
-    },
-    "melts": {
-     "say": "melts",
-     "def": "Makes soft, here means makes us feel very loving.",
-     "zh": "融化，令我心軟"
-    },
-    "Researchers": {
-     "say": "REE-serch-ers",
-     "def": "Scientists who look for answers.",
-     "zh": "研究人員"
-    },
-    "retriever": {
-     "say": "rih-TREE-ver",
-     "def": "A kind of dog, like a golden dog.",
-     "zh": "尋回犬"
-    },
-    "treats": {
-     "say": "treets",
-     "def": "Yummy snacks for dogs.",
-     "zh": "零食"
-    }
-   },
-   "fun_fact": "Researchers want retriever owners to help them find out at what age dogs start to pull the cute look.",
-   "image": "assets/placeholder.svg"
-  },
-  {
-   "headline": "5,000 Drones Light Up Hong Kong!",
-   "emoji": "🎆",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882209-20261220.htm",
-   "image_query": "drone show night sky lights",
-   "body": [
-    "A big drone show is coming to Hong Kong!",
-    "On December 30, 5,000 drones will fly.",
-    "They will make pictures over the harbour.",
-    "It is the first time so many drones fly together.",
-    "On New Year's Day, fireworks will join in.",
-    "It will be a very bright party!"
-   ],
-   "glossary": {
-    "drones": {
-     "say": "drohnz",
-     "def": "Small flying machines with no pilot inside.",
-     "zh": "無人機"
-    },
-    "harbour": {
-     "say": "HAR-ber",
-     "def": "A safe place on the sea where boats stop.",
-     "zh": "海港"
-    },
-    "fireworks": {
-     "say": "FY-er-wurks",
-     "def": "Bright lights that burst in the sky.",
-     "zh": "煙花"
-    },
-    "together": {
-     "say": "tuh-GETH-er",
-     "def": "With each other, all at once.",
-     "zh": "一齊"
-    }
-   },
-   "fun_fact": "The drone show at the Hung Hom harbourfront will use 5,000 drones for the first time on December 30.",
-   "image": "assets/2026-12-21/5-5-000-drones-light-up-hong-kong.jpg"
-  },
-  {
-   "headline": "Stars Make a Christmas Tree!",
-   "emoji": "🎄",
+   "headline": "Who Is Sending That Space Signal?",
+   "emoji": "📡",
    "place": "Space",
    "flag": "🪐",
-   "article_url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-   "image_query": "Christmas tree nebula NASA",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c8g46435w4e4o",
+   "image_query": "radio telescope stars space",
    "body": [
-    "NASA found festive shapes in space!",
-    "Some stars look like a Christmas tree.",
-    "Others look like a snow angel and a reindeer.",
-    "The pictures come from the Chandra telescope.",
-    "A nebula is a big cloud of gas and dust.",
-    "Space says Merry Christmas too!"
+    "Scientists hear a strange radio signal from a far star.",
+    "The star is called GJ 725A and it is 11.5 light years away.",
+    "Nobody knows what sends the signal.",
+    "It might come from a hidden planet.",
+    "A giant telescope called LOFAR caught the signal."
    ],
    "glossary": {
-    "NASA": {
-     "say": "NA-sa",
-     "def": "The space group in America that sends rockets and telescopes.",
-     "zh": "美國太空總署"
+    "signal": {
+     "say": "SIG-nul",
+     "def": "A sound or wave that carries a message through space.",
+     "zh": "訊號，穿過太空傳送訊息嘅聲波"
     },
-    "festive": {
-     "say": "FES-tiv",
-     "def": "Happy and like a holiday.",
-     "zh": "有節日氣氛嘅"
+    "GJ 725A": {
+     "say": "GEE-JAY seven-two-five-A",
+     "def": "The name of the far star that sends the strange signal.",
+     "zh": "發出奇怪訊號嗰顆遙遠恆星嘅名稱"
+    },
+    "light years": {
+     "say": "LYTE yeers",
+     "def": "The distance light travels in one year. It is a way to measure far places in space.",
+     "zh": "光年，光行一年嘅距離，量度太空遠近"
+    },
+    "planet": {
+     "say": "PLAN-et",
+     "def": "A big round world that goes around a star.",
+     "zh": "行星，繞住恆星轉嘅大圓世界"
+    },
+    "LOFAR": {
+     "say": "LOH-far",
+     "def": "A giant radio telescope in Europe that listens to space.",
+     "zh": "LOFAR，歐洲一座聽住太空嘅巨型射電望遠鏡"
+    }
+   },
+   "fun_fact": "Radio signals are invisible waves. They can be made by people or naturally by stars and planets.",
+   "image": "assets/2026-12-22/1-who-is-sending-that-space-signal.jpg"
+  },
+  {
+   "headline": "A Huge New Home for Nature!",
+   "emoji": "🦋",
+   "place": "England",
+   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/ckr5gyvdy432o",
+   "image_query": "green hills countryside nature reserve",
+   "body": [
+    "A giant new nature reserve just opened in southern England.",
+    "It covers almost 2,000 hectares of land.",
+    "Colourful butterflies and wild orchids live there.",
+    "More than 750,000 people can now enjoy this green space.",
+    "Bigger and better places of nature help everyone."
+   ],
+   "glossary": {
+    "England": {
+     "say": "ING-glund",
+     "def": "A country in the United Kingdom in Europe.",
+     "zh": "英格蘭，歐洲英國嘅一個地區"
+    },
+    "reserve": {
+     "say": "ree-ZURV",
+     "def": "A safe place where nature, animals and plants are protected.",
+     "zh": "保護區，保護大自然、動物同植物嘅地方"
+    },
+    "hectares": {
+     "say": "HEK-tairs",
+     "def": "A way to measure big areas of land. One hectare is about as big as a football field.",
+     "zh": "公頃，量度土地嘅單位，一公頃約等於一個足球場"
+    },
+    "orchids": {
+     "say": "OR-kids",
+     "def": "Beautiful wild flowers that grow in the ground.",
+     "zh": "蘭花，喺地上生長嘅美麗野花"
+    },
+    "butterflies": {
+     "say": "BUT-er-flyz",
+     "def": "Insects with bright wings that fly around flowers.",
+     "zh": "蝴蝶，有彩色翅膀、喺花叢飛嘅昆蟲"
+    }
+   },
+   "fun_fact": "The reserve joins more than 20 newly connected areas and 750 hectares of newly-protected land.",
+   "image": "assets/2026-12-22/2-a-huge-new-home-for-nature.jpg"
+  },
+  {
+   "headline": "Hot Pot Warms the Coldest Day!",
+   "emoji": "🍲",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm",
+   "image_query": "hot pot food winter dinner",
+   "body": [
+    "Today is the winter solstice, the shortest day of the year.",
+    "In Hong Kong, many families eat a big warm dinner together.",
+    "Some people spend over HK$3,000 on hot pot food.",
+    "They buy beef, seafood and vegetables for the feast.",
+    "A hot pot meal is a warm way to share with family."
+   ],
+   "glossary": {
+    "winter solstice": {
+     "say": "WIN-ter sol-STIS",
+     "def": "The shortest day of the year, when the night is longest.",
+     "zh": "冬至，一年中日照最短、夜晚最長嘅一日"
+    },
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "A busy city in Asia where many people live.",
+     "zh": "香港，亞洲一個繁華城市"
+    },
+    "hot pot": {
+     "say": "HOT pot",
+     "def": "A big pot of hot soup that everyone cooks food in together.",
+     "zh": "火鍋，一大鍋熱湯，大家一齊煮嘢食"
+    },
+    "seafood": {
+     "say": "SEE-food",
+     "def": "Food from the sea, like fish and shrimps.",
+     "zh": "海鮮，來自海裡嘅食物，好似魚同蝦"
+    },
+    "feast": {
+     "say": "FEEST",
+     "def": "A big, special meal for many people.",
+     "zh": "盛宴，好豐富嘅大餐"
+    }
+   },
+   "fun_fact": "At Kowloon City Market, one vegetable seller said her business went up by 10 to 20 percent on Tuesday.",
+   "image": "assets/2026-12-22/3-hot-pot-warms-the-coldest-day.jpg"
+  },
+  {
+   "headline": "Kids' Drawings Light Up the City!",
+   "emoji": "🎨",
+   "place": "Prague",
+   "flag": "🇨🇿",
+   "article_url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+   "image_query": "christmas lights street decorations",
+   "body": [
+    "Children's drawings now glow as Christmas lights in Prague.",
+    "Little kids drew a reindeer, a snowman and Santa.",
+    "The city copied their pictures into twelve big lights.",
+    "The lights hang on busy streets for everyone to see.",
+    "Kids' imaginations become part of their neighbourhood."
+   ],
+   "glossary": {
+    "Prague": {
+     "say": "PRAHG",
+     "def": "The capital city of the Czech Republic in Europe.",
+     "zh": "布拉格，歐洲捷克共和國嘅首都"
     },
     "reindeer": {
      "say": "RAYN-deer",
-     "def": "A deer that pulls Santa's sleigh.",
-     "zh": "馴鹿"
+     "def": "A big deer with large antlers that lives in cold places.",
+     "zh": "馴鹿，生活喺寒冷地方、有大角嘅鹿"
     },
-    "telescope": {
-     "say": "TEL-eh-skohp",
-     "def": "A big tube that looks at faraway things in space.",
-     "zh": "望遠鏡"
+    "snowman": {
+     "say": "SNO-man",
+     "def": "A shape made of snow that looks like a person.",
+     "zh": "雪人，用雪堆成、似人嘅形狀"
     },
-    "nebula": {
-     "say": "NEB-yuh-luh",
-     "def": "A big cloud of gas and dust in space.",
-     "zh": "星雲"
+    "Christmas": {
+     "say": "KRIS-mus",
+     "def": "A happy holiday in December when people give gifts.",
+     "zh": "聖誕節，十二月交換禮物嘅快樂節日"
+    },
+    "neighbourhood": {
+     "say": "NAY-ber-hood",
+     "def": "The area where you live and the people around you.",
+     "zh": "社區，你居住嘅地方同附近嘅人"
     }
    },
-   "fun_fact": "One star cloud is nicknamed the Christmas Tree Nebula, and a red-nosed reindeer shape is in the sky too.",
-   "image": "assets/2026-12-21/6-stars-make-a-christmas-tree.jpg"
+   "fun_fact": "Six of the light designs hang along Seifertova Street, one of the most important streets in the old district of Žižkov.",
+   "image": "assets/2026-12-22/4-kids-drawings-light-up-the-city.jpg"
+  },
+  {
+   "headline": "Solar Panels Float on Water!",
+   "emoji": "☀️",
+   "place": "Ohio, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "image_query": "floating solar panels water",
+   "body": [
+    "Solar panels now float on a reservoir in Ohio, USA.",
+    "They catch sunlight and make electricity for a water plant.",
+    "The floating panels save lots of land.",
+    "Cool water helps the panels stay cool in summer.",
+    "The city hopes to save $10 million in energy costs."
+   ],
+   "glossary": {
+    "solar": {
+     "say": "SO-lar",
+     "def": "To do with the Sun, or power made from sunlight.",
+     "zh": "太陽能，同太陽有關、用陽光造嘅能量"
+    },
+    "panels": {
+     "say": "PAN-uls",
+     "def": "Flat boards that catch sunlight and make electricity.",
+     "zh": "太陽能板，吸收陽光製造電力嘅平板"
+    },
+    "electricity": {
+     "say": "ee-lek-TRIS-i-tee",
+     "def": "Power that makes lights and machines work.",
+     "zh": "電力，令電燈同機器運行嘅能量"
+    },
+    "Ohio": {
+     "say": "oh-HY-oh",
+     "def": "A state in the United States of America.",
+     "zh": "俄亥俄州，美國一個州"
+    },
+    "reservoir": {
+     "say": "REZ-er-vwahr",
+     "def": "A big lake that stores water for people to use.",
+     "zh": "水庫，儲存食水俾人用嘅大湖"
+    }
+   },
+   "fun_fact": "This 2 megawatt array uses only half the land of a normal solar farm and saved the city 3.5 acres for other projects.",
+   "image": "assets/2026-12-22/5-solar-panels-float-on-water.jpg"
+  },
+  {
+   "headline": "Plastic Made From Air!",
+   "emoji": "♻️",
+   "place": "Japan",
+   "flag": "🇯🇵",
+   "article_url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Plastic_bottles_before_processing.jpg/960px-Plastic_bottles_before_processing.jpg",
+   "image_query": "plastic bottles recycling",
+   "body": [
+    "Scientists in Japan make plastic from the air.",
+    "They use a gas called carbon dioxide from the air.",
+    "They mix two liquids, and the mix turns into plastic.",
+    "The plastic is hard, and you can recycle it.",
+    "This could help clean the air and help the Earth."
+   ],
+   "glossary": {
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "An island country in Asia.",
+     "zh": "日本，亞洲一個島國"
+    },
+    "carbon dioxide": {
+     "say": "KAR-bun dy-OK-side",
+     "def": "A gas in the air that plants use and that warms the Earth.",
+     "zh": "二氧化碳，空氣中嘅氣體，會令地球變暖"
+    },
+    "liquids": {
+     "say": "LIK-wids",
+     "def": "Things that pour and flow, like water.",
+     "zh": "液體，會流動嘅嘢，好似水"
+    },
+    "recycle": {
+     "say": "ree-SY-kul",
+     "def": "To use something again instead of throwing it away.",
+     "zh": "回收再用，唔好掉咗而係再用"
+    },
+    "plastic": {
+     "say": "PLAS-tik",
+     "def": "A strong material that we use to make toys and bottles.",
+     "zh": "塑膠，用嚟造玩具同樽嘅堅固物料"
+    }
+   },
+   "fun_fact": "The plastic can hold up to 19 percent carbon dioxide by weight, and it stays stable up to 140 degrees Celsius.",
+   "image": "assets/2026-12-22/6-plastic-made-from-air.jpg"
   }
  ]
 }
