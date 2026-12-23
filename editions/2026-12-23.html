@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-23</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Asia, the UK, and the world</div>
+    <div class="datepill">Wednesday, 23 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="200 Billion Packages a Year!. China sends 200 billion packages in one year. That is a brand-new record! The 200 billionth parcel is a computer part. A delivery van carries it far across the country. Five years ago, China sent only half as many packages." data-audio="assets/2026-12-23/audio/s1-25db636d.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/1-200-billion-packages-a-year.jpg" alt="200 Billion Packages a Year!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇳</span><span>China</span></div>
+      </div>
+      <div class="body">
+        <h2>📦 200 Billion Packages a Year!</h2>
+        <p class="txt"><span class="word" data-w="China">China</span> sends 200 billion <span class="word" data-w="packages">packages</span> in one year.</p><p class="txt">That is a brand-new <span class="word" data-w="record">record</span>!</p><p class="txt">The 200 billionth <span class="word" data-w="parcel">parcel</span> is a computer part.</p><p class="txt">A <span class="word" data-w="delivery">delivery</span> van carries it far across the country.</p><p class="txt">Five years ago, China sent only half as many packages.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The record parcel is a computer server that rode from Hangzhou to Inner Mongolia.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1882452-20261222.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Rocket Catches a Rocket!. Starship, the big rocket, comes home. Giant metal arms catch it high in the sky! This is the first time both rocket parts return. The spaceship can fly again. Next stop could be the Moon!" data-audio="assets/2026-12-23/audio/s2-dfd6a9f0.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/2-a-rocket-catches-a-rocket.jpg" alt="A Rocket Catches a Rocket!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇺🇸</span><span>Florida, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 A Rocket Catches a Rocket!</h2>
+        <p class="txt"><span class="word" data-w="Starship">Starship</span>, the big <span class="word" data-w="rocket">rocket</span>, comes home.</p><p class="txt">Giant metal <span class="word" data-w="arms">arms</span> catch it high in the sky!</p><p class="txt">This is the first time both rocket parts return.</p><p class="txt">The <span class="word" data-w="spaceship">spaceship</span> can fly again.</p><p class="txt">Next stop could be the <span class="word" data-w="Moon">Moon</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The rocket-catching arms are nicknamed &#x27;chopsticks&#x27;!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/videos/cq988yn96773o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="A New Calf at the Zoo!. London Zoo gets a cute new baby! The okapi calf is born just in time for Christmas. An okapi looks a bit like a zebra and a giraffe. It has stripes on its legs. Everyone calls it a festive bundle of joy." data-audio="assets/2026-12-23/audio/s3-981d3aa9.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/3-a-new-calf-at-the-zoo.jpg" alt="A New Calf at the Zoo!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇬🇧</span><span>London, UK</span></div>
+      </div>
+      <div class="body">
+        <h2>🦒 A New Calf at the Zoo!</h2>
+        <p class="txt"><span class="word" data-w="London">London</span> Zoo gets a cute new baby!</p><p class="txt">The <span class="word" data-w="okapi">okapi</span> <span class="word" data-w="calf">calf</span> is born just in time for Christmas.</p><p class="txt">An okapi looks a bit like a <span class="word" data-w="zebra">zebra</span> and a <span class="word" data-w="giraffe">giraffe</span>.</p><p class="txt">It has <span class="word" data-w="stripes">stripes</span> on its legs.</p><p class="txt">Everyone calls it a festive bundle of joy.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Okapi are cousins of giraffes, but their legs have zebra-style stripes.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/cwe8556xpm56o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Mistletoe Holds a Record!. Mistletoe breaks a world record! It has the biggest genome of any plant or animal. A genome is all the code inside a living thing. Mistletoe grows very slowly because it has so much code. People hang it up at Christmas." data-audio="assets/2026-12-23/audio/s4-52e290ba.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/4-mistletoe-holds-a-record.jpg" alt="Mistletoe Holds a Record!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇪🇺</span><span>Europe</span></div>
+      </div>
+      <div class="body">
+        <h2>🌿 Mistletoe Holds a Record!</h2>
+        <p class="txt"><span class="word" data-w="Mistletoe">Mistletoe</span> breaks a world <span class="word" data-w="record">record</span>!</p><p class="txt">It has the biggest <span class="word" data-w="genome">genome</span> of any <span class="word" data-w="plant">plant</span> or animal.</p><p class="txt">A genome is all the code inside a living thing.</p><p class="txt">Mistletoe grows very slowly because it has so much code.</p><p class="txt">People hang it up at <span class="word" data-w="Christmas">Christmas</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In many countries, people kiss under a mistletoe plant at Christmas.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Deer That Glow Like Rudolph!. White-tailed deer can glow a little! The glow happens at dusk, when the sun goes down. Humans usually cannot see it. But other deer can. It may help them find their friends in the dark." data-audio="assets/2026-12-23/audio/s5-bc84d27c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/5-deer-that-glow-like-rudolph.jpg" alt="Deer That Glow Like Rudolph!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🦌 Deer That Glow Like Rudolph!</h2>
+        <p class="txt">White-tailed <span class="word" data-w="deer">deer</span> can <span class="word" data-w="glow">glow</span> a little!</p><p class="txt">The glow happens at <span class="word" data-w="dusk">dusk</span>, when the sun goes down.</p><p class="txt"><span class="word" data-w="humans">Humans</span> usually cannot see it.</p><p class="txt">But other deer can.</p><p class="txt">It may help them find their friends in the <span class="word" data-w="dark">dark</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The deer&#x27;s soft glow is a little like the story of Rudolph&#x27;s shiny red nose!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Two Dogs Guard the Museum!. Two good dogs work at a museum. Their names are Tarlie and Stan. They sniff for tiny bugs that eat old clothes and feathers. The dogs have checked more than 25,000 things. They help keep the museum safe!" data-audio="assets/2026-12-23/audio/s6-126edc92.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-23/6-two-dogs-guard-the-museum.jpg" alt="Two Dogs Guard the Museum!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐕 Two Dogs Guard the Museum!</h2>
+        <p class="txt">Two good <span class="word" data-w="dogs">dogs</span> work at a <span class="word" data-w="museum">museum</span>.</p><p class="txt">Their names are Tarlie and Stan.</p><p class="txt">They <span class="word" data-w="sniff">sniff</span> for tiny <span class="word" data-w="bugs">bugs</span> that eat old clothes and <span class="word" data-w="feathers">feathers</span>.</p><p class="txt">The dogs have checked more than 25,000 things.</p><p class="txt">They help keep the museum safe!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Tarlie and Stan are trained to smell tiny bugs that could damage museum treasures.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, BBC, Smithsonian<br>
+    Made for a six-year-old reader · Wednesday, 23 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"china": {"say": "CHY-nuh", "def": "A big country in Asia where many people live.", "zh": "中國", "audio": "assets/2026-12-23/audio/w-china-f20261e8.mp3"}, "packages": {"say": "PA-kij-iz", "def": "Boxes that people send to each other in the mail.", "zh": "包裹", "audio": "assets/2026-12-23/audio/w-packages-e19a1c7f.mp3"}, "record": {"say": "REK-erd", "def": "The best or biggest result ever.", "zh": "紀錄", "audio": "assets/2026-12-23/audio/w-record-018bd8f0.mp3"}, "parcel": {"say": "PAR-sul", "def": "Another word for a package or box.", "zh": "包裹", "audio": "assets/2026-12-23/audio/w-parcel-87fc3229.mp3"}, "delivery": {"say": "dih-LIV-uh-ree", "def": "Bringing something to someone's door.", "zh": "送貨", "audio": "assets/2026-12-23/audio/w-delivery-408891c5.mp3"}, "starship": {"say": "STAR-ship", "def": "A very big rocket that SpaceX built.", "zh": "星艦火箭", "audio": "assets/2026-12-23/audio/w-starship-d90aea65.mp3"}, "rocket": {"say": "ROK-it", "def": "A machine that flies up into space.", "zh": "火箭", "audio": "assets/2026-12-23/audio/w-rocket-21ac83d0.mp3"}, "arms": {"say": "armz", "def": "Long parts that reach out to hold things.", "zh": "手臂", "audio": "assets/2026-12-23/audio/w-arms-d28aeee8.mp3"}, "spaceship": {"say": "SPAYS-ship", "def": "A craft that carries people or things to space.", "zh": "太空船", "audio": "assets/2026-12-23/audio/w-spaceship-a0f74f6b.mp3"}, "moon": {"say": "MOON", "def": "The round grey thing that shines in the night sky.", "zh": "月亮", "audio": "assets/2026-12-23/audio/w-moon-e3beb192.mp3"}, "london": {"say": "LUN-dun", "def": "A big city in the United Kingdom.", "zh": "倫敦", "audio": "assets/2026-12-23/audio/w-london-3423bebb.mp3"}, "okapi": {"say": "oh-KAH-pee", "def": "A forest animal with stripes like a zebra.", "zh": "㺢㹢狓（長頸鹿的近親）", "audio": "assets/2026-12-23/audio/w-okapi-93fb9f54.mp3"}, "calf": {"say": "kaf", "def": "A baby of some animals, like a cow or okapi.", "zh": "幼崽", "audio": "assets/2026-12-23/audio/w-calf-40a99607.mp3"}, "zebra": {"say": "ZEE-bruh", "def": "A striped animal that lives in Africa.", "zh": "斑馬", "audio": "assets/2026-12-23/audio/w-zebra-912e489c.mp3"}, "giraffe": {"say": "juh-RAF", "def": "A very tall animal with a long neck.", "zh": "長頸鹿", "audio": "assets/2026-12-23/audio/w-giraffe-4dbd50a7.mp3"}, "stripes": {"say": "stryps", "def": "Long lines of colour on something.", "zh": "條紋", "audio": "assets/2026-12-23/audio/w-stripes-5df2382e.mp3"}, "mistletoe": {"say": "MISS-ul-toh", "def": "A green plant that people hang up at Christmas.", "zh": "槲寄生（聖誕植物）", "audio": "assets/2026-12-23/audio/w-mistletoe-01c66631.mp3"}, "genome": {"say": "JEE-nohm", "def": "All the code inside a living thing that makes it grow.", "zh": "基因組", "audio": "assets/2026-12-23/audio/w-genome-d37dd3e1.mp3"}, "plant": {"say": "plant", "def": "A living thing like a flower or a tree.", "zh": "植物", "audio": "assets/2026-12-23/audio/w-plant-e4135f0a.mp3"}, "christmas": {"say": "KRIS-mus", "def": "A happy holiday on the 25th of December.", "zh": "聖誕節", "audio": "assets/2026-12-23/audio/w-christmas-f2f92b77.mp3"}, "deer": {"say": "deer", "def": "A wild animal with long legs and antlers.", "zh": "鹿", "audio": "assets/2026-12-23/audio/w-deer-e9a2448e.mp3"}, "glow": {"say": "gloh", "def": "To give off soft light.", "zh": "發光", "audio": "assets/2026-12-23/audio/w-glow-99640ca3.mp3"}, "dusk": {"say": "dusk", "def": "The time when the sun goes down and it gets dark.", "zh": "黃昏", "audio": "assets/2026-12-23/audio/w-dusk-da14319d.mp3"}, "humans": {"say": "HYOO-munz", "def": "People, like you and me.", "zh": "人類", "audio": "assets/2026-12-23/audio/w-humans-35aa7392.mp3"}, "dark": {"say": "dark", "def": "When there is little or no light.", "zh": "黑暗", "audio": "assets/2026-12-23/audio/w-dark-39890dd7.mp3"}, "museum": {"say": "myoo-ZEE-um", "def": "A building where old and precious things are kept for people to see.", "zh": "博物館", "audio": "assets/2026-12-23/audio/w-museum-1ba30cd5.mp3"}, "sniff": {"say": "snif", "def": "To smell something by breathing in through the nose.", "zh": "嗅聞", "audio": "assets/2026-12-23/audio/w-sniff-4593b1f5.mp3"}, "bugs": {"say": "bugz", "def": "Small insects.", "zh": "小蟲", "audio": "assets/2026-12-23/audio/w-bugs-158d5e36.mp3"}, "feathers": {"say": "FEH-therz", "def": "The soft light things that cover a bird's body.", "zh": "羽毛", "audio": "assets/2026-12-23/audio/w-feathers-38bbf6a6.mp3"}, "dogs": {"say": "dogz", "def": "Friendly animals that people keep as pets.", "zh": "狗", "audio": "assets/2026-12-23/audio/w-dogs-fb44dbf5.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

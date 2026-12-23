@@ -1,273 +1,277 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, BBC, Good News Network, The Guardian",
+ "sub": "Six true stories from Asia, the UK, and the world",
+ "credits": "RTHK, BBC, Smithsonian",
  "stories": [
   {
-   "headline": "Who Is Sending That Space Signal?",
-   "emoji": "📡",
-   "place": "Space",
-   "flag": "🪐",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c8g46435w4e4o",
-   "image_query": "radio telescope stars space",
+   "headline": "200 Billion Packages a Year!",
+   "emoji": "📦",
+   "place": "China",
+   "flag": "🇨🇳",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882452-20261222.htm",
+   "image_query": "delivery parcels boxes",
    "body": [
-    "Scientists hear a strange radio signal from a far star.",
-    "The star is called GJ 725A and it is 11.5 light years away.",
-    "Nobody knows what sends the signal.",
-    "It might come from a hidden planet.",
-    "A giant telescope called LOFAR caught the signal."
+    "China sends 200 billion packages in one year.",
+    "That is a brand-new record!",
+    "The 200 billionth parcel is a computer part.",
+    "A delivery van carries it far across the country.",
+    "Five years ago, China sent only half as many packages."
    ],
    "glossary": {
-    "signal": {
-     "say": "SIG-nul",
-     "def": "A sound or wave that carries a message through space.",
-     "zh": "訊號，穿過太空傳送訊息嘅聲波"
+    "China": {
+     "say": "CHY-nuh",
+     "def": "A big country in Asia where many people live.",
+     "zh": "中國"
     },
-    "GJ 725A": {
-     "say": "GEE-JAY seven-two-five-A",
-     "def": "The name of the far star that sends the strange signal.",
-     "zh": "發出奇怪訊號嗰顆遙遠恆星嘅名稱"
+    "packages": {
+     "say": "PA-kij-iz",
+     "def": "Boxes that people send to each other in the mail.",
+     "zh": "包裹"
     },
-    "light years": {
-     "say": "LYTE yeers",
-     "def": "The distance light travels in one year. It is a way to measure far places in space.",
-     "zh": "光年，光行一年嘅距離，量度太空遠近"
+    "record": {
+     "say": "REK-erd",
+     "def": "The best or biggest result ever.",
+     "zh": "紀錄"
     },
-    "planet": {
-     "say": "PLAN-et",
-     "def": "A big round world that goes around a star.",
-     "zh": "行星，繞住恆星轉嘅大圓世界"
+    "parcel": {
+     "say": "PAR-sul",
+     "def": "Another word for a package or box.",
+     "zh": "包裹"
     },
-    "LOFAR": {
-     "say": "LOH-far",
-     "def": "A giant radio telescope in Europe that listens to space.",
-     "zh": "LOFAR，歐洲一座聽住太空嘅巨型射電望遠鏡"
+    "delivery": {
+     "say": "dih-LIV-uh-ree",
+     "def": "Bringing something to someone's door.",
+     "zh": "送貨"
     }
    },
-   "fun_fact": "Radio signals are invisible waves. They can be made by people or naturally by stars and planets.",
-   "image": "assets/2026-12-22/1-who-is-sending-that-space-signal.jpg"
+   "fun_fact": "The record parcel is a computer server that rode from Hangzhou to Inner Mongolia.",
+   "image": "assets/2026-12-23/1-200-billion-packages-a-year.jpg"
   },
   {
-   "headline": "A Huge New Home for Nature!",
-   "emoji": "🦋",
-   "place": "England",
-   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/ckr5gyvdy432o",
-   "image_query": "green hills countryside nature reserve",
+   "headline": "A Rocket Catches a Rocket!",
+   "emoji": "🚀",
+   "place": "Florida, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+   "image_query": "Starship rocket launch",
    "body": [
-    "A giant new nature reserve just opened in southern England.",
-    "It covers almost 2,000 hectares of land.",
-    "Colourful butterflies and wild orchids live there.",
-    "More than 750,000 people can now enjoy this green space.",
-    "Bigger and better places of nature help everyone."
+    "Starship, the big rocket, comes home.",
+    "Giant metal arms catch it high in the sky!",
+    "This is the first time both rocket parts return.",
+    "The spaceship can fly again.",
+    "Next stop could be the Moon!"
    ],
    "glossary": {
-    "England": {
-     "say": "ING-glund",
-     "def": "A country in the United Kingdom in Europe.",
-     "zh": "英格蘭，歐洲英國嘅一個地區"
+    "Starship": {
+     "say": "STAR-ship",
+     "def": "A very big rocket that SpaceX built.",
+     "zh": "星艦火箭"
     },
-    "reserve": {
-     "say": "ree-ZURV",
-     "def": "A safe place where nature, animals and plants are protected.",
-     "zh": "保護區，保護大自然、動物同植物嘅地方"
+    "rocket": {
+     "say": "ROK-it",
+     "def": "A machine that flies up into space.",
+     "zh": "火箭"
     },
-    "hectares": {
-     "say": "HEK-tairs",
-     "def": "A way to measure big areas of land. One hectare is about as big as a football field.",
-     "zh": "公頃，量度土地嘅單位，一公頃約等於一個足球場"
+    "arms": {
+     "say": "armz",
+     "def": "Long parts that reach out to hold things.",
+     "zh": "手臂"
     },
-    "orchids": {
-     "say": "OR-kids",
-     "def": "Beautiful wild flowers that grow in the ground.",
-     "zh": "蘭花，喺地上生長嘅美麗野花"
+    "spaceship": {
+     "say": "SPAYS-ship",
+     "def": "A craft that carries people or things to space.",
+     "zh": "太空船"
     },
-    "butterflies": {
-     "say": "BUT-er-flyz",
-     "def": "Insects with bright wings that fly around flowers.",
-     "zh": "蝴蝶，有彩色翅膀、喺花叢飛嘅昆蟲"
+    "Moon": {
+     "say": "MOON",
+     "def": "The round grey thing that shines in the night sky.",
+     "zh": "月亮"
     }
    },
-   "fun_fact": "The reserve joins more than 20 newly connected areas and 750 hectares of newly-protected land.",
-   "image": "assets/2026-12-22/2-a-huge-new-home-for-nature.jpg"
+   "fun_fact": "The rocket-catching arms are nicknamed 'chopsticks'!",
+   "image": "assets/2026-12-23/2-a-rocket-catches-a-rocket.jpg"
   },
   {
-   "headline": "Hot Pot Warms the Coldest Day!",
-   "emoji": "🍲",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm",
-   "image_query": "hot pot food winter dinner",
+   "headline": "A New Calf at the Zoo!",
+   "emoji": "🦒",
+   "place": "London, UK",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cwe8556xpm56o",
+   "image_query": "okapi calf zoo",
    "body": [
-    "Today is the winter solstice, the shortest day of the year.",
-    "In Hong Kong, many families eat a big warm dinner together.",
-    "Some people spend over HK$3,000 on hot pot food.",
-    "They buy beef, seafood and vegetables for the feast.",
-    "A hot pot meal is a warm way to share with family."
+    "London Zoo gets a cute new baby!",
+    "The okapi calf is born just in time for Christmas.",
+    "An okapi looks a bit like a zebra and a giraffe.",
+    "It has stripes on its legs.",
+    "Everyone calls it a festive bundle of joy."
    ],
    "glossary": {
-    "winter solstice": {
-     "say": "WIN-ter sol-STIS",
-     "def": "The shortest day of the year, when the night is longest.",
-     "zh": "冬至，一年中日照最短、夜晚最長嘅一日"
+    "London": {
+     "say": "LUN-dun",
+     "def": "A big city in the United Kingdom.",
+     "zh": "倫敦"
     },
-    "Hong Kong": {
-     "say": "HONG KONG",
-     "def": "A busy city in Asia where many people live.",
-     "zh": "香港，亞洲一個繁華城市"
+    "okapi": {
+     "say": "oh-KAH-pee",
+     "def": "A forest animal with stripes like a zebra.",
+     "zh": "㺢㹢狓（長頸鹿的近親）"
     },
-    "hot pot": {
-     "say": "HOT pot",
-     "def": "A big pot of hot soup that everyone cooks food in together.",
-     "zh": "火鍋，一大鍋熱湯，大家一齊煮嘢食"
+    "calf": {
+     "say": "kaf",
+     "def": "A baby of some animals, like a cow or okapi.",
+     "zh": "幼崽"
     },
-    "seafood": {
-     "say": "SEE-food",
-     "def": "Food from the sea, like fish and shrimps.",
-     "zh": "海鮮，來自海裡嘅食物，好似魚同蝦"
+    "zebra": {
+     "say": "ZEE-bruh",
+     "def": "A striped animal that lives in Africa.",
+     "zh": "斑馬"
     },
-    "feast": {
-     "say": "FEEST",
-     "def": "A big, special meal for many people.",
-     "zh": "盛宴，好豐富嘅大餐"
+    "giraffe": {
+     "say": "juh-RAF",
+     "def": "A very tall animal with a long neck.",
+     "zh": "長頸鹿"
+    },
+    "stripes": {
+     "say": "stryps",
+     "def": "Long lines of colour on something.",
+     "zh": "條紋"
     }
    },
-   "fun_fact": "At Kowloon City Market, one vegetable seller said her business went up by 10 to 20 percent on Tuesday.",
-   "image": "assets/2026-12-22/3-hot-pot-warms-the-coldest-day.jpg"
+   "fun_fact": "Okapi are cousins of giraffes, but their legs have zebra-style stripes.",
+   "image": "assets/2026-12-23/3-a-new-calf-at-the-zoo.jpg"
   },
   {
-   "headline": "Kids' Drawings Light Up the City!",
-   "emoji": "🎨",
-   "place": "Prague",
-   "flag": "🇨🇿",
-   "article_url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-   "image_query": "christmas lights street decorations",
+   "headline": "Mistletoe Holds a Record!",
+   "emoji": "🌿",
+   "place": "Europe",
+   "flag": "🇪🇺",
+   "article_url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+   "image_query": "mistletoe plant berries",
    "body": [
-    "Children's drawings now glow as Christmas lights in Prague.",
-    "Little kids drew a reindeer, a snowman and Santa.",
-    "The city copied their pictures into twelve big lights.",
-    "The lights hang on busy streets for everyone to see.",
-    "Kids' imaginations become part of their neighbourhood."
+    "Mistletoe breaks a world record!",
+    "It has the biggest genome of any plant or animal.",
+    "A genome is all the code inside a living thing.",
+    "Mistletoe grows very slowly because it has so much code.",
+    "People hang it up at Christmas."
    ],
    "glossary": {
-    "Prague": {
-     "say": "PRAHG",
-     "def": "The capital city of the Czech Republic in Europe.",
-     "zh": "布拉格，歐洲捷克共和國嘅首都"
+    "Mistletoe": {
+     "say": "MISS-ul-toh",
+     "def": "A green plant that people hang up at Christmas.",
+     "zh": "槲寄生（聖誕植物）"
     },
-    "reindeer": {
-     "say": "RAYN-deer",
-     "def": "A big deer with large antlers that lives in cold places.",
-     "zh": "馴鹿，生活喺寒冷地方、有大角嘅鹿"
+    "genome": {
+     "say": "JEE-nohm",
+     "def": "All the code inside a living thing that makes it grow.",
+     "zh": "基因組"
     },
-    "snowman": {
-     "say": "SNO-man",
-     "def": "A shape made of snow that looks like a person.",
-     "zh": "雪人，用雪堆成、似人嘅形狀"
+    "record": {
+     "say": "REK-erd",
+     "def": "The best or biggest result ever.",
+     "zh": "紀錄"
+    },
+    "plant": {
+     "say": "plant",
+     "def": "A living thing like a flower or a tree.",
+     "zh": "植物"
     },
     "Christmas": {
      "say": "KRIS-mus",
-     "def": "A happy holiday in December when people give gifts.",
-     "zh": "聖誕節，十二月交換禮物嘅快樂節日"
-    },
-    "neighbourhood": {
-     "say": "NAY-ber-hood",
-     "def": "The area where you live and the people around you.",
-     "zh": "社區，你居住嘅地方同附近嘅人"
+     "def": "A happy holiday on the 25th of December.",
+     "zh": "聖誕節"
     }
    },
-   "fun_fact": "Six of the light designs hang along Seifertova Street, one of the most important streets in the old district of Žižkov.",
-   "image": "assets/2026-12-22/4-kids-drawings-light-up-the-city.jpg"
+   "fun_fact": "In many countries, people kiss under a mistletoe plant at Christmas.",
+   "image": "assets/2026-12-23/4-mistletoe-holds-a-record.jpg"
   },
   {
-   "headline": "Solar Panels Float on Water!",
-   "emoji": "☀️",
-   "place": "Ohio, USA",
+   "headline": "Deer That Glow Like Rudolph!",
+   "emoji": "🦌",
+   "place": "USA",
    "flag": "🇺🇸",
-   "article_url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-   "image_query": "floating solar panels water",
+   "article_url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+   "image_query": "white-tailed deer twilight",
    "body": [
-    "Solar panels now float on a reservoir in Ohio, USA.",
-    "They catch sunlight and make electricity for a water plant.",
-    "The floating panels save lots of land.",
-    "Cool water helps the panels stay cool in summer.",
-    "The city hopes to save $10 million in energy costs."
+    "White-tailed deer can glow a little!",
+    "The glow happens at dusk, when the sun goes down.",
+    "Humans usually cannot see it.",
+    "But other deer can.",
+    "It may help them find their friends in the dark."
    ],
    "glossary": {
-    "solar": {
-     "say": "SO-lar",
-     "def": "To do with the Sun, or power made from sunlight.",
-     "zh": "太陽能，同太陽有關、用陽光造嘅能量"
+    "deer": {
+     "say": "deer",
+     "def": "A wild animal with long legs and antlers.",
+     "zh": "鹿"
     },
-    "panels": {
-     "say": "PAN-uls",
-     "def": "Flat boards that catch sunlight and make electricity.",
-     "zh": "太陽能板，吸收陽光製造電力嘅平板"
+    "glow": {
+     "say": "gloh",
+     "def": "To give off soft light.",
+     "zh": "發光"
     },
-    "electricity": {
-     "say": "ee-lek-TRIS-i-tee",
-     "def": "Power that makes lights and machines work.",
-     "zh": "電力，令電燈同機器運行嘅能量"
+    "dusk": {
+     "say": "dusk",
+     "def": "The time when the sun goes down and it gets dark.",
+     "zh": "黃昏"
     },
-    "Ohio": {
-     "say": "oh-HY-oh",
-     "def": "A state in the United States of America.",
-     "zh": "俄亥俄州，美國一個州"
+    "humans": {
+     "say": "HYOO-munz",
+     "def": "People, like you and me.",
+     "zh": "人類"
     },
-    "reservoir": {
-     "say": "REZ-er-vwahr",
-     "def": "A big lake that stores water for people to use.",
-     "zh": "水庫，儲存食水俾人用嘅大湖"
+    "dark": {
+     "say": "dark",
+     "def": "When there is little or no light.",
+     "zh": "黑暗"
     }
    },
-   "fun_fact": "This 2 megawatt array uses only half the land of a normal solar farm and saved the city 3.5 acres for other projects.",
-   "image": "assets/2026-12-22/5-solar-panels-float-on-water.jpg"
+   "fun_fact": "The deer's soft glow is a little like the story of Rudolph's shiny red nose!",
+   "image": "assets/2026-12-23/5-deer-that-glow-like-rudolph.jpg"
   },
   {
-   "headline": "Plastic Made From Air!",
-   "emoji": "♻️",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
-   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Plastic_bottles_before_processing.jpg/960px-Plastic_bottles_before_processing.jpg",
-   "image_query": "plastic bottles recycling",
+   "headline": "Two Dogs Guard the Museum!",
+   "emoji": "🐕",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+   "image_query": "dog sniffing museum",
    "body": [
-    "Scientists in Japan make plastic from the air.",
-    "They use a gas called carbon dioxide from the air.",
-    "They mix two liquids, and the mix turns into plastic.",
-    "The plastic is hard, and you can recycle it.",
-    "This could help clean the air and help the Earth."
+    "Two good dogs work at a museum.",
+    "Their names are Tarlie and Stan.",
+    "They sniff for tiny bugs that eat old clothes and feathers.",
+    "The dogs have checked more than 25,000 things.",
+    "They help keep the museum safe!"
    ],
    "glossary": {
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "An island country in Asia.",
-     "zh": "日本，亞洲一個島國"
+    "museum": {
+     "say": "myoo-ZEE-um",
+     "def": "A building where old and precious things are kept for people to see.",
+     "zh": "博物館"
     },
-    "carbon dioxide": {
-     "say": "KAR-bun dy-OK-side",
-     "def": "A gas in the air that plants use and that warms the Earth.",
-     "zh": "二氧化碳，空氣中嘅氣體，會令地球變暖"
+    "sniff": {
+     "say": "snif",
+     "def": "To smell something by breathing in through the nose.",
+     "zh": "嗅聞"
     },
-    "liquids": {
-     "say": "LIK-wids",
-     "def": "Things that pour and flow, like water.",
-     "zh": "液體，會流動嘅嘢，好似水"
+    "bugs": {
+     "say": "bugz",
+     "def": "Small insects.",
+     "zh": "小蟲"
     },
-    "recycle": {
-     "say": "ree-SY-kul",
-     "def": "To use something again instead of throwing it away.",
-     "zh": "回收再用，唔好掉咗而係再用"
+    "feathers": {
+     "say": "FEH-therz",
+     "def": "The soft light things that cover a bird's body.",
+     "zh": "羽毛"
     },
-    "plastic": {
-     "say": "PLAS-tik",
-     "def": "A strong material that we use to make toys and bottles.",
-     "zh": "塑膠，用嚟造玩具同樽嘅堅固物料"
+    "dogs": {
+     "say": "dogz",
+     "def": "Friendly animals that people keep as pets.",
+     "zh": "狗"
     }
    },
-   "fun_fact": "The plastic can hold up to 19 percent carbon dioxide by weight, and it stays stable up to 140 degrees Celsius.",
-   "image": "assets/2026-12-22/6-plastic-made-from-air.jpg"
+   "fun_fact": "Tarlie and Stan are trained to smell tiny bugs that could damage museum treasures.",
+   "image": "assets/2026-12-23/6-two-dogs-guard-the-museum.jpg"
   }
  ]
 }

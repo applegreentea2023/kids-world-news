@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-23",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Asia, the UK, and the world",
+  "headlines": [
+   "200 Billion Packages a Year!",
+   "A Rocket Catches a Rocket!",
+   "A New Calf at the Zoo!",
+   "Mistletoe Holds a Record!",
+   "Deer That Glow Like Rudolph!",
+   "Two Dogs Guard the Museum!"
+  ],
+  "emoji": [
+   "📦",
+   "🚀",
+   "🦒",
+   "🌿",
+   "🦌",
+   "🐕"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🏎️",
    "🪲",
    "🐝"
-  ]
- },
- {
-  "date": "2026-12-09",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Ten Cents for a Bottle!",
-   "A First Win in Shanghai!",
-   "A Fire Blob Loves Heat!",
-   "AI Bots Beat the Big Dragon!",
-   "Soap That Grows on Trees!",
-   "A Tree Made of Lights!"
-  ],
-  "emoji": [
-   "♻️",
-   "🏃",
-   "🔥",
-   "🐉",
-   "🧼",
-   "🎄"
   ]
  }
 ]
