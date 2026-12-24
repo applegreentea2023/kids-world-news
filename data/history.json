@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-24",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Two Horses Get Rescued!",
+   "Christmas in Japan!",
+   "A Robot Breaks a Record!",
+   "Old Treasure Found in Greece!",
+   "Big Fans Make Clean Power!",
+   "A Man Cleans the Beach!"
+  ],
+  "emoji": [
+   "🐴",
+   "🎄",
+   "🚀",
+   "🏛️",
+   "🌬️",
+   "♻️"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "h1": "News for Me!",
   "sub": "Six true stories from Asia, the UK, and the world",
@@ -270,27 +291,6 @@
    "📸",
    "🛰️",
    "🐎"
-  ]
- },
- {
-  "date": "2026-12-10",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "A New Dwarf Planet in Space!",
-   "Tiny Snakes Do Cartwheels!",
-   "Sleepy Mice Are Back in Wales!",
-   "A Teen Racer Wins Two Big Races!",
-   "A Beetle That Drinks Fog!",
-   "Wasps Remember Faces!"
-  ],
-  "emoji": [
-   "🪐",
-   "🐍",
-   "🐭",
-   "🏎️",
-   "🪲",
-   "🐝"
   ]
  }
 ]
