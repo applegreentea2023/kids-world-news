@@ -1,254 +1,294 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, BBC, NASA, Smithsonian, Good News Network",
+ "sub": "Six true stories from Hong Kong, Korea, and the world",
+ "credits": "RTHK, SCMP, BBC, NASA, Good News Network",
  "stories": [
   {
-   "headline": "Two Horses Get Rescued!",
-   "emoji": "🐴",
+   "headline": "100 Million Crabs on the Move!",
+   "emoji": "🦀",
+   "place": "Christmas Island",
+   "flag": "🇨🇽",
+   "article_url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+   "image_query": "red crab Christmas Island migration",
+   "body": [
+    "Red crabs live on Christmas Island.",
+    "Every year, millions of them walk to the sea.",
+    "This year, their big walk is late.",
+    "The weather is too dry, scientist Charlotte says.",
+    "The crabs only live on this one island.",
+    "Their babies grow in the sea!"
+   ],
+   "glossary": {
+    "Christmas Island": {
+     "say": "KRIS-mus EYE-land",
+     "def": "A small island far away in the sea, between Asia and Australia.",
+     "zh": "聖誕島（印度洋嘅小島）"
+    },
+    "millions": {
+     "say": "MIL-yunz",
+     "def": "A very, very big number.",
+     "zh": "數以百萬計"
+    },
+    "scientist": {
+     "say": "SY-en-tist",
+     "def": "A person who studies nature and asks questions.",
+     "zh": "科學家"
+    },
+    "Charlotte": {
+     "say": "SHAR-lut",
+     "def": "The scientist who watches the crabs on Christmas Island.",
+     "zh": "查洛蒂（科學家名字）"
+    },
+    "island": {
+     "say": "EYE-land",
+     "def": "Land with water all around it.",
+     "zh": "島嶼"
+    }
+   },
+   "fun_fact": "Scientist Charlotte gets up at 4 o'clock in the morning to watch the crabs walk to the sea!",
+   "image": "assets/2026-12-25/1-100-million-crabs-on-the-move.jpg"
+  },
+  {
+   "headline": "Otters Come Back to Seoul!",
+   "emoji": "🦦",
+   "place": "Seoul, South Korea",
+   "flag": "🇰🇷",
+   "article_url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "image_query": "Eurasian otter river",
+   "body": [
+    "Otters are coming back to Seoul!",
+    "In 2016, people saw one otter in the Han River.",
+    "By 2026, they counted 27.",
+    "For many years, no otter lived in the city.",
+    "Workers made the river banks green and quiet again.",
+    "Now the otters swim and play in the water."
+   ],
+   "glossary": {
+    "Seoul": {
+     "say": "SOHL",
+     "def": "The big city in South Korea where the otters came back.",
+     "zh": "首爾（韓國首都）"
+    },
+    "Han River": {
+     "say": "HAN RI-ver",
+     "def": "The big river that runs across Seoul.",
+     "zh": "漢江"
+    },
+    "otters": {
+     "say": "AH-terz",
+     "def": "Playful animals with long, slim bodies that swim and eat fish.",
+     "zh": "水獺"
+    },
+    "counted": {
+     "say": "KOWN-ted",
+     "def": "Found out how many there are.",
+     "zh": "數過"
+    },
+    "banks": {
+     "say": "BANKS",
+     "def": "The sides of a river.",
+     "zh": "河岸"
+    }
+   },
+   "fun_fact": "The city even turned an old rubbish dump into green parks full of trees.",
+   "image": "assets/placeholder.svg"
+  },
+  {
+   "headline": "Rock Island Needs a Ticket!",
+   "emoji": "🪨",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882702-20261224.htm",
-   "image_query": "horse in stable Hong Kong",
+   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Po_Pin_Chau_1.jpg/960px-Po_Pin_Chau_1.jpg",
+   "image_query": "Po Pin Chau hexagonal rock columns",
    "body": [
-    "A riding school in Hong Kong closed down.",
-    "Two horses got stuck.",
-    "Their names are Elmo and Doodle.",
-    "The Jockey Club came to help.",
-    "It will keep Doodle and give Elmo a safe place to stay."
+    "A famous rock island needs a ticket now.",
+    "Po Pin Chau is in Sai Kung, Hong Kong.",
+    "Visitors must book a free ticket before they go.",
+    "About 300 people came on Christmas Day.",
+    "New rule: if you book but do not come, you cannot book again for six months.",
+    "Hikers say this rule is fair."
    ],
    "glossary": {
-    "riding school": {
-     "say": "RY-ding skool",
-     "def": "A place where people learn to ride horses.",
-     "zh": "騎馬學校"
+    "Po Pin Chau": {
+     "say": "POH been jow",
+     "def": "A rocky island in Sai Kung, Hong Kong, famous for its tall rock columns.",
+     "zh": "破邊洲"
     },
-    "Jockey Club": {
-     "say": "JOK-ee klub",
-     "def": "A club in Hong Kong that loves and cares for horses.",
-     "zh": "香港賽馬會"
+    "Sai Kung": {
+     "say": "SIGH kung",
+     "def": "A part of Hong Kong with mountains, sea, and hiking paths.",
+     "zh": "西貢"
     },
-    "stuck": {
-     "say": "stuhk",
-     "def": "Unable to move or get away.",
-     "zh": "被困"
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "Our home city, full of busy streets and green hills.",
+     "zh": "香港"
     },
-    "safe": {
-     "say": "sayf",
-     "def": "Out of danger and well cared for.",
-     "zh": "安全"
+    "book": {
+     "say": "BOOK",
+     "def": "To save a place before you go, like a ticket.",
+     "zh": "預約"
+    },
+    "visitors": {
+     "say": "VI-zih-terz",
+     "def": "People who come to see a place.",
+     "zh": "遊客"
+    },
+    "fair": {
+     "say": "FAIR",
+     "def": "Right and good for everyone.",
+     "zh": "公平"
     }
    },
-   "fun_fact": "The club is caring for these horses even though they are not racehorses.",
-   "image": "assets/2026-12-24/1-two-horses-get-rescued.jpg"
+   "fun_fact": "Po Pin Chau is part of the High Island Geo Trail — a hiking path all about rocks.",
+   "image": "assets/2026-12-25/3-rock-island-needs-a-ticket.jpg"
   },
   {
-   "headline": "Christmas in Japan!",
-   "emoji": "🎄",
-   "place": "Japan",
-   "flag": "🇯🇵",
-   "article_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-   "image_query": "strawberry shortcake Christmas Japan",
-   "body": [
-    "People in Japan love Christmas too.",
-    "Many families eat fried chicken for dinner.",
-    "They order millions of buckets every year.",
-    "Strawberry cake is the favorite treat.",
-    "Bright lights shine all around the city."
-   ],
-   "glossary": {
-    "Japan": {
-     "say": "juh-PAN",
-     "def": "A country in Asia, near Hong Kong.",
-     "zh": "日本"
-    },
-    "fried": {
-     "say": "fryd",
-     "def": "Cooked in hot oil, like chicken.",
-     "zh": "炸"
-    },
-    "buckets": {
-     "say": "BUK-its",
-     "def": "Big containers that hold food, like a pail.",
-     "zh": "桶"
-    },
-    "strawberry cake": {
-     "say": "STRA-ber-ee kayk",
-     "def": "A soft sweet cake with strawberries and cream.",
-     "zh": "士多啤梨蛋糕"
-    }
-   },
-   "fun_fact": "Only about one in every 100 people in Japan is Christian, but Christmas is still a big celebration.",
-   "image": "assets/2026-12-24/2-christmas-in-japan.jpg"
-  },
-  {
-   "headline": "A Robot Breaks a Record!",
-   "emoji": "🚀",
-   "place": "Mars",
+   "headline": "Drones Will Fly on the Moon!",
+   "emoji": "🚁",
+   "place": "The Moon",
    "flag": "🪐",
-   "article_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "image_query": "Curiosity rover Mars selfie",
+   "article_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "image_query": "lunar drone Moon NASA concept",
    "body": [
-    "A little rover lives on Mars.",
-    "Its name is Curiosity.",
-    "It just broke a big record.",
-    "It has worked on Mars for more than ten years.",
-    "That is longer than any other rover.",
-    "It took a selfie to celebrate!"
+    "NASA is building drones for the Moon!",
+    "The little flyers will explore the Moon's South Pole.",
+    "Each drone is as heavy as a big motorbike.",
+    "Only one drone flies at a time.",
+    "They will take off in 2028.",
+    "A Mars helicopter called Ingenuity gave NASA the idea."
    ],
    "glossary": {
-    "rover": {
-     "say": "ROH-ver",
-     "def": "A robot car that drives on a planet.",
-     "zh": "探測車"
+    "NASA": {
+     "say": "NA-suh",
+     "def": "The space group in America that sends rockets and robots to space.",
+     "zh": "美國太空總署"
+    },
+    "drones": {
+     "say": "DROHNZ",
+     "def": "Flying machines with no pilot inside.",
+     "zh": "無人機"
+    },
+    "explore": {
+     "say": "ek-SPLOR",
+     "def": "To look around a new place and learn about it.",
+     "zh": "探索"
+    },
+    "South Pole": {
+     "say": "SOUTH POHL",
+     "def": "The very bottom part of the Moon.",
+     "zh": "（月球）南極"
+    },
+    "Ingenuity": {
+     "say": "in-juh-NOO-ih-tee",
+     "def": "A little helicopter that flew in the sky of Mars.",
+     "zh": "「機智號」（火星直升機）"
     },
     "Mars": {
-     "say": "marz",
-     "def": "A red planet far from Earth.",
+     "say": "MAHRZ",
+     "def": "The red planet far from Earth.",
      "zh": "火星"
-    },
-    "Curiosity": {
-     "say": "KYOOR-ee-OS-ih-tee",
-     "def": "The name of a NASA robot that explores Mars.",
-     "zh": "好奇號"
-    },
-    "record": {
-     "say": "REK-erd",
-     "def": "The best or longest score ever.",
-     "zh": "紀錄"
-    },
-    "selfie": {
-     "say": "SEL-fee",
-     "def": "A photo you take of yourself.",
-     "zh": "自拍"
     }
    },
-   "fun_fact": "Curiosity has been on Mars for over 5,000 Martian days, which is one more day than any other mission before it.",
-   "image": "assets/2026-12-24/3-a-robot-breaks-a-record.jpg"
+   "fun_fact": "Each MoonFall drone has six small rocket engines!",
+   "image": "assets/2026-12-25/4-drones-will-fly-on-the-moon.jpg"
   },
   {
-   "headline": "Old Treasure Found in Greece!",
-   "emoji": "🏛️",
-   "place": "Greece",
-   "flag": "🇬🇷",
-   "article_url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
-   "image_query": "ancient Greek pebble mosaic flowers",
+   "headline": "A Planet Loses Its Air!",
+   "emoji": "🔭",
+   "place": "Deep Space",
+   "flag": "🌌",
+   "article_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "image_query": "exoplanet atmosphere star",
    "body": [
-    "Old treasure found in Greece!",
-    "Archaeologists dug up a beautiful floor.",
-    "It is made of thousands of tiny pebbles.",
-    "It shows blooming flowers and lovely spirits.",
-    "The floor is in an old school.",
-    "A famous teacher named Aristotle taught there long ago."
+    "A faraway planet is losing its air!",
+    "The Hubble space telescope saw it.",
+    "The star pulls the gas with a giant magnet, like a straw.",
+    "The planet is as big as Neptune.",
+    "It goes around its star every eight days.",
+    "A year there is only eight days long!"
    ],
    "glossary": {
-    "Greece": {
-     "say": "grees",
-     "def": "A country in Europe with a long history.",
-     "zh": "希臘"
+    "planet": {
+     "say": "PLAN-it",
+     "def": "A big round world that goes around a star.",
+     "zh": "行星"
     },
-    "archaeologists": {
-     "say": "AR-kee-OL-uh-jists",
-     "def": "Scientists who dig up old things from the ground.",
-     "zh": "考古學家"
+    "Hubble": {
+     "say": "HUB-ul",
+     "def": "A giant space telescope that looks at faraway stars.",
+     "zh": "哈勃太空望遠鏡"
     },
-    "pebbles": {
-     "say": "PEB-ulz",
-     "def": "Small smooth stones.",
-     "zh": "鵝卵石"
+    "telescope": {
+     "say": "TEL-eh-skohp",
+     "def": "A tool that makes faraway things look big and close.",
+     "zh": "望遠鏡"
     },
-    "spirits": {
-     "say": "SPIR-its",
-     "def": "In this story, pretty flower fairies.",
-     "zh": "花仙子"
+    "gas": {
+     "say": "GAS",
+     "def": "Air-like stuff that you cannot see.",
+     "zh": "氣體"
     },
-    "Aristotle": {
-     "say": "AIR-is-tot-ul",
-     "def": "A very famous teacher from long ago in Greece.",
-     "zh": "亞里士多德"
+    "magnet": {
+     "say": "MAG-net",
+     "def": "Something that pulls other things to it.",
+     "zh": "磁石／磁力"
+    },
+    "Neptune": {
+     "say": "NEP-tyoon",
+     "def": "A big blue planet in our own sky.",
+     "zh": "海王星"
     }
    },
-   "fun_fact": "The floor was buried and saved when an old army knocked down the school more than 2,000 years ago.",
-   "image": "assets/2026-12-24/4-old-treasure-found-in-greece.jpg"
+   "fun_fact": "This planet is so far away that its light takes 140 years to reach Earth!",
+   "image": "assets/2026-12-25/5-a-planet-loses-its-air.jpg"
   },
   {
-   "headline": "Big Fans Make Clean Power!",
-   "emoji": "🌬️",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-   "image_query": "offshore wind turbines sea",
+   "headline": "An App Finds Old Trees!",
+   "emoji": "🌳",
+   "place": "The World",
+   "flag": "🌍",
+   "article_url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "image_query": "ancient giant sequoia tree",
    "body": [
-    "Big fans are turning in the sea by the UK.",
-    "They make electricity from wind.",
-    "They power one million homes.",
-    "This wind farm is the biggest on Earth.",
-    "When it is done, it will power even more."
+    "A new app knows where old trees grow!",
+    "Hidde made the app because he loves big trees.",
+    "Open the app, and it shows trees near you.",
+    "Some trees are 'worth a detour' — worth a special trip!",
+    "People already added thousands of trees.",
+    "Even the biggest sequoia trees are in the app!"
    ],
    "glossary": {
-    "UK": {
-     "say": "you-kay",
-     "def": "Short name for the United Kingdom, a country in Europe.",
-     "zh": "英國"
+    "app": {
+     "say": "AP",
+     "def": "A small program on a phone or tablet.",
+     "zh": "應用程式"
     },
-    "electricity": {
-     "say": "ih-lek-TRIS-ih-tee",
-     "def": "The power that turns on lights and machines.",
-     "zh": "電力"
+    "Hidde": {
+     "say": "HID-duh",
+     "def": "The man who made the app. He loves old trees.",
+     "zh": "希德（設計師名字）"
     },
-    "wind farm": {
-     "say": "wind fahrm",
-     "def": "A place with many big fans that make power from wind.",
-     "zh": "風力發電場"
+    "detour": {
+     "say": "DEE-tur",
+     "def": "An extra trip, just to see something special.",
+     "zh": "繞路／專程前往"
     },
-    "million": {
-     "say": "MIL-yun",
-     "def": "A very big number, like 1,000,000.",
-     "zh": "一百萬"
+    "thousands": {
+     "say": "THOW-sundz",
+     "def": "A very big number — ten hundred.",
+     "zh": "數以千計"
+    },
+    "sequoia": {
+     "say": "sih-KWOY-uh",
+     "def": "A giant tree that grows very tall and lives very long.",
+     "zh": "紅杉（巨樹）"
     }
    },
-   "fun_fact": "When all of its fans are ready, this wind farm will make enough power for 1.3 million homes.",
-   "image": "assets/2026-12-24/5-big-fans-make-clean-power.jpg"
-  },
-  {
-   "headline": "A Man Cleans the Beach!",
-   "emoji": "♻️",
-   "place": "Portugal",
-   "flag": "🇵🇹",
-   "article_url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-   "image_query": "plastic trash on beach cleanup",
-   "body": [
-    "A man walked along the coast of Portugal for seven years.",
-    "He picked up trash at the beach.",
-    "He found lots of plastic and old cigarettes.",
-    "He walked for hundreds of miles.",
-    "He did it to keep the sea clean."
-   ],
-   "glossary": {
-    "coast": {
-     "say": "kohst",
-     "def": "The land next to the sea.",
-     "zh": "海岸"
-    },
-    "Portugal": {
-     "say": "POR-chuh-gul",
-     "def": "A country in Europe beside the ocean.",
-     "zh": "葡萄牙"
-    },
-    "trash": {
-     "say": "trash",
-     "def": "Rubbish or litter that people throw away.",
-     "zh": "垃圾"
-    },
-    "plastic": {
-     "say": "PLAS-tik",
-     "def": "A strong material used to make bottles and toys.",
-     "zh": "塑膠"
-    }
-   },
-   "fun_fact": "He picked up about 1.6 tons of plastic, which is as heavy as a small car!",
-   "image": "assets/2026-12-24/6-a-man-cleans-the-beach.jpg"
+   "fun_fact": "The app already lists 608 old trees in US cities alone!",
+   "image": "assets/2026-12-25/6-an-app-finds-old-trees.jpg"
   }
  ]
 }

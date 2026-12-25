@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-25",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Korea, and the world",
+  "headlines": [
+   "100 Million Crabs on the Move!",
+   "Otters Come Back to Seoul!",
+   "Rock Island Needs a Ticket!",
+   "Drones Will Fly on the Moon!",
+   "A Planet Loses Its Air!",
+   "An App Finds Old Trees!"
+  ],
+  "emoji": [
+   "🦀",
+   "🦦",
+   "🪨",
+   "🚁",
+   "🔭",
+   "🌳"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🐊",
    "🪐",
    "🏃"
-  ]
- },
- {
-  "date": "2026-12-11",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "The World's Biggest Tunnel Machine!",
-   "Hong Kong Makes Tiny Computer Chips!",
-   "Four Kinds of Velociraptor!",
-   "Animals in Funny Photos Win Prizes!",
-   "Two Spacecraft Now Circle Mercury!",
-   "Horses Run Fast with a Fart Smell!"
-  ],
-  "emoji": [
-   "🚇",
-   "💻",
-   "🦖",
-   "📸",
-   "🛰️",
-   "🐎"
   ]
  }
 ]

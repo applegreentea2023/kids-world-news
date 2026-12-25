@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-25</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Korea, and the world</div>
+    <div class="datepill">Friday, 25 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="100 Million Crabs on the Move!. Red crabs live on Christmas Island. Every year, millions of them walk to the sea. This year, their big walk is late. The weather is too dry, scientist Charlotte says. The crabs only live on this one island. Their babies grow in the sea!" data-audio="assets/2026-12-25/audio/s1-1289ac0c.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-25/1-100-million-crabs-on-the-move.jpg" alt="100 Million Crabs on the Move!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇽</span><span>Christmas Island</span></div>
+      </div>
+      <div class="body">
+        <h2>🦀 100 Million Crabs on the Move!</h2>
+        <p class="txt">Red crabs live on <span class="word" data-w="Christmas Island">Christmas Island</span>.</p><p class="txt">Every year, <span class="word" data-w="millions">millions</span> of them walk to the sea.</p><p class="txt">This year, their big walk is late.</p><p class="txt">The weather is too dry, <span class="word" data-w="scientist">scientist</span> <span class="word" data-w="Charlotte">Charlotte</span> says.</p><p class="txt">The crabs only live on this one <span class="word" data-w="island">island</span>.</p><p class="txt">Their babies grow in the sea!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Scientist Charlotte gets up at 4 o&#x27;clock in the morning to watch the crabs walk to the sea!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/c96228krg7leo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Otters Come Back to Seoul!. Otters are coming back to Seoul! In 2016, people saw one otter in the Han River. By 2026, they counted 27. For many years, no otter lived in the city. Workers made the river banks green and quiet again. Now the otters swim and play in the water." data-audio="assets/2026-12-25/audio/s2-0e40b7b7.mp3">
+      <div class="photo">
+        <img src="../assets/placeholder.svg" alt="Otters Come Back to Seoul!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇰🇷</span><span>Seoul, South Korea</span></div>
+      </div>
+      <div class="body">
+        <h2>🦦 Otters Come Back to Seoul!</h2>
+        <p class="txt"><span class="word" data-w="otters">Otters</span> are coming back to <span class="word" data-w="Seoul">Seoul</span>!</p><p class="txt">In 2016, people saw one otter in the <span class="word" data-w="Han River">Han River</span>.</p><p class="txt">By 2026, they <span class="word" data-w="counted">counted</span> 27.</p><p class="txt">For many years, no otter lived in the city.</p><p class="txt">Workers made the river <span class="word" data-w="banks">banks</span> green and quiet again.</p><p class="txt">Now the otters swim and play in the water.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The city even turned an old rubbish dump into green parks full of trees.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Rock Island Needs a Ticket!. A famous rock island needs a ticket now. Po Pin Chau is in Sai Kung, Hong Kong. Visitors must book a free ticket before they go. About 300 people came on Christmas Day. New rule: if you book but do not come, you cannot book again for six months. Hikers say this rule is fair." data-audio="assets/2026-12-25/audio/s3-2c3df929.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-25/3-rock-island-needs-a-ticket.jpg" alt="Rock Island Needs a Ticket!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🪨 Rock Island Needs a Ticket!</h2>
+        <p class="txt">A famous rock island needs a ticket now.</p><p class="txt"><span class="word" data-w="Po Pin Chau">Po Pin Chau</span> is in <span class="word" data-w="Sai Kung">Sai Kung</span>, <span class="word" data-w="Hong Kong">Hong Kong</span>.</p><p class="txt"><span class="word" data-w="visitors">Visitors</span> must <span class="word" data-w="book">book</span> a free ticket before they go.</p><p class="txt">About 300 people came on Christmas Day.</p><p class="txt">New rule: if you book but do not come, you cannot book again for six months.</p><p class="txt">Hikers say this rule is <span class="word" data-w="fair">fair</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Po Pin Chau is part of the High Island Geo Trail — a hiking path all about rocks.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Drones Will Fly on the Moon!. NASA is building drones for the Moon! The little flyers will explore the Moon&#x27;s South Pole. Each drone is as heavy as a big motorbike. Only one drone flies at a time. They will take off in 2028. A Mars helicopter called Ingenuity gave NASA the idea." data-audio="assets/2026-12-25/audio/s4-82454c9f.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-25/4-drones-will-fly-on-the-moon.jpg" alt="Drones Will Fly on the Moon!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🪐</span><span>The Moon</span></div>
+      </div>
+      <div class="body">
+        <h2>🚁 Drones Will Fly on the Moon!</h2>
+        <p class="txt"><span class="word" data-w="NASA">NASA</span> is building <span class="word" data-w="drones">drones</span> for the Moon!</p><p class="txt">The little flyers will <span class="word" data-w="explore">explore</span> the Moon&#x27;s <span class="word" data-w="South Pole">South Pole</span>.</p><p class="txt">Each drone is as heavy as a big motorbike.</p><p class="txt">Only one drone flies at a time.</p><p class="txt">They will take off in 2028.</p><p class="txt">A <span class="word" data-w="Mars">Mars</span> helicopter called <span class="word" data-w="Ingenuity">Ingenuity</span> gave NASA the idea.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Each MoonFall drone has six small rocket engines!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Planet Loses Its Air!. A faraway planet is losing its air! The Hubble space telescope saw it. The star pulls the gas with a giant magnet, like a straw. The planet is as big as Neptune. It goes around its star every eight days. A year there is only eight days long!" data-audio="assets/2026-12-25/audio/s5-ee60ce43.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-25/5-a-planet-loses-its-air.jpg" alt="A Planet Loses Its Air!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🌌</span><span>Deep Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🔭 A Planet Loses Its Air!</h2>
+        <p class="txt">A faraway <span class="word" data-w="planet">planet</span> is losing its air!</p><p class="txt">The <span class="word" data-w="Hubble">Hubble</span> space <span class="word" data-w="telescope">telescope</span> saw it.</p><p class="txt">The star pulls the <span class="word" data-w="gas">gas</span> with a giant <span class="word" data-w="magnet">magnet</span>, like a straw.</p><p class="txt">The planet is as big as <span class="word" data-w="Neptune">Neptune</span>.</p><p class="txt">It goes around its star every eight days.</p><p class="txt">A year there is only eight days long!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This planet is so far away that its light takes 140 years to reach Earth!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="An App Finds Old Trees!. A new app knows where old trees grow! Hidde made the app because he loves big trees. Open the app, and it shows trees near you. Some trees are &#x27;worth a detour&#x27; — worth a special trip! People already added thousands of trees. Even the biggest sequoia trees are in the app!" data-audio="assets/2026-12-25/audio/s6-60b64bd4.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-25/6-an-app-finds-old-trees.jpg" alt="An App Finds Old Trees!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🌍</span><span>The World</span></div>
+      </div>
+      <div class="body">
+        <h2>🌳 An App Finds Old Trees!</h2>
+        <p class="txt">A new <span class="word" data-w="app">app</span> knows where old trees grow!</p><p class="txt"><span class="word" data-w="Hidde">Hidde</span> made the app because he loves big trees.</p><p class="txt">Open the app, and it shows trees near you.</p><p class="txt">Some trees are &#x27;worth a detour&#x27; — worth a special trip!</p><p class="txt">People already added <span class="word" data-w="thousands">thousands</span> of trees.</p><p class="txt">Even the biggest <span class="word" data-w="sequoia">sequoia</span> trees are in the app!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The app already lists 608 old trees in US cities alone!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, SCMP, BBC, NASA, Good News Network<br>
+    Made for a six-year-old reader · Friday, 25 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"christmas island": {"say": "KRIS-mus EYE-land", "def": "A small island far away in the sea, between Asia and Australia.", "zh": "聖誕島（印度洋嘅小島）", "audio": "assets/2026-12-25/audio/w-christmas-island-a89cace9.mp3"}, "millions": {"say": "MIL-yunz", "def": "A very, very big number.", "zh": "數以百萬計", "audio": "assets/2026-12-25/audio/w-millions-062ef129.mp3"}, "scientist": {"say": "SY-en-tist", "def": "A person who studies nature and asks questions.", "zh": "科學家", "audio": "assets/2026-12-25/audio/w-scientist-c8c8f972.mp3"}, "charlotte": {"say": "SHAR-lut", "def": "The scientist who watches the crabs on Christmas Island.", "zh": "查洛蒂（科學家名字）", "audio": "assets/2026-12-25/audio/w-charlotte-bfe8a48b.mp3"}, "island": {"say": "EYE-land", "def": "Land with water all around it.", "zh": "島嶼", "audio": "assets/2026-12-25/audio/w-island-7e0715fa.mp3"}, "seoul": {"say": "SOHL", "def": "The big city in South Korea where the otters came back.", "zh": "首爾（韓國首都）", "audio": "assets/2026-12-25/audio/w-seoul-9b254e96.mp3"}, "han river": {"say": "HAN RI-ver", "def": "The big river that runs across Seoul.", "zh": "漢江", "audio": "assets/2026-12-25/audio/w-han-river-4d13d1b3.mp3"}, "otters": {"say": "AH-terz", "def": "Playful animals with long, slim bodies that swim and eat fish.", "zh": "水獺", "audio": "assets/2026-12-25/audio/w-otters-091eec4b.mp3"}, "counted": {"say": "KOWN-ted", "def": "Found out how many there are.", "zh": "數過", "audio": "assets/2026-12-25/audio/w-counted-d9a5dbe7.mp3"}, "banks": {"say": "BANKS", "def": "The sides of a river.", "zh": "河岸", "audio": "assets/2026-12-25/audio/w-banks-77d37cdf.mp3"}, "po pin chau": {"say": "POH been jow", "def": "A rocky island in Sai Kung, Hong Kong, famous for its tall rock columns.", "zh": "破邊洲", "audio": "assets/2026-12-25/audio/w-po-pin-chau-1943e058.mp3"}, "sai kung": {"say": "SIGH kung", "def": "A part of Hong Kong with mountains, sea, and hiking paths.", "zh": "西貢", "audio": "assets/2026-12-25/audio/w-sai-kung-5e7488a2.mp3"}, "hong kong": {"say": "HONG KONG", "def": "Our home city, full of busy streets and green hills.", "zh": "香港", "audio": "assets/2026-12-25/audio/w-hong-kong-0c3f0c08.mp3"}, "book": {"say": "BOOK", "def": "To save a place before you go, like a ticket.", "zh": "預約", "audio": "assets/2026-12-25/audio/w-book-a4b4d777.mp3"}, "visitors": {"say": "VI-zih-terz", "def": "People who come to see a place.", "zh": "遊客", "audio": "assets/2026-12-25/audio/w-visitors-47500845.mp3"}, "fair": {"say": "FAIR", "def": "Right and good for everyone.", "zh": "公平", "audio": "assets/2026-12-25/audio/w-fair-e19707f9.mp3"}, "nasa": {"say": "NA-suh", "def": "The space group in America that sends rockets and robots to space.", "zh": "美國太空總署", "audio": "assets/2026-12-25/audio/w-nasa-b48f6728.mp3"}, "drones": {"say": "DROHNZ", "def": "Flying machines with no pilot inside.", "zh": "無人機", "audio": "assets/2026-12-25/audio/w-drones-c0e5ff41.mp3"}, "explore": {"say": "ek-SPLOR", "def": "To look around a new place and learn about it.", "zh": "探索", "audio": "assets/2026-12-25/audio/w-explore-3c831f99.mp3"}, "south pole": {"say": "SOUTH POHL", "def": "The very bottom part of the Moon.", "zh": "（月球）南極", "audio": "assets/2026-12-25/audio/w-south-pole-4183babe.mp3"}, "ingenuity": {"say": "in-juh-NOO-ih-tee", "def": "A little helicopter that flew in the sky of Mars.", "zh": "「機智號」（火星直升機）", "audio": "assets/2026-12-25/audio/w-ingenuity-f1554b6b.mp3"}, "mars": {"say": "MAHRZ", "def": "The red planet far from Earth.", "zh": "火星", "audio": "assets/2026-12-25/audio/w-mars-9031a6d0.mp3"}, "planet": {"say": "PLAN-it", "def": "A big round world that goes around a star.", "zh": "行星", "audio": "assets/2026-12-25/audio/w-planet-c673b883.mp3"}, "hubble": {"say": "HUB-ul", "def": "A giant space telescope that looks at faraway stars.", "zh": "哈勃太空望遠鏡", "audio": "assets/2026-12-25/audio/w-hubble-fbcaa310.mp3"}, "telescope": {"say": "TEL-eh-skohp", "def": "A tool that makes faraway things look big and close.", "zh": "望遠鏡", "audio": "assets/2026-12-25/audio/w-telescope-ec4898fd.mp3"}, "gas": {"say": "GAS", "def": "Air-like stuff that you cannot see.", "zh": "氣體", "audio": "assets/2026-12-25/audio/w-gas-89bc05e2.mp3"}, "magnet": {"say": "MAG-net", "def": "Something that pulls other things to it.", "zh": "磁石／磁力", "audio": "assets/2026-12-25/audio/w-magnet-24a2a01f.mp3"}, "neptune": {"say": "NEP-tyoon", "def": "A big blue planet in our own sky.", "zh": "海王星", "audio": "assets/2026-12-25/audio/w-neptune-1f91dc52.mp3"}, "app": {"say": "AP", "def": "A small program on a phone or tablet.", "zh": "應用程式", "audio": "assets/2026-12-25/audio/w-app-44713dde.mp3"}, "hidde": {"say": "HID-duh", "def": "The man who made the app. He loves old trees.", "zh": "希德（設計師名字）", "audio": "assets/2026-12-25/audio/w-hidde-905d3d6f.mp3"}, "detour": {"say": "DEE-tur", "def": "An extra trip, just to see something special.", "zh": "繞路／專程前往", "audio": "assets/2026-12-25/audio/w-detour-52f7db90.mp3"}, "thousands": {"say": "THOW-sundz", "def": "A very big number — ten hundred.", "zh": "數以千計", "audio": "assets/2026-12-25/audio/w-thousands-717444d6.mp3"}, "sequoia": {"say": "sih-KWOY-uh", "def": "A giant tree that grows very tall and lives very long.", "zh": "紅杉（巨樹）", "audio": "assets/2026-12-25/audio/w-sequoia-5fb44d2e.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
