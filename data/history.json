@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-26",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Thailand's Dinosaur Land!",
+   "Scientists Dive Deep!",
+   "Look Up! A Supermoon!",
+   "The Boy Who Gives Socks!",
+   "A Blue Rose at Last!",
+   "A Planet That Glows!"
+  ],
+  "emoji": [
+   "🦖",
+   "🚢",
+   "🌕",
+   "🧦",
+   "🌹",
+   "🪐"
+  ]
+ },
+ {
   "date": "2026-12-25",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Korea, and the world",
@@ -270,27 +291,6 @@
    "👗",
    "🚇",
    "🔬"
-  ]
- },
- {
-  "date": "2026-12-12",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "A Baby Elephant Rescue!",
-   "A Story as Long as Buses!",
-   "Neil the Seal Visits Town!",
-   "A Crocodile as Small as a Cat!",
-   "A New Tiny Planet Found!",
-   "Run a Marathon in Space!"
-  ],
-  "emoji": [
-   "🐘",
-   "📜",
-   "🦭",
-   "🐊",
-   "🪐",
-   "🏃"
   ]
  }
 ]

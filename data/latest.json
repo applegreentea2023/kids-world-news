@@ -1,295 +1,238 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Korea, and the world",
- "credits": "RTHK, SCMP, BBC, NASA, Good News Network",
+ "sub": "Six true stories from Hong Kong, Asia, and the world",
+ "credits": "RTHK, CNA, BBC, Science News Explores, Good News Network",
  "stories": [
   {
-   "headline": "100 Million Crabs on the Move!",
-   "emoji": "🦀",
-   "place": "Christmas Island",
-   "flag": "🇨🇽",
-   "article_url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
-   "image_query": "red crab Christmas Island migration",
+   "headline": "Thailand's Dinosaur Land!",
+   "emoji": "🦖",
+   "place": "Thailand",
+   "flag": "🇹🇭",
+   "article_url": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
+   "image_query": "dinosaur fossils Thailand",
+   "image_url": "https://dam.mediacorp.sg/image/upload/s--5jngm755--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/dinosaurs_thailand-21.jpg?itok=JG1tHVZU",
    "body": [
-    "Red crabs live on Christmas Island.",
-    "Every year, millions of them walk to the sea.",
-    "This year, their big walk is late.",
-    "The weather is too dry, scientist Charlotte says.",
-    "The crabs only live on this one island.",
-    "Their babies grow in the sea!"
+    "Fifty years ago, people found the first dinosaur bones in Thailand.",
+    "Now scientists find many more fossils there.",
+    "The bones help us learn how dinosaurs lived.",
+    "They may bring visitors to the north-east of the country."
    ],
    "glossary": {
-    "Christmas Island": {
-     "say": "KRIS-mus EYE-land",
-     "def": "A small island far away in the sea, between Asia and Australia.",
-     "zh": "聖誕島（印度洋嘅小島）"
+    "Thailand": {
+     "say": "TY-land",
+     "def": "A country in Asia with many jungles and temples.",
+     "zh": "泰國（亞洲的一個國家）"
     },
-    "millions": {
-     "say": "MIL-yunz",
-     "def": "A very, very big number.",
-     "zh": "數以百萬計"
+    "dinosaur": {
+     "say": "DYE-nuh-sawr",
+     "def": "A big animal that lived long ago and is now gone.",
+     "zh": "恐龍（很久以前的巨大動物）"
     },
-    "scientist": {
-     "say": "SY-en-tist",
-     "def": "A person who studies nature and asks questions.",
-     "zh": "科學家"
+    "fossils": {
+     "say": "FAW-sils",
+     "def": "Old bones or shapes of animals left in rock.",
+     "zh": "化石（埋在石頭裡的遠古動物骨頭）"
     },
-    "Charlotte": {
-     "say": "SHAR-lut",
-     "def": "The scientist who watches the crabs on Christmas Island.",
-     "zh": "查洛蒂（科學家名字）"
-    },
-    "island": {
-     "say": "EYE-land",
-     "def": "Land with water all around it.",
-     "zh": "島嶼"
+    "scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study nature and how things work.",
+     "zh": "科學家（研究大自然的人）"
     }
    },
-   "fun_fact": "Scientist Charlotte gets up at 4 o'clock in the morning to watch the crabs walk to the sea!",
-   "image": "assets/2026-12-25/1-100-million-crabs-on-the-move.jpg"
+   "fun_fact": "People found Thailand's first dinosaur bones fifty years ago.",
+   "image": "assets/2026-12-26/1-thailand-s-dinosaur-land.jpg"
   },
   {
-   "headline": "Otters Come Back to Seoul!",
-   "emoji": "🦦",
-   "place": "Seoul, South Korea",
-   "flag": "🇰🇷",
-   "article_url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Eurasian_River_Otter_with_Cub_%2851744077947%29.jpg/960px-Eurasian_River_Otter_with_Cub_%2851744077947%29.jpg",
-   "image_query": "Eurasian otter river",
+   "headline": "Scientists Dive Deep!",
+   "emoji": "🚢",
+   "place": "Indian Ocean",
+   "flag": "🌊",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm",
+   "image_query": "deep sea ocean research ship",
    "body": [
-    "Otters are coming back to Seoul!",
-    "In 2016, people saw one otter in the Han River.",
-    "By 2026, they counted 27.",
-    "For many years, no otter lived in the city.",
-    "Workers made the river banks green and quiet again.",
-    "Now the otters swim and play in the water."
+    "A big ship left Shenzhen with scientists on it.",
+    "They sail to the Indian Ocean.",
+    "They want to study the deep sea.",
+    "Many animals live there that we do not know yet."
    ],
    "glossary": {
-    "Seoul": {
-     "say": "SOHL",
-     "def": "The big city in South Korea where the otters came back.",
-     "zh": "首爾（韓國首都）"
+    "Shenzhen": {
+     "say": "SHEN-zhen",
+     "def": "A city in China, near Hong Kong.",
+     "zh": "深圳（中國的一座城市，靠近香港）"
     },
-    "Han River": {
-     "say": "HAN RI-ver",
-     "def": "The big river that runs across Seoul.",
-     "zh": "漢江"
+    "scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study nature and how things work.",
+     "zh": "科學家（研究大自然的人）"
     },
-    "otters": {
-     "say": "AH-terz",
-     "def": "Playful animals with long, slim bodies that swim and eat fish.",
-     "zh": "水獺"
+    "Indian Ocean": {
+     "say": "IN-dee-uhn OH-shun",
+     "def": "A very big sea, east of Africa.",
+     "zh": "印度洋（非洲東面的一片大海）"
     },
-    "counted": {
-     "say": "KOWN-ted",
-     "def": "Found out how many there are.",
-     "zh": "數過"
-    },
-    "banks": {
-     "say": "BANKS",
-     "def": "The sides of a river.",
-     "zh": "河岸"
+    "deep sea": {
+     "say": "deep see",
+     "def": "The very dark, deep part of the ocean.",
+     "zh": "深海（海洋很深、很暗的地方）"
     }
    },
-   "fun_fact": "The city even turned an old rubbish dump into green parks full of trees.",
-   "image": "assets/2026-12-25/2-otters-come-back-to-seoul.jpg"
+   "fun_fact": "About 20 scientists from seven countries are on the trip.",
+   "image": "assets/2026-12-26/2-scientists-dive-deep.jpg"
   },
   {
-   "headline": "Rock Island Needs a Ticket!",
-   "emoji": "🪨",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
-   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Po_Pin_Chau_1.jpg/960px-Po_Pin_Chau_1.jpg",
-   "image_query": "Po Pin Chau hexagonal rock columns",
+   "headline": "Look Up! A Supermoon!",
+   "emoji": "🌕",
+   "place": "The Night Sky",
+   "flag": "🌙",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cqgmmv2mj20no",
+   "image_query": "supermoon full moon night sky",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da57/live/0244b720-ff8f-11f1-9dfe-497ae87e6995.jpg",
    "body": [
-    "A famous rock island needs a ticket now.",
-    "Po Pin Chau is in Sai Kung, Hong Kong.",
-    "Visitors must book a free ticket before they go.",
-    "About 300 people came on Christmas Day.",
-    "New rule: if you book but do not come, you cannot book again for six months.",
-    "Hikers say this rule is fair."
+    "A supermoon lit up the sky this week.",
+    "It looked very big and bright.",
+    "People took many beautiful pictures.",
+    "It was the last supermoon of the year."
    ],
    "glossary": {
-    "Po Pin Chau": {
-     "say": "POH been jow",
-     "def": "A rocky island in Sai Kung, Hong Kong, famous for its tall rock columns.",
-     "zh": "破邊洲"
+    "supermoon": {
+     "say": "SOO-per-moon",
+     "def": "A full moon that looks extra big and bright.",
+     "zh": "超級月亮（看起來特別大又亮的滿月）"
     },
-    "Sai Kung": {
-     "say": "SIGH kung",
-     "def": "A part of Hong Kong with mountains, sea, and hiking paths.",
-     "zh": "西貢"
+    "bright": {
+     "say": "bryt",
+     "def": "Making a lot of light, easy to see.",
+     "zh": "明亮的（發出很多光）"
     },
-    "Hong Kong": {
-     "say": "HONG KONG",
-     "def": "Our home city, full of busy streets and green hills.",
-     "zh": "香港"
-    },
-    "book": {
-     "say": "BOOK",
-     "def": "To save a place before you go, like a ticket.",
-     "zh": "預約"
-    },
-    "visitors": {
-     "say": "VI-zih-terz",
-     "def": "People who come to see a place.",
-     "zh": "遊客"
-    },
-    "fair": {
-     "say": "FAIR",
-     "def": "Right and good for everyone.",
-     "zh": "公平"
+    "pictures": {
+     "say": "PIK-chers",
+     "def": "Photos that people take with a camera.",
+     "zh": "照片（用相機拍的圖）"
     }
    },
-   "fun_fact": "Po Pin Chau is part of the High Island Geo Trail — a hiking path all about rocks.",
-   "image": "assets/2026-12-25/3-rock-island-needs-a-ticket.jpg"
+   "fun_fact": "It was the third supermoon of 2026.",
+   "image": "assets/2026-12-26/3-look-up-a-supermoon.jpg"
   },
   {
-   "headline": "Drones Will Fly on the Moon!",
-   "emoji": "🚁",
-   "place": "The Moon",
-   "flag": "🪐",
-   "article_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "image_query": "lunar drone Moon NASA concept",
+   "headline": "The Boy Who Gives Socks!",
+   "emoji": "🧦",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "image_query": "warm socks winter donation kids",
    "body": [
-    "NASA is building drones for the Moon!",
-    "The little flyers will explore the Moon's South Pole.",
-    "Each drone is as heavy as a big motorbike.",
-    "Only one drone flies at a time.",
-    "They will take off in 2028.",
-    "A Mars helicopter called Ingenuity gave NASA the idea."
+    "A boy named Aiden saw a hole in a man's sock.",
+    "He wanted to help.",
+    "For ten years, he collected socks and warm clothes in winter.",
+    "He gave away more than 20,000 things!"
    ],
    "glossary": {
-    "NASA": {
-     "say": "NA-suh",
-     "def": "The space group in America that sends rockets and robots to space.",
-     "zh": "美國太空總署"
+    "Aiden": {
+     "say": "AY-den",
+     "def": "The name of a kind boy.",
+     "zh": "Aiden（一個善良男孩子的名字）"
     },
-    "drones": {
-     "say": "DROHNZ",
-     "def": "Flying machines with no pilot inside.",
-     "zh": "無人機"
+    "sock": {
+     "say": "sock",
+     "def": "A soft cover you wear on your foot.",
+     "zh": "襪子（穿在腳上的軟軟套子）"
     },
-    "explore": {
-     "say": "ek-SPLOR",
-     "def": "To look around a new place and learn about it.",
-     "zh": "探索"
+    "collected": {
+     "say": "kuh-LEK-ted",
+     "def": "Gathered many things together.",
+     "zh": "收集（把很多東西聚在一起）"
     },
-    "South Pole": {
-     "say": "SOUTH POHL",
-     "def": "The very bottom part of the Moon.",
-     "zh": "（月球）南極"
-    },
-    "Ingenuity": {
-     "say": "in-juh-NOO-ih-tee",
-     "def": "A little helicopter that flew in the sky of Mars.",
-     "zh": "「機智號」（火星直升機）"
-    },
-    "Mars": {
-     "say": "MAHRZ",
-     "def": "The red planet far from Earth.",
-     "zh": "火星"
+    "winter": {
+     "say": "WIN-ter",
+     "def": "The cold season of the year.",
+     "zh": "冬天（一年中寒冷的季節）"
     }
    },
-   "fun_fact": "Each MoonFall drone has six small rocket engines!",
-   "image": "assets/2026-12-25/4-drones-will-fly-on-the-moon.jpg"
+   "fun_fact": "Aiden was only seven years old when he started.",
+   "image": "assets/2026-12-26/4-the-boy-who-gives-socks.jpg"
   },
   {
-   "headline": "A Planet Loses Its Air!",
-   "emoji": "🔭",
+   "headline": "A Blue Rose at Last!",
+   "emoji": "🌹",
+   "place": "Science Lab",
+   "flag": "🔬",
+   "article_url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+   "image_query": "blue rose flower",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/091626_TS_blueroses_main.jpg?w=800",
+   "body": [
+    "For a long time, there was no blue rose.",
+    "Now scientists made one.",
+    "They changed the rose's genes.",
+    "Now it can grow blue petals.",
+    "A blue rose is a brand new thing.",
+    "It is a big surprise for flower lovers.",
+    "Some people waited many years to see it."
+   ],
+   "glossary": {
+    "rose": {
+     "say": "rohz",
+     "def": "A pretty flower with a nice smell.",
+     "zh": "玫瑰（一種漂亮、好聞的花）"
+    },
+    "genes": {
+     "say": "jeenz",
+     "def": "Tiny parts in a plant or animal that tell it how to grow.",
+     "zh": "基因（決定植物或動物怎樣生長的小部件）"
+    },
+    "petals": {
+     "say": "PET-ulz",
+     "def": "The soft, colored leaves of a flower.",
+     "zh": "花瓣（花朵柔軟、有顏色的葉片）"
+    },
+    "blue": {
+     "say": "bloo",
+     "def": "The color of the sky on a clear day.",
+     "zh": "藍色（晴朗天空的顏色）"
+    }
+   },
+   "fun_fact": "Scientists used small helper molecules to make the blue color.",
+   "image": "assets/2026-12-26/5-a-blue-rose-at-last.jpg"
+  },
+  {
+   "headline": "A Planet That Glows!",
+   "emoji": "🪐",
    "place": "Deep Space",
    "flag": "🌌",
-   "article_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "image_query": "exoplanet atmosphere star",
+   "article_url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+   "image_query": "exoplanet aurora glowing planet space",
+   "image_url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1226_radiowaves-news_main.jpeg?w=800",
    "body": [
-    "A faraway planet is losing its air!",
-    "The Hubble space telescope saw it.",
-    "The star pulls the gas with a giant magnet, like a straw.",
-    "The planet is as big as Neptune.",
-    "It goes around its star every eight days.",
-    "A year there is only eight days long!"
+    "Far away, there is a big planet.",
+    "It may glow like the northern lights.",
+    "Scientists saw radio waves from it.",
+    "The planet has a very strong magnet."
    ],
    "glossary": {
     "planet": {
-     "say": "PLAN-it",
-     "def": "A big round world that goes around a star.",
-     "zh": "行星"
+     "say": "PLA-net",
+     "def": "A big ball in space that goes around a star.",
+     "zh": "行星（繞著恆星轉的大球體）"
     },
-    "Hubble": {
-     "say": "HUB-ul",
-     "def": "A giant space telescope that looks at faraway stars.",
-     "zh": "哈勃太空望遠鏡"
+    "radio waves": {
+     "say": "RAY-dee-oh WAYVZ",
+     "def": "Energy that travels through the air to carry sound and pictures.",
+     "zh": "無線電波（在空中傳遞聲音和畫面的能量）"
     },
-    "telescope": {
-     "say": "TEL-eh-skohp",
-     "def": "A tool that makes faraway things look big and close.",
-     "zh": "望遠鏡"
-    },
-    "gas": {
-     "say": "GAS",
-     "def": "Air-like stuff that you cannot see.",
-     "zh": "氣體"
+    "northern lights": {
+     "say": "NOR-thern lytes",
+     "def": "Colorful lights that glow in the sky near the North Pole.",
+     "zh": "北極光（靠近北極天空出現的彩色光芒）"
     },
     "magnet": {
      "say": "MAG-net",
-     "def": "Something that pulls other things to it.",
-     "zh": "磁石／磁力"
-    },
-    "Neptune": {
-     "say": "NEP-tyoon",
-     "def": "A big blue planet in our own sky.",
-     "zh": "海王星"
+     "def": "A thing that pulls metal toward it.",
+     "zh": "磁鐵（能把金屬吸過來的東西）"
     }
    },
-   "fun_fact": "This planet is so far away that its light takes 140 years to reach Earth!",
-   "image": "assets/2026-12-25/5-a-planet-loses-its-air.jpg"
-  },
-  {
-   "headline": "An App Finds Old Trees!",
-   "emoji": "🌳",
-   "place": "The World",
-   "flag": "🌍",
-   "article_url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-   "image_query": "ancient giant sequoia tree",
-   "body": [
-    "A new app knows where old trees grow!",
-    "Hidde made the app because he loves big trees.",
-    "Open the app, and it shows trees near you.",
-    "Some trees are 'worth a detour' — worth a special trip!",
-    "People already added thousands of trees.",
-    "Even the biggest sequoia trees are in the app!"
-   ],
-   "glossary": {
-    "app": {
-     "say": "AP",
-     "def": "A small program on a phone or tablet.",
-     "zh": "應用程式"
-    },
-    "Hidde": {
-     "say": "HID-duh",
-     "def": "The man who made the app. He loves old trees.",
-     "zh": "希德（設計師名字）"
-    },
-    "detour": {
-     "say": "DEE-tur",
-     "def": "An extra trip, just to see something special.",
-     "zh": "繞路／專程前往"
-    },
-    "thousands": {
-     "say": "THOW-sundz",
-     "def": "A very big number — ten hundred.",
-     "zh": "數以千計"
-    },
-    "sequoia": {
-     "say": "sih-KWOY-uh",
-     "def": "A giant tree that grows very tall and lives very long.",
-     "zh": "紅杉（巨樹）"
-    }
-   },
-   "fun_fact": "The app already lists 608 old trees in US cities alone!",
-   "image": "assets/2026-12-25/6-an-app-finds-old-trees.jpg"
+   "fun_fact": "The glow may come from a superstrong magnetic field.",
+   "image": "assets/2026-12-26/6-a-planet-that-glows.jpg"
   }
  ]
 }
