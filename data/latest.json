@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-27",
+ "h1": "News for Me!",
+ "sub": "Six true stories from Hong Kong, Asia, and the world",
+ "credits": "RTHK, The Guardian, BBC, ESA, BBC Newsround, Good News Network",
+ "stories": [
+  {
+   "headline": "Hong Kong Feels Very Cold!",
+   "emoji": "🧣",
+   "place": "Hong Kong",
+   "flag": "🇭🇰",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1882976_1_L_20261227113946.jpg",
+   "image_query": "Hong Kong winter cold coats",
+   "body": [
+    "Hong Kong has its coldest morning of winter!",
+    "It drops to 8.8 degrees on Sunday.",
+    "On Tai Mo Shan, it goes below zero.",
+    "Some brave hikers still climb up with hats and gloves.",
+    "Cold air from the north brings the chilly wind.",
+    "Remember to wear a warm coat!"
+   ],
+   "glossary": {
+    "Hong Kong": {
+     "say": "HONG KONG",
+     "def": "Our home city by the sea, full of tall buildings and green hills.",
+     "zh": "香港（我們的家）"
+    },
+    "degrees": {
+     "say": "dih-GREEZ",
+     "def": "Numbers we use to show how hot or cold the air is.",
+     "zh": "度（量度冷熱的單位）"
+    },
+    "Tai Mo Shan": {
+     "say": "TY moh shan",
+     "def": "The tallest mountain in Hong Kong, where the air gets very cold.",
+     "zh": "大帽山（香港最高的山）"
+    },
+    "hikers": {
+     "say": "HY-kerz",
+     "def": "People who walk up hills and mountains for fun.",
+     "zh": "行山人士（喜歡上山散步的人）"
+    },
+    "chilly": {
+     "say": "CHIL-ee",
+     "def": "A little bit cold, so you need a jacket or scarf.",
+     "zh": "涼颼颼、頗冷"
+    }
+   },
+   "fun_fact": "Tai Mo Shan dropped to minus 0.8 degrees early on Sunday morning, and one hiker even looked for frost!",
+   "image": "assets/2026-12-27/1-hong-kong-feels-very-cold.jpg"
+  },
+  {
+   "headline": "A Rare All-White Panda Grows Up!",
+   "emoji": "🐼",
+   "place": "Sichuan, China",
+   "flag": "🇨🇳",
+   "article_url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+   "image_url": "https://petapixel.com/assets/uploads/2026/12/rare-panda-feature-800x420.jpg",
+   "image_query": "giant panda China forest",
+   "body": [
+    "A rare white panda lives in China!",
+    "It has no black spots around its eyes or ears.",
+    "Scientists first saw the panda in Wolong seven years ago.",
+    "Now he is a big adult, about nine years old.",
+    "Special forest cameras took over 400 photos and videos of him.",
+    "Thick trees and winter snow help him stay safe."
+   ],
+   "glossary": {
+    "rare": {
+     "say": "rair",
+     "def": "Very special and hard to find.",
+     "zh": "稀有、很難見到"
+    },
+    "China": {
+     "say": "CHY-nuh",
+     "def": "A very big country in Asia where giant pandas live.",
+     "zh": "中國"
+    },
+    "Scientists": {
+     "say": "SY-en-tists",
+     "def": "People who study nature and learn new things.",
+     "zh": "科學家"
+    },
+    "Wolong": {
+     "say": "WOH-long",
+     "def": "A green mountain park in Sichuan where wild pandas live.",
+     "zh": "臥龍（四川的大熊貓保護區）"
+    },
+    "adult": {
+     "say": "uh-DULT",
+     "def": "All grown up, not a baby anymore.",
+     "zh": "成年"
+    }
+   },
+   "fun_fact": "In 2024, forest cameras saw a second all-white baby panda walking right next to its black-and-white mom!",
+   "image": "assets/2026-12-27/2-a-rare-all-white-panda-grows-up.jpg"
+  },
+  {
+   "headline": "Beavers Build a Safe River Home!",
+   "emoji": "🦫",
+   "place": "England",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/955f/live/a3f902a0-fdfb-11f1-9c21-952c94c219bc.jpg",
+   "image_query": "beaver dam river",
+   "body": [
+    "A beaver family builds big dams in England.",
+    "Four beavers moved to a quiet river ten months ago.",
+    "Now they even have a cute baby called a kit.",
+    "They stack mud and sticks to make two dams.",
+    "The dams slow the water and make deep ponds.",
+    "This new wetland gives many small animals a home."
+   ],
+   "glossary": {
+    "beaver": {
+     "say": "BEE-ver",
+     "def": "A furry animal with a flat tail that builds homes in rivers.",
+     "zh": "河狸（會用樹枝築堤的小動物）"
+    },
+    "dams": {
+     "say": "damz",
+     "def": "Walls made of mud and sticks that stop or slow water.",
+     "zh": "水壩／堤壩"
+    },
+    "England": {
+     "say": "ING-glund",
+     "def": "A country in the UK with green hills and quiet rivers.",
+     "zh": "英格蘭（英國的一部分）"
+    },
+    "kit": {
+     "say": "kit",
+     "def": "The special word for a baby beaver.",
+     "zh": "幼年河狸（河狸寶寶的英文稱呼）"
+    },
+    "wetland": {
+     "say": "WET-land",
+     "def": "Soft, watery land with ponds where birds, bugs, and frogs live.",
+     "zh": "濕地（充滿池塘和水草的自然家園）"
+    }
+   },
+   "fun_fact": "In the dry summer, a hidden camera caught the dad beaver carrying his baby kit in his mouth to deeper water!",
+   "image": "assets/2026-12-27/3-beavers-build-a-safe-river-home.jpg"
+  },
+  {
+   "headline": "A Spacecraft Visits a New Rock!",
+   "emoji": "🛰️",
+   "place": "Deep Space",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+   "image_url": "https://media.esa.int/global/public/common/misc/2026/12/402903/image-thumb__402903__social_share/2-hera-360-v2-ezgif-com-optimize.9a3ee0fe.jpg",
+   "image_query": "Hera spacecraft asteroid ESA",
+   "body": [
+    "A space robot called Hera gets a fun new trip!",
+    "The spacecraft from Europe still has lots of extra fuel.",
+    "First, it studies two small space rocks.",
+    "Next, it flies eleven months to a giant asteroid named Benguella.",
+    "Benguella is twelve kilometers wide, much bigger than the first two!",
+    "Scientists want to see what this mystery rock looks like."
+   ],
+   "glossary": {
+    "Hera": {
+     "say": "HEE-ruh",
+     "def": "A spacecraft from Europe that flies near asteroids.",
+     "zh": "赫拉號（歐洲太空總署的探測器）"
+    },
+    "spacecraft": {
+     "say": "SPAYS-kraft",
+     "def": "A machine built to fly in space and take pictures.",
+     "zh": "太空船／探測器"
+    },
+    "Europe": {
+     "say": "YOOR-up",
+     "def": "A big part of the world with countries like France and Germany.",
+     "zh": "歐洲"
+    },
+    "fuel": {
+     "say": "FYOOL",
+     "def": "The power liquid or gas that helps a rocket move.",
+     "zh": "燃料"
+    },
+    "asteroid": {
+     "say": "AS-ter-oyd",
+     "def": "A big rock that floats around the Sun in space.",
+     "zh": "小行星（在太空飄浮的大石頭）"
+    },
+    "Benguella": {
+     "say": "ben-GWEL-uh",
+     "def": "The mystery giant rock in space that Hera will visit in 2028.",
+     "zh": "本蓋拉星（赫拉號 2028 年要探訪的小行星）"
+    }
+   },
+   "fun_fact": "Hera will fly past Benguella on 8 May 2028 for one day, and then zoom back to check the first two asteroids again.",
+   "image": "assets/2026-12-27/4-a-spacecraft-visits-a-new-rock.jpg"
+  },
+  {
+   "headline": "Bright New Windows Shine in Paris!",
+   "emoji": "🪟",
+   "place": "Paris, France",
+   "flag": "🇫🇷",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c9p833355zlyo",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2892/live/2dab6ca0-fae5-11f1-9a3b-5d1eca5dc5f4.png",
+   "image_query": "Notre Dame cathedral stained glass windows Paris",
+   "body": [
+    "A famous church in Paris has six bright new windows.",
+    "Its name is Notre-Dame, and it is nearly 700 years old.",
+    "French artist Claire Tabouret drew the colorful glass designs.",
+    "Sunlight shines through the glass like a rainbow indoors.",
+    "Workers fixed this cathedral after a big fire years ago.",
+    "Millions of visitors come from everywhere to look inside."
+   ],
+   "glossary": {
+    "Paris": {
+     "say": "PAIR-is",
+     "def": "A famous city in France with tall towers and pretty art.",
+     "zh": "巴黎（法國的首都）"
+    },
+    "Notre-Dame": {
+     "say": "NOH-truh dahm",
+     "def": "A very old, famous church in Paris with tall bells.",
+     "zh": "聖母院（巴黎著名的古老教堂）"
+    },
+    "artist": {
+     "say": "AR-tist",
+     "def": "A person who paints, draws, or makes pretty things.",
+     "zh": "藝術家"
+    },
+    "Claire Tabouret": {
+     "say": "klair tab-oo-RAY",
+     "def": "The French artist who drew the new colorful window pictures.",
+     "zh": "克萊兒·塔布雷（設計新彩繪玻璃的法國藝術家）"
+    },
+    "cathedral": {
+     "say": "kuh-THEE-drul",
+     "def": "A very big and grand church.",
+     "zh": "大教堂"
+    }
+   },
+   "fun_fact": "These six new windows were made in the French city of Reims and mark the first big new addition since Notre-Dame reopened in 2024.",
+   "image": "assets/2026-12-27/5-bright-new-windows-shine-in-paris.jpg"
+  },
+  {
+   "headline": "Cheese Can Be Heart Healthy!",
+   "emoji": "🧀",
+   "place": "USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg",
+   "image_query": "cheddar cheese plate",
+   "body": [
+    "Good news for cheese fans in the USA!",
+    "A new study says hard cheese is okay for your heart.",
+    "Scientists read over 50 older studies about cow's milk cheese.",
+    "One small piece each day, like cheddar, is fine to eat.",
+    "Cheese has calcium that helps keep our body strong.",
+    "Just remember not to eat too much at once!"
+   ],
+   "glossary": {
+    "USA": {
+     "say": "you-ess-AY",
+     "def": "Short name for the United States of America, a big country.",
+     "zh": "美國"
+    },
+    "study": {
+     "say": "STUH-dee",
+     "def": "Careful work that scientists do to check facts and learn.",
+     "zh": "研究"
+    },
+    "heart": {
+     "say": "hart",
+     "def": "The strong muscle in your chest that pumps blood.",
+     "zh": "心臟"
+    },
+    "cheddar": {
+     "say": "CHED-er",
+     "def": "A yummy, yellow kind of hard cheese.",
+     "zh": "車打芝士（一種常見的硬芝士）"
+    },
+    "calcium": {
+     "say": "KAL-see-um",
+     "def": "Good stuff in milk and cheese that makes your bones strong.",
+     "zh": "鈣質（令骨骼強壯的營養素）"
+    }
+   },
+   "fun_fact": "The researchers say up to 40 grams of unmelted hard cheese a day is fine, and one professor keeps a whole fridge drawer just for cheese!",
+   "image": "assets/2026-12-27/6-cheese-can-be-heart-healthy.jpg"
+  }
+ ]
+}

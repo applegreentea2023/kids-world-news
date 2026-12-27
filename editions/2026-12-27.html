@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-27</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Sunday, 27 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Hong Kong Feels Very Cold!. Hong Kong has its coldest morning of winter! It drops to 8.8 degrees on Sunday. On Tai Mo Shan, it goes below zero. Some brave hikers still climb up with hats and gloves. Cold air from the north brings the chilly wind. Remember to wear a warm coat!" data-audio="assets/2026-12-27/audio/s1-152787e4.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/1-hong-kong-feels-very-cold.jpg" alt="Hong Kong Feels Very Cold!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🧣 Hong Kong Feels Very Cold!</h2>
+        <p class="txt"><span class="word" data-w="Hong Kong">Hong Kong</span> has its coldest morning of winter!</p><p class="txt">It drops to 8.8 <span class="word" data-w="degrees">degrees</span> on Sunday.</p><p class="txt">On <span class="word" data-w="Tai Mo Shan">Tai Mo Shan</span>, it goes below zero.</p><p class="txt">Some brave <span class="word" data-w="hikers">hikers</span> still climb up with hats and gloves.</p><p class="txt">Cold air from the north brings the <span class="word" data-w="chilly">chilly</span> wind.</p><p class="txt">Remember to wear a warm coat!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Tai Mo Shan dropped to minus 0.8 degrees early on Sunday morning, and one hiker even looked for frost!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Rare All-White Panda Grows Up!. A rare white panda lives in China! It has no black spots around its eyes or ears. Scientists first saw the panda in Wolong seven years ago. Now he is a big adult, about nine years old. Special forest cameras took over 400 photos and videos of him. Thick trees and winter snow help him stay safe." data-audio="assets/2026-12-27/audio/s2-71740962.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/2-a-rare-all-white-panda-grows-up.jpg" alt="A Rare All-White Panda Grows Up!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇨🇳</span><span>Sichuan, China</span></div>
+      </div>
+      <div class="body">
+        <h2>🐼 A Rare All-White Panda Grows Up!</h2>
+        <p class="txt">A <span class="word" data-w="rare">rare</span> white panda lives in <span class="word" data-w="China">China</span>!</p><p class="txt">It has no black spots around its eyes or ears.</p><p class="txt"><span class="word" data-w="Scientists">Scientists</span> first saw the panda in <span class="word" data-w="Wolong">Wolong</span> seven years ago.</p><p class="txt">Now he is a big <span class="word" data-w="adult">adult</span>, about nine years old.</p><p class="txt">Special forest cameras took over 400 photos and videos of him.</p><p class="txt">Thick trees and winter snow help him stay safe.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In 2024, forest cameras saw a second all-white baby panda walking right next to its black-and-white mom!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Beavers Build a Safe River Home!. A beaver family builds big dams in England. Four beavers moved to a quiet river ten months ago. Now they even have a cute baby called a kit. They stack mud and sticks to make two dams. The dams slow the water and make deep ponds. This new wetland gives many small animals a home." data-audio="assets/2026-12-27/audio/s3-010302c2.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/3-beavers-build-a-safe-river-home.jpg" alt="Beavers Build a Safe River Home!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇬🇧</span><span>England</span></div>
+      </div>
+      <div class="body">
+        <h2>🦫 Beavers Build a Safe River Home!</h2>
+        <p class="txt">A <span class="word" data-w="beaver">beaver</span> family builds big <span class="word" data-w="dams">dams</span> in <span class="word" data-w="England">England</span>.</p><p class="txt">Four beavers moved to a quiet river ten months ago.</p><p class="txt">Now they even have a cute baby called a <span class="word" data-w="kit">kit</span>.</p><p class="txt">They stack mud and sticks to make two dams.</p><p class="txt">The dams slow the water and make deep ponds.</p><p class="txt">This new <span class="word" data-w="wetland">wetland</span> gives many small animals a home.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In the dry summer, a hidden camera caught the dad beaver carrying his baby kit in his mouth to deeper water!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/news/articles/c8n5056d7nkzo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="A Spacecraft Visits a New Rock!. A space robot called Hera gets a fun new trip! The spacecraft from Europe still has lots of extra fuel. First, it studies two small space rocks. Next, it flies eleven months to a giant asteroid named Benguella. Benguella is twelve kilometers wide, much bigger than the first two! Scientists want to see what this mystery rock looks like." data-audio="assets/2026-12-27/audio/s4-4273c6cd.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/4-a-spacecraft-visits-a-new-rock.jpg" alt="A Spacecraft Visits a New Rock!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🪐</span><span>Deep Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🛰️ A Spacecraft Visits a New Rock!</h2>
+        <p class="txt">A space robot called <span class="word" data-w="Hera">Hera</span> gets a fun new trip!</p><p class="txt">The <span class="word" data-w="spacecraft">spacecraft</span> from <span class="word" data-w="Europe">Europe</span> still has lots of extra <span class="word" data-w="fuel">fuel</span>.</p><p class="txt">First, it studies two small space rocks.</p><p class="txt">Next, it flies eleven months to a giant <span class="word" data-w="asteroid">asteroid</span> named <span class="word" data-w="Benguella">Benguella</span>.</p><p class="txt">Benguella is twelve kilometers wide, much bigger than the first two!</p><p class="txt">Scientists want to see what this mystery rock looks like.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Hera will fly past Benguella on 8 May 2028 for one day, and then zoom back to check the first two asteroids again.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Bright New Windows Shine in Paris!. A famous church in Paris has six bright new windows. Its name is Notre-Dame, and it is nearly 700 years old. French artist Claire Tabouret drew the colorful glass designs. Sunlight shines through the glass like a rainbow indoors. Workers fixed this cathedral after a big fire years ago. Millions of visitors come from everywhere to look inside." data-audio="assets/2026-12-27/audio/s5-4dcda58f.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/5-bright-new-windows-shine-in-paris.jpg" alt="Bright New Windows Shine in Paris!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇫🇷</span><span>Paris, France</span></div>
+      </div>
+      <div class="body">
+        <h2>🪟 Bright New Windows Shine in Paris!</h2>
+        <p class="txt">A famous church in <span class="word" data-w="Paris">Paris</span> has six bright new windows.</p><p class="txt">Its name is <span class="word" data-w="Notre-Dame">Notre-Dame</span>, and it is nearly 700 years old.</p><p class="txt">French <span class="word" data-w="artist">artist</span> <span class="word" data-w="Claire Tabouret">Claire Tabouret</span> drew the colorful glass designs.</p><p class="txt">Sunlight shines through the glass like a rainbow indoors.</p><p class="txt">Workers fixed this <span class="word" data-w="cathedral">cathedral</span> after a big fire years ago.</p><p class="txt">Millions of visitors come from everywhere to look inside.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> These six new windows were made in the French city of Reims and mark the first big new addition since Notre-Dame reopened in 2024.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c9p833355zlyo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Cheese Can Be Heart Healthy!. Good news for cheese fans in the USA! A new study says hard cheese is okay for your heart. Scientists read over 50 older studies about cow&#x27;s milk cheese. One small piece each day, like cheddar, is fine to eat. Cheese has calcium that helps keep our body strong. Just remember not to eat too much at once!" data-audio="assets/2026-12-27/audio/s6-c867c050.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-27/6-cheese-can-be-heart-healthy.jpg" alt="Cheese Can Be Heart Healthy!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇺🇸</span><span>USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🧀 Cheese Can Be Heart Healthy!</h2>
+        <p class="txt">Good news for cheese fans in the <span class="word" data-w="USA">USA</span>!</p><p class="txt">A new <span class="word" data-w="study">study</span> says hard cheese is okay for your <span class="word" data-w="heart">heart</span>.</p><p class="txt">Scientists read over 50 older studies about cow&#x27;s milk cheese.</p><p class="txt">One small piece each day, like <span class="word" data-w="cheddar">cheddar</span>, is fine to eat.</p><p class="txt">Cheese has <span class="word" data-w="calcium">calcium</span> that helps keep our body strong.</p><p class="txt">Just remember not to eat too much at once!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The researchers say up to 40 grams of unmelted hard cheese a day is fine, and one professor keeps a whole fridge drawer just for cheese!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, The Guardian, BBC, ESA, BBC Newsround, Good News Network<br>
+    Made for a six-year-old reader · Sunday, 27 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"hong kong": {"say": "HONG KONG", "def": "Our home city by the sea, full of tall buildings and green hills.", "zh": "香港（我們的家）", "audio": "assets/2026-12-27/audio/w-hong-kong-0c3f0c08.mp3"}, "degrees": {"say": "dih-GREEZ", "def": "Numbers we use to show how hot or cold the air is.", "zh": "度（量度冷熱的單位）", "audio": "assets/2026-12-27/audio/w-degrees-58495fd9.mp3"}, "tai mo shan": {"say": "TY moh shan", "def": "The tallest mountain in Hong Kong, where the air gets very cold.", "zh": "大帽山（香港最高的山）", "audio": "assets/2026-12-27/audio/w-tai-mo-shan-703f6879.mp3"}, "hikers": {"say": "HY-kerz", "def": "People who walk up hills and mountains for fun.", "zh": "行山人士（喜歡上山散步的人）", "audio": "assets/2026-12-27/audio/w-hikers-5ecf2948.mp3"}, "chilly": {"say": "CHIL-ee", "def": "A little bit cold, so you need a jacket or scarf.", "zh": "涼颼颼、頗冷", "audio": "assets/2026-12-27/audio/w-chilly-b3ae7499.mp3"}, "rare": {"say": "rair", "def": "Very special and hard to find.", "zh": "稀有、很難見到", "audio": "assets/2026-12-27/audio/w-rare-2977bd75.mp3"}, "china": {"say": "CHY-nuh", "def": "A very big country in Asia where giant pandas live.", "zh": "中國", "audio": "assets/2026-12-27/audio/w-china-f20261e8.mp3"}, "scientists": {"say": "SY-en-tists", "def": "People who study nature and learn new things.", "zh": "科學家", "audio": "assets/2026-12-27/audio/w-scientists-0c755bbd.mp3"}, "wolong": {"say": "WOH-long", "def": "A green mountain park in Sichuan where wild pandas live.", "zh": "臥龍（四川的大熊貓保護區）", "audio": "assets/2026-12-27/audio/w-wolong-bdf2b6d9.mp3"}, "adult": {"say": "uh-DULT", "def": "All grown up, not a baby anymore.", "zh": "成年", "audio": "assets/2026-12-27/audio/w-adult-c6a731eb.mp3"}, "beaver": {"say": "BEE-ver", "def": "A furry animal with a flat tail that builds homes in rivers.", "zh": "河狸（會用樹枝築堤的小動物）", "audio": "assets/2026-12-27/audio/w-beaver-21dd1bd8.mp3"}, "dams": {"say": "damz", "def": "Walls made of mud and sticks that stop or slow water.", "zh": "水壩／堤壩", "audio": "assets/2026-12-27/audio/w-dams-7093b89f.mp3"}, "england": {"say": "ING-glund", "def": "A country in the UK with green hills and quiet rivers.", "zh": "英格蘭（英國的一部分）", "audio": "assets/2026-12-27/audio/w-england-14f4988f.mp3"}, "kit": {"say": "kit", "def": "The special word for a baby beaver.", "zh": "幼年河狸（河狸寶寶的英文稱呼）", "audio": "assets/2026-12-27/audio/w-kit-a4b3333b.mp3"}, "wetland": {"say": "WET-land", "def": "Soft, watery land with ponds where birds, bugs, and frogs live.", "zh": "濕地（充滿池塘和水草的自然家園）", "audio": "assets/2026-12-27/audio/w-wetland-5ab57dd1.mp3"}, "hera": {"say": "HEE-ruh", "def": "A spacecraft from Europe that flies near asteroids.", "zh": "赫拉號（歐洲太空總署的探測器）", "audio": "assets/2026-12-27/audio/w-hera-5596ddbd.mp3"}, "spacecraft": {"say": "SPAYS-kraft", "def": "A machine built to fly in space and take pictures.", "zh": "太空船／探測器", "audio": "assets/2026-12-27/audio/w-spacecraft-a3e9cb74.mp3"}, "europe": {"say": "YOOR-up", "def": "A big part of the world with countries like France and Germany.", "zh": "歐洲", "audio": "assets/2026-12-27/audio/w-europe-de6a9c39.mp3"}, "fuel": {"say": "FYOOL", "def": "The power liquid or gas that helps a rocket move.", "zh": "燃料", "audio": "assets/2026-12-27/audio/w-fuel-d619945e.mp3"}, "asteroid": {"say": "AS-ter-oyd", "def": "A big rock that floats around the Sun in space.", "zh": "小行星（在太空飄浮的大石頭）", "audio": "assets/2026-12-27/audio/w-asteroid-38e4ad1b.mp3"}, "benguella": {"say": "ben-GWEL-uh", "def": "The mystery giant rock in space that Hera will visit in 2028.", "zh": "本蓋拉星（赫拉號 2028 年要探訪的小行星）", "audio": "assets/2026-12-27/audio/w-benguella-cf656c82.mp3"}, "paris": {"say": "PAIR-is", "def": "A famous city in France with tall towers and pretty art.", "zh": "巴黎（法國的首都）", "audio": "assets/2026-12-27/audio/w-paris-4e28c00f.mp3"}, "notre-dame": {"say": "NOH-truh dahm", "def": "A very old, famous church in Paris with tall bells.", "zh": "聖母院（巴黎著名的古老教堂）", "audio": "assets/2026-12-27/audio/w-notre-dame-604a8fc9.mp3"}, "artist": {"say": "AR-tist", "def": "A person who paints, draws, or makes pretty things.", "zh": "藝術家", "audio": "assets/2026-12-27/audio/w-artist-bc4b6f6d.mp3"}, "claire tabouret": {"say": "klair tab-oo-RAY", "def": "The French artist who drew the new colorful window pictures.", "zh": "克萊兒·塔布雷（設計新彩繪玻璃的法國藝術家）", "audio": "assets/2026-12-27/audio/w-claire-tabouret-cf0fe609.mp3"}, "cathedral": {"say": "kuh-THEE-drul", "def": "A very big and grand church.", "zh": "大教堂", "audio": "assets/2026-12-27/audio/w-cathedral-9254e489.mp3"}, "usa": {"say": "you-ess-AY", "def": "Short name for the United States of America, a big country.", "zh": "美國", "audio": "assets/2026-12-27/audio/w-usa-44a696ac.mp3"}, "study": {"say": "STUH-dee", "def": "Careful work that scientists do to check facts and learn.", "zh": "研究", "audio": "assets/2026-12-27/audio/w-study-be9195e2.mp3"}, "heart": {"say": "hart", "def": "The strong muscle in your chest that pumps blood.", "zh": "心臟", "audio": "assets/2026-12-27/audio/w-heart-b00b75c4.mp3"}, "cheddar": {"say": "CHED-er", "def": "A yummy, yellow kind of hard cheese.", "zh": "車打芝士（一種常見的硬芝士）", "audio": "assets/2026-12-27/audio/w-cheddar-eb195857.mp3"}, "calcium": {"say": "KAL-see-um", "def": "Good stuff in milk and cheese that makes your bones strong.", "zh": "鈣質（令骨骼強壯的營養素）", "audio": "assets/2026-12-27/audio/w-calcium-f4d60bd8.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
