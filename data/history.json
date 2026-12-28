@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-28",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "HK Families Fly to Snowy Japan!",
+   "Giant Ice Castles Shine in Harbin!",
+   "Big City Saves Lots of Rainwater!",
+   "Glowing Ice Rings Around the Moon!",
+   "Moon Ship Tests Giant Solar Wings!",
+   "Clay Fun Beats Too Much Screen Time!"
+  ],
+  "emoji": [
+   "❄️",
+   "🏰",
+   "💧",
+   "🌙",
+   "🚀",
+   "🏺"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🐨",
    "🏮",
    "🍞"
-  ]
- },
- {
-  "date": "2026-12-14",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Look Up! Shooting Stars Tonight!",
-   "A Tiny Christmas Tree Made of Atoms!",
-   "A New Bridge Helps Wild Animals!",
-   "A Brave Boy Sets Running Records!",
-   "Hong Kong's Brain Scientist Stays!",
-   "The Lost Tiger Is Found Safe!"
-  ],
-  "emoji": [
-   "🌠",
-   "🎄",
-   "🦁",
-   "🏃",
-   "🧠",
-   "🐅"
   ]
  }
 ]

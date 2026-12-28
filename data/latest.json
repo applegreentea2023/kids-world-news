@@ -1,289 +1,292 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, The Guardian, BBC, ESA, BBC Newsround, Good News Network",
+ "credits": "RTHK, BBC Newsround, BBC News, Good News Network, NASA, ESA",
  "stories": [
   {
-   "headline": "Hong Kong Feels Very Cold!",
-   "emoji": "🧣",
-   "place": "Hong Kong",
+   "headline": "HK Families Fly to Snowy Japan!",
+   "emoji": "❄️",
+   "place": "Hong Kong & Japan",
    "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1882976_1_L_20261227113946.jpg",
-   "image_query": "Hong Kong winter cold coats",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883089-20261228.htm",
+   "image_query": "winter snow japan airport family",
    "body": [
-    "Hong Kong has its coldest morning of winter!",
-    "It drops to 8.8 degrees on Sunday.",
-    "On Tai Mo Shan, it goes below zero.",
-    "Some brave hikers still climb up with hats and gloves.",
-    "Cold air from the north brings the chilly wind.",
-    "Remember to wear a warm coat!"
+    "Families from Hong Kong are flying to Japan for the New Year!",
+    "A very strong cold wave brings heavy snow to northern Japan.",
+    "One family of five flies to Hokkaido for about a week.",
+    "They pack warm down jackets and snow boots for the cold.",
+    "Another family brings warm heat packs for their trip to Osaka."
    ],
    "glossary": {
     "Hong Kong": {
      "say": "HONG KONG",
-     "def": "Our home city by the sea, full of tall buildings and green hills.",
-     "zh": "香港（我們的家）"
+     "def": "A big busy city by the sea in southern China where we live.",
+     "zh": "香港，我哋住嘅地方"
     },
-    "degrees": {
-     "say": "dih-GREEZ",
-     "def": "Numbers we use to show how hot or cold the air is.",
-     "zh": "度（量度冷熱的單位）"
+    "Japan": {
+     "say": "juh-PAN",
+     "def": "A country of islands in Asia. It gets very snowy in winter.",
+     "zh": "日本，亞洲一個島國，冬天好多雪"
     },
-    "Tai Mo Shan": {
-     "say": "TY moh shan",
-     "def": "The tallest mountain in Hong Kong, where the air gets very cold.",
-     "zh": "大帽山（香港最高的山）"
+    "Hokkaido": {
+     "say": "hoh-KY-doh",
+     "def": "The big snowy island at the very top of Japan.",
+     "zh": "北海道，日本最北面好多雪嘅大島"
     },
-    "hikers": {
-     "say": "HY-kerz",
-     "def": "People who walk up hills and mountains for fun.",
-     "zh": "行山人士（喜歡上山散步的人）"
+    "Osaka": {
+     "say": "oh-SAH-kah",
+     "def": "A fun big city in western Japan.",
+     "zh": "大阪，日本西部一個好大嘅城市"
     },
-    "chilly": {
-     "say": "CHIL-ee",
-     "def": "A little bit cold, so you need a jacket or scarf.",
-     "zh": "涼颼颼、頗冷"
+    "down jackets": {
+     "say": "DOWN JAK-its",
+     "def": "Puffy winter coats filled with soft bird feathers to keep you warm.",
+     "zh": "羽絨褸，入面有軟羽毛嘅暖冬褸"
+    },
+    "heat packs": {
+     "say": "HEET paks",
+     "def": "Little pockets that get warm in your hands on cold days.",
+     "zh": "暖包，凍天時可以放喺手心保暖嘅小袋"
     }
    },
-   "fun_fact": "Tai Mo Shan dropped to minus 0.8 degrees early on Sunday morning, and one hiker even looked for frost!",
-   "image": "assets/2026-12-27/1-hong-kong-feels-very-cold.jpg"
+   "fun_fact": "One dad says his family may skip skiing and eat yummy food inside if the snow gets too heavy!",
+   "image": "assets/2026-12-28/1-hk-families-fly-to-snowy-japan.jpg"
   },
   {
-   "headline": "A Rare All-White Panda Grows Up!",
-   "emoji": "🐼",
-   "place": "Sichuan, China",
+   "headline": "Giant Ice Castles Shine in Harbin!",
+   "emoji": "🏰",
+   "place": "China",
    "flag": "🇨🇳",
-   "article_url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "image_url": "https://petapixel.com/assets/uploads/2026/12/rare-panda-feature-800x420.jpg",
-   "image_query": "giant panda China forest",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/cklyey99xd97o",
+   "image_query": "Harbin ice festival sculptures lights",
    "body": [
-    "A rare white panda lives in China!",
-    "It has no black spots around its eyes or ears.",
-    "Scientists first saw the panda in Wolong seven years ago.",
-    "Now he is a big adult, about nine years old.",
-    "Special forest cameras took over 400 photos and videos of him.",
-    "Thick trees and winter snow help him stay safe."
+    "Builders in Harbin, China made a giant park out of ice!",
+    "The magical ice park has six fun zones to walk through.",
+    "It is huge, like about 175 football fields side by side.",
+    "At night, bright colorful lights make the ice towers glow.",
+    "Kids can slide down a chilly ice slide and see Olaf!"
    ],
    "glossary": {
-    "rare": {
-     "say": "rair",
-     "def": "Very special and hard to find.",
-     "zh": "稀有、很難見到"
+    "Harbin": {
+     "say": "HAR-bin",
+     "def": "A very cold city in northern China famous for winter ice art.",
+     "zh": "哈爾濱，中國北部好凍嘅城市，以冰雕聞名"
     },
     "China": {
      "say": "CHY-nuh",
-     "def": "A very big country in Asia where giant pandas live.",
-     "zh": "中國"
+     "def": "A very big country in Asia.",
+     "zh": "中國，亞洲一個好大嘅國家"
     },
-    "Scientists": {
-     "say": "SY-en-tists",
-     "def": "People who study nature and learn new things.",
-     "zh": "科學家"
+    "zones": {
+     "say": "ZOHNZ",
+     "def": "Different parts or areas of a big park.",
+     "zh": "區域，大公園入面唔同嘅部分"
     },
-    "Wolong": {
-     "say": "WOH-long",
-     "def": "A green mountain park in Sichuan where wild pandas live.",
-     "zh": "臥龍（四川的大熊貓保護區）"
+    "chilly": {
+     "say": "CHIL-ee",
+     "def": "A little bit cold, like when you need a warm coat.",
+     "zh": "涼浸浸、凍凍哋"
     },
-    "adult": {
-     "say": "uh-DULT",
-     "def": "All grown up, not a baby anymore.",
-     "zh": "成年"
+    "Olaf": {
+     "say": "OH-laf",
+     "def": "The funny snowman friend from the Frozen movies.",
+     "zh": "小白（Olaf），《魔雪奇緣》入面嘅雪人"
     }
    },
-   "fun_fact": "In 2024, forest cameras saw a second all-white baby panda walking right next to its black-and-white mom!",
-   "image": "assets/2026-12-27/2-a-rare-all-white-panda-grows-up.jpg"
+   "fun_fact": "This is the 28th year of the park, and it has a special Frozen land with Elsa, Anna, and Olaf!",
+   "image": "assets/2026-12-28/2-giant-ice-castles-shine-in-harbin.jpg"
   },
   {
-   "headline": "Beavers Build a Safe River Home!",
-   "emoji": "🦫",
-   "place": "England",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/955f/live/a3f902a0-fdfb-11f1-9c21-952c94c219bc.jpg",
-   "image_query": "beaver dam river",
-   "body": [
-    "A beaver family builds big dams in England.",
-    "Four beavers moved to a quiet river ten months ago.",
-    "Now they even have a cute baby called a kit.",
-    "They stack mud and sticks to make two dams.",
-    "The dams slow the water and make deep ponds.",
-    "This new wetland gives many small animals a home."
-   ],
-   "glossary": {
-    "beaver": {
-     "say": "BEE-ver",
-     "def": "A furry animal with a flat tail that builds homes in rivers.",
-     "zh": "河狸（會用樹枝築堤的小動物）"
-    },
-    "dams": {
-     "say": "damz",
-     "def": "Walls made of mud and sticks that stop or slow water.",
-     "zh": "水壩／堤壩"
-    },
-    "England": {
-     "say": "ING-glund",
-     "def": "A country in the UK with green hills and quiet rivers.",
-     "zh": "英格蘭（英國的一部分）"
-    },
-    "kit": {
-     "say": "kit",
-     "def": "The special word for a baby beaver.",
-     "zh": "幼年河狸（河狸寶寶的英文稱呼）"
-    },
-    "wetland": {
-     "say": "WET-land",
-     "def": "Soft, watery land with ponds where birds, bugs, and frogs live.",
-     "zh": "濕地（充滿池塘和水草的自然家園）"
-    }
-   },
-   "fun_fact": "In the dry summer, a hidden camera caught the dad beaver carrying his baby kit in his mouth to deeper water!",
-   "image": "assets/2026-12-27/3-beavers-build-a-safe-river-home.jpg"
-  },
-  {
-   "headline": "A Spacecraft Visits a New Rock!",
-   "emoji": "🛰️",
-   "place": "Deep Space",
-   "flag": "🪐",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
-   "image_url": "https://media.esa.int/global/public/common/misc/2026/12/402903/image-thumb__402903__social_share/2-hera-360-v2-ezgif-com-optimize.9a3ee0fe.jpg",
-   "image_query": "Hera spacecraft asteroid ESA",
-   "body": [
-    "A space robot called Hera gets a fun new trip!",
-    "The spacecraft from Europe still has lots of extra fuel.",
-    "First, it studies two small space rocks.",
-    "Next, it flies eleven months to a giant asteroid named Benguella.",
-    "Benguella is twelve kilometers wide, much bigger than the first two!",
-    "Scientists want to see what this mystery rock looks like."
-   ],
-   "glossary": {
-    "Hera": {
-     "say": "HEE-ruh",
-     "def": "A spacecraft from Europe that flies near asteroids.",
-     "zh": "赫拉號（歐洲太空總署的探測器）"
-    },
-    "spacecraft": {
-     "say": "SPAYS-kraft",
-     "def": "A machine built to fly in space and take pictures.",
-     "zh": "太空船／探測器"
-    },
-    "Europe": {
-     "say": "YOOR-up",
-     "def": "A big part of the world with countries like France and Germany.",
-     "zh": "歐洲"
-    },
-    "fuel": {
-     "say": "FYOOL",
-     "def": "The power liquid or gas that helps a rocket move.",
-     "zh": "燃料"
-    },
-    "asteroid": {
-     "say": "AS-ter-oyd",
-     "def": "A big rock that floats around the Sun in space.",
-     "zh": "小行星（在太空飄浮的大石頭）"
-    },
-    "Benguella": {
-     "say": "ben-GWEL-uh",
-     "def": "The mystery giant rock in space that Hera will visit in 2028.",
-     "zh": "本蓋拉星（赫拉號 2028 年要探訪的小行星）"
-    }
-   },
-   "fun_fact": "Hera will fly past Benguella on 8 May 2028 for one day, and then zoom back to check the first two asteroids again.",
-   "image": "assets/2026-12-27/4-a-spacecraft-visits-a-new-rock.jpg"
-  },
-  {
-   "headline": "Bright New Windows Shine in Paris!",
-   "emoji": "🪟",
-   "place": "Paris, France",
-   "flag": "🇫🇷",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c9p833355zlyo",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2892/live/2dab6ca0-fae5-11f1-9a3b-5d1eca5dc5f4.png",
-   "image_query": "Notre Dame cathedral stained glass windows Paris",
-   "body": [
-    "A famous church in Paris has six bright new windows.",
-    "Its name is Notre-Dame, and it is nearly 700 years old.",
-    "French artist Claire Tabouret drew the colorful glass designs.",
-    "Sunlight shines through the glass like a rainbow indoors.",
-    "Workers fixed this cathedral after a big fire years ago.",
-    "Millions of visitors come from everywhere to look inside."
-   ],
-   "glossary": {
-    "Paris": {
-     "say": "PAIR-is",
-     "def": "A famous city in France with tall towers and pretty art.",
-     "zh": "巴黎（法國的首都）"
-    },
-    "Notre-Dame": {
-     "say": "NOH-truh dahm",
-     "def": "A very old, famous church in Paris with tall bells.",
-     "zh": "聖母院（巴黎著名的古老教堂）"
-    },
-    "artist": {
-     "say": "AR-tist",
-     "def": "A person who paints, draws, or makes pretty things.",
-     "zh": "藝術家"
-    },
-    "Claire Tabouret": {
-     "say": "klair tab-oo-RAY",
-     "def": "The French artist who drew the new colorful window pictures.",
-     "zh": "克萊兒·塔布雷（設計新彩繪玻璃的法國藝術家）"
-    },
-    "cathedral": {
-     "say": "kuh-THEE-drul",
-     "def": "A very big and grand church.",
-     "zh": "大教堂"
-    }
-   },
-   "fun_fact": "These six new windows were made in the French city of Reims and mark the first big new addition since Notre-Dame reopened in 2024.",
-   "image": "assets/2026-12-27/5-bright-new-windows-shine-in-paris.jpg"
-  },
-  {
-   "headline": "Cheese Can Be Heart Healthy!",
-   "emoji": "🧀",
-   "place": "USA",
+   "headline": "Big City Saves Lots of Rainwater!",
+   "emoji": "💧",
+   "place": "United States",
    "flag": "🇺🇸",
-   "article_url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg",
-   "image_query": "cheddar cheese plate",
+   "article_url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "image_query": "Los Angeles river rainwater",
    "body": [
-    "Good news for cheese fans in the USA!",
-    "A new study says hard cheese is okay for your heart.",
-    "Scientists read over 50 older studies about cow's milk cheese.",
-    "One small piece each day, like cheddar, is fine to eat.",
-    "Cheese has calcium that helps keep our body strong.",
-    "Just remember not to eat too much at once!"
+    "Los Angeles saved tons of rain from big winter storms!",
+    "The city caught more than three billion gallons of fresh rainwater.",
+    "That is enough water to fill over 5,000 big swimming pools!",
+    "It can help more than 40,000 families for one whole year.",
+    "People catch rain in barrels and save it under the ground."
    ],
    "glossary": {
-    "USA": {
-     "say": "you-ess-AY",
-     "def": "Short name for the United States of America, a big country.",
-     "zh": "美國"
+    "Los Angeles": {
+     "say": "los AN-juh-lus",
+     "def": "A big sunny city by the ocean in the United States.",
+     "zh": "洛杉磯，美國靠海嘅一個大城市"
     },
-    "study": {
-     "say": "STUH-dee",
-     "def": "Careful work that scientists do to check facts and learn.",
-     "zh": "研究"
+    "billion": {
+     "say": "BIL-yun",
+     "def": "A super big number! It is one thousand millions.",
+     "zh": "十億，非常大嘅數字"
     },
-    "heart": {
-     "say": "hart",
-     "def": "The strong muscle in your chest that pumps blood.",
-     "zh": "心臟"
+    "gallons": {
+     "say": "GAL-unz",
+     "def": "Big units for measuring water. One big milk jug is one gallon.",
+     "zh": "加侖，量度液體容量嘅單位"
     },
-    "cheddar": {
-     "say": "CHED-er",
-     "def": "A yummy, yellow kind of hard cheese.",
-     "zh": "車打芝士（一種常見的硬芝士）"
+    "rainwater": {
+     "say": "RAYN-wah-ter",
+     "def": "Clean water that falls down from the clouds as rain.",
+     "zh": "雨水，由天落落嚟嘅水"
     },
-    "calcium": {
-     "say": "KAL-see-um",
-     "def": "Good stuff in milk and cheese that makes your bones strong.",
-     "zh": "鈣質（令骨骼強壯的營養素）"
+    "barrels": {
+     "say": "BAIR-ulz",
+     "def": "Big round tubs that hold lots of water like a giant cup.",
+     "zh": "大桶，用嚟儲水嘅圓形容器"
     }
    },
-   "fun_fact": "The researchers say up to 40 grams of unmelted hard cheese a day is fine, and one professor keeps a whole fridge drawer just for cheese!",
-   "image": "assets/2026-12-27/6-cheese-can-be-heart-healthy.jpg"
+   "fun_fact": "The city keeps extra rain inside underground spaces called groundwater banks before cleaning it for homes!",
+   "image": "assets/2026-12-28/3-big-city-saves-lots-of-rainwater.jpg"
+  },
+  {
+   "headline": "Glowing Ice Rings Around the Moon!",
+   "emoji": "🌙",
+   "place": "Canada",
+   "flag": "🇨🇦",
+   "article_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "image_query": "moon halo ice crystals night sky",
+   "body": [
+    "NASA shared a magical photo of rings around the Moon!",
+    "A man in Manitoba, Canada saw it one cold winter morning.",
+    "Millions of tiny falling ice crystals catch the bright moonlight.",
+    "They bend the light into a bright glowing ring called a halo.",
+    "Two bright spots called moon dogs shine on both sides!"
+   ],
+   "glossary": {
+    "NASA": {
+     "say": "NA-suh",
+     "def": "The American space team that studies stars, moons, and rockets.",
+     "zh": "美國太空總署，研究太空同星球嘅機構"
+    },
+    "Manitoba": {
+     "say": "man-ih-TOH-buh",
+     "def": "A big cold place in the middle of Canada with lots of snow.",
+     "zh": "曼尼托巴省，加拿大中部冬天好凍嘅地方"
+    },
+    "Canada": {
+     "say": "KAN-uh-duh",
+     "def": "A huge snowy country at the top of North America.",
+     "zh": "加拿大，北美洲最北面嘅大國"
+    },
+    "crystals": {
+     "say": "KRIS-tulz",
+     "def": "Tiny shiny bits of ice, like very small snowflakes.",
+     "zh": "冰晶，好似細細粒雪花咁閃嘅冰粒"
+    },
+    "halo": {
+     "say": "HAY-loh",
+     "def": "A big glowing circle of light around the Moon or Sun.",
+     "zh": "光環（暈），圍住月亮或太陽嘅光圈"
+    },
+    "moon dogs": {
+     "say": "MOON dogz",
+     "def": "Bright spots of light that sit beside the Moon in freezing skies.",
+     "zh": "幻月，喺好凍嘅天空出現喺月亮兩旁嘅光點"
+    }
+   },
+   "fun_fact": "Only a few minutes later, almost all the glowing rings disappeared and the sky looked normal again!",
+   "image": "assets/2026-12-28/4-glowing-ice-rings-around-the-moon.jpg"
+  },
+  {
+   "headline": "Moon Ship Tests Giant Solar Wings!",
+   "emoji": "🚀",
+   "place": "Netherlands",
+   "flag": "🇳🇱",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "image_query": "Orion spacecraft solar wings",
+   "body": [
+    "Space engineers in the Netherlands test parts for a Moon spaceship.",
+    "The ship has four giant solar wings to catch bright sunlight.",
+    "Each wing is seven metres long, taller than a tall giraffe!",
+    "Special motors turn the wings to follow the Sun.",
+    "They give power to the Artemis astronauts flying to the Moon!"
+   ],
+   "glossary": {
+    "Netherlands": {
+     "say": "NETH-er-lundz",
+     "def": "A flat, green country in Europe famous for bikes and windmills.",
+     "zh": "荷蘭，歐洲一個以單車同風車聞名嘅國家"
+    },
+    "engineers": {
+     "say": "en-jih-NEERZ",
+     "def": "Smart builders who design and test machines and rockets.",
+     "zh": "工程師，設計同測試機器、火箭嘅人"
+    },
+    "solar": {
+     "say": "SOH-ler",
+     "def": "Coming from the Sun. Solar wings turn sunlight into power.",
+     "zh": "太陽能嘅，將陽光變成電力"
+    },
+    "metres": {
+     "say": "MEE-terz",
+     "def": "A way to measure length. A grown-up bed is about two metres long.",
+     "zh": "米，量度長度嘅單位"
+    },
+    "Artemis": {
+     "say": "AR-tuh-mis",
+     "def": "NASA's big team mission to send astronauts back to the Moon.",
+     "zh": "阿提米絲計劃，送太空人再去月球嘅任務"
+    },
+    "astronauts": {
+     "say": "AS-truh-nawts",
+     "def": "Brave space explorers who travel inside rockets to space.",
+     "zh": "太空人，坐火箭去太空探險嘅人"
+    }
+   },
+   "fun_fact": "Engineers tested the wing parts inside a room with blue pyramid walls and wooden furniture so nothing blocks the signals!",
+   "image": "assets/2026-12-28/5-moon-ship-tests-giant-solar-wings.jpg"
+  },
+  {
+   "headline": "Clay Fun Beats Too Much Screen Time!",
+   "emoji": "🏺",
+   "place": "Northern Ireland",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
+   "image_query": "pottery clay wheel hands",
+   "body": [
+    "An artist in Northern Ireland helps people play without phone screens.",
+    "Grown-ups in the UK spend over four hours online each day.",
+    "Lisa McCabe helps people shape soft clay into pretty vases.",
+    "She says touching real clay makes her feel calm and happy.",
+    "People can also watch birds or walk outside in green parks."
+   ],
+   "glossary": {
+    "Northern Ireland": {
+     "say": "NOR-thern EYE-er-lund",
+     "def": "Part of the UK with green hills, lakes, and old castles.",
+     "zh": "北愛爾蘭，英國嘅一部分，有好多綠色山丘同湖"
+    },
+    "screens": {
+     "say": "SKREENZ",
+     "def": "The glowing glass faces on phones, tablets, and TVs.",
+     "zh": "螢幕，手機、平板電腦同電視發光嘅畫面"
+    },
+    "UK": {
+     "say": "yoo KAY",
+     "def": "Short for United Kingdom, a country made of four lands in Europe.",
+     "zh": "英國嘅簡稱"
+    },
+    "Lisa McCabe": {
+     "say": "LEE-suh muh-KAYB",
+     "def": "A friendly pottery maker who teaches people to shape clay.",
+     "zh": "麗莎·麥凱布，一位教人整陶瓷嘅藝術家"
+    },
+    "clay": {
+     "say": "KLAY",
+     "def": "Soft, squishy mud that you can mold into bowls and cups.",
+     "zh": "陶泥，軟綿綿可以揑成碗同杯嘅泥"
+    },
+    "calm": {
+     "say": "KAHM",
+     "def": "Feeling quiet, peaceful, and relaxed inside.",
+     "zh": "平靜，好舒服好放鬆嘅感覺"
+    }
+   },
+   "fun_fact": "Lisa's family puts their phones away during meals so they can go outside or make art together!",
+   "image": "assets/2026-12-28/6-clay-fun-beats-too-much-screen-time.jpg"
   }
  ]
 }
