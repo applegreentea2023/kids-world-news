@@ -1,23 +1,23 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "SCMP, CNA, Good News Network, BBC Weather, NASA, Smithsonian",
+ "credits": "RTHK, Good News Network, BBC Newsround, NASA",
  "stories": [
   {
-   "headline": "A Sunny Charity Party in HK!",
-   "emoji": "🎉",
+   "headline": "Fast Camera Gate at the Big Bridge!",
+   "emoji": "🚗",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://www.scmp.com/news/hong-kong/society/article/3379613/chomping-charity-medical-group-ends-fundraising-drive-games-eating-contest",
-   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/0cf141c3-f81d-46a7-ae07-b0e89add8a1f_426ab543.jpg?itok=U0_SAzmc&v=1798512224",
-   "image_query": "Hong Kong hospital charity party games",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883114-20261228.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883114_1_M_20261228151919.jpg",
+   "image_query": "Hong Kong Zhuhai Macao Bridge car border",
    "body": [
-    "Doctors and staff at a Hong Kong hospital threw a sunny party!",
-    "They played pickleball and held a funny tomato-eating contest.",
-    "Everyone joined game stalls, ate snacks, and played in team games.",
-    "The party ended a month-long charity drive for Operation Santa Claus.",
-    "This hospital group has helped the charity for 18 years!"
+    "A new smart camera lane opens soon in Hong Kong!",
+    "It is at the Hong Kong-Zhuhai-Macao Bridge starting January 4.",
+    "Drivers stop briefly, roll down the window, and look at the camera.",
+    "No one needs to step out or show papers!",
+    "Checks take just 20 seconds, six times faster than two minutes before."
    ],
    "glossary": {
     "Hong Kong": {
@@ -25,279 +25,285 @@
      "def": "Our busy home city by the sea in southern China.",
      "zh": "香港，我哋住嘅城市"
     },
+    "Hong Kong-Zhuhai-Macao Bridge": {
+     "say": "hong kong joo-HY muh-KOW brij",
+     "def": "A super long sea bridge that links Hong Kong, Zhuhai, and Macao.",
+     "zh": "港珠澳大橋，連接香港、珠海同澳門嘅大橋"
+    },
+    "January": {
+     "say": "JAN-yoo-air-ee",
+     "def": "The very first month of every new year.",
+     "zh": "一月，每年嘅第一個月"
+    },
+    "seconds": {
+     "say": "SEK-undz",
+     "def": "Very short ticks of time. Sixty seconds make one minute!",
+     "zh": "秒，好短嘅時間單位（60秒等於1分鐘）"
+    },
+    "camera": {
+     "say": "KAM-er-uh",
+     "def": "A machine that takes photos to see who is there.",
+     "zh": "相機／鏡頭，用嚟影相嘅機器"
+    },
+    "lane": {
+     "say": "layn",
+     "def": "One marked road path for cars to drive through.",
+     "zh": "行車線，馬路上畀車行嘅一條線"
+    }
+   },
+   "fun_fact": "Cars cross this bridge about 13,000 times every day, and the smart cameras even work at night and in heavy rain!",
+   "image": "assets/2026-12-30/1-fast-camera-gate-at-the-big-bridge.jpg"
+  },
+  {
+   "headline": "Baseball Hits Help Kids!",
+   "emoji": "⚾",
+   "place": "South Korea",
+   "flag": "🇰🇷",
+   "article_url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+   "image_query": "baseball player batting stadium",
+   "body": [
+    "A baseball player turns every hit into help for kids!",
+    "Jung Hoo Lee plays for the San Francisco Giants.",
+    "He got 149 hits last season, including 10 home runs.",
+    "He gave about $18,600 to a special hospital in Seoul, South Korea.",
+    "The hospital uses fun exercises and robot helpers for kids with disabilities."
+   ],
+   "glossary": {
+    "Jung Hoo Lee": {
+     "say": "jung hoo LEE",
+     "def": "A kind baseball player from South Korea who helps children.",
+     "zh": "李政厚，一位好有愛心嘅韓國棒球選手"
+    },
+    "San Francisco Giants": {
+     "say": "san fran-SIS-koh JY-unts",
+     "def": "A famous baseball team in California, America.",
+     "zh": "三藩市巨人隊，美國一支好出名嘅棒球隊"
+    },
+    "Seoul": {
+     "say": "SOHL",
+     "def": "The big capital city of South Korea.",
+     "zh": "首爾，南韓嘅首都"
+    },
+    "South Korea": {
+     "say": "sowth kuh-REE-uh",
+     "def": "A country in East Asia famous for tasty food and baseball.",
+     "zh": "南韓，東亞一個國家"
+    },
     "hospital": {
      "say": "HOS-pih-tul",
-     "def": "A big place where doctors and nurses help people feel better.",
-     "zh": "醫院，醫生同護士幫人睇病嘅地方"
+     "def": "A place where doctors and helpers care for sick or hurt people.",
+     "zh": "醫院，醫生幫人睇病同做治療嘅地方"
     },
-    "pickleball": {
-     "say": "PIK-ul-bawl",
-     "def": "A fun game like mini tennis played with paddles and a light ball.",
-     "zh": "匹克球，一種用球拍打輕膠波嘅運動"
-    },
-    "tomato-eating": {
-     "say": "tuh-MAY-toh EE-ting",
-     "def": "A silly contest to see who eats juicy red tomatoes fastest!",
-     "zh": "食番茄（比賽），睇吓邊個食番茄最快"
-    },
-    "charity": {
-     "say": "CHAIR-ih-tee",
-     "def": "A group that raises money or gifts to help other people.",
-     "zh": "慈善機構，籌款幫助有需要嘅人"
-    },
-    "Operation Santa Claus": {
-     "say": "op-uh-RAY-shun SAN-tuh klawz",
-     "def": "A big Hong Kong charity drive run every Christmas season.",
-     "zh": "愛心聖誕大行動，香港每年聖誕嘅慈善籌款活動"
+    "disabilities": {
+     "say": "dis-uh-BIL-ih-teez",
+     "def": "When someone's body or brain works differently and needs extra help.",
+     "zh": "身心障礙，身體或大腦唔同、需要額外幫手嘅情況"
     }
    },
-   "fun_fact": "The South China Morning Post and RTHK run Operation Santa Claus together every year!",
-   "image": "assets/2026-12-29/1-a-sunny-charity-party-in-hk.jpg"
+   "fun_fact": "This is the eighth year in a row that Jung Hoo Lee has given money to help kids at this hospital!",
+   "image": "assets/2026-12-30/2-baseball-hits-help-kids.jpg"
   },
   {
-   "headline": "Clean Electric Three-Wheelers in India!",
-   "emoji": "🛺",
-   "place": "India",
-   "flag": "🇮🇳",
-   "article_url": "https://www.channelnewsasia.com/asia/india-auto-rickshaw-electric-charging-challenges-6740841",
-   "image_url": "https://dam.mediacorp.sg/image/upload/s--sZ_nJj9x--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/india_daily_life_44473.jpg?itok=VE2aUMd3",
-   "image_query": "India electric auto rickshaw street",
+   "headline": "A Very Rare Spider Found!",
+   "emoji": "🕷️",
+   "place": "Wales",
+   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c6vg2yjy2ygjo",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e012/live/7769d230-f7ae-11f1-a177-cdd300155b36.jpg",
+   "image_query": "small brown spider leaf wetland",
    "body": [
-    "More electric auto rickshaws are zooming down busy streets in India!",
-    "These little three-wheelers use electricity to help keep the air clean.",
-    "Almost seven in ten new three-wheelers sold there last year were electric.",
-    "Starting in January 2027, New Delhi stops registering new petrol ones.",
-    "One big maker even won an Earthshot Prize for cleaner air!"
+    "Scientists found a very rare spider in Wales for the first time!",
+    "The tiny light brown bug is called a Rosser's Sac spider.",
+    "It lives in a wet, grassy home called Crymlyn Bog near Swansea.",
+    "Before this, people only knew it lived in one place in England.",
+    "Safe wetlands give rare little creatures a cozy place to grow."
    ],
    "glossary": {
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A very big country in Asia with lots of busy cities.",
-     "zh": "印度，亞洲一個非常大嘅國家"
+    "Wales": {
+     "say": "WAYLZ",
+     "def": "A green country with hills and coasts in the United Kingdom.",
+     "zh": "威爾斯，英國入面一個好多草地同海岸嘅地方"
     },
-    "auto rickshaws": {
-     "say": "AW-toh RIK-shaws",
-     "def": "Small taxis with three wheels that zip through city streets.",
-     "zh": "三輪篤篤車（自動三輪車），喺街道穿梭嘅小車"
+    "Rosser's Sac": {
+     "say": "ROS-erz SAK",
+     "def": "The special name of a tiny, super rare light brown spider.",
+     "zh": "羅瑟氏囊蛛，一種好細好稀有嘅淺啡色蜘蛛"
     },
-    "electricity": {
-     "say": "ih-lek-TRIS-ih-tee",
-     "def": "Clean power that runs lights, toys, and electric cars.",
-     "zh": "電力，可以開燈同推動電動車嘅能源"
+    "Crymlyn Bog": {
+     "say": "KRIM-lin BOG",
+     "def": "A protected, wet and grassy nature area in Wales.",
+     "zh": "克林林沼澤，威爾斯一個受保護嘅濕地"
     },
-    "New Delhi": {
-     "say": "noo DEL-ee",
-     "def": "The big capital city of India.",
-     "zh": "新德里，印度嘅首都"
+    "Swansea": {
+     "say": "SWON-zee",
+     "def": "A seaside city in Wales close to Crymlyn Bog.",
+     "zh": "斯旺西，威爾斯一個近海城市"
     },
-    "petrol": {
-     "say": "PET-rul",
-     "def": "Liquid fuel that makes smoky car engines run.",
-     "zh": "汽油，令傳統汽車行駛嘅燃料"
-    },
-    "Earthshot Prize": {
-     "say": "URTH-shot pryz",
-     "def": "A famous award for smart ideas that help our planet.",
-     "zh": "為地球奮鬥獎，表揚保護地球嘅好方法"
-    }
-   },
-   "fun_fact": "Driver Guddu Khan drives over 100 kilometres a day and says charging costs less than half as much as gas!",
-   "image": "assets/2026-12-29/2-clean-electric-three-wheelers-in-india.jpg"
-  },
-  {
-   "headline": "Hidden Rivers Under London Come Back!",
-   "emoji": "🦆",
-   "place": "United Kingdom",
-   "flag": "🇬🇧",
-   "article_url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA-1024x565.jpg",
-   "image_query": "London wetland river stream nature park",
-   "body": [
-    "London wants to dig up hidden rivers under its busy streets!",
-    "About 21 old rivers were buried underground long ago.",
-    "City Hall plans to check 10 places for bringing rivers back.",
-    "One north London park already opened a buried stream into sunlight.",
-    "Birds love it, and its wetlands hold floodwater during heavy rain!"
-   ],
-   "glossary": {
-    "London": {
-     "say": "LUN-dun",
-     "def": "The big capital city of the United Kingdom.",
-     "zh": "倫敦，英國嘅首都"
-    },
-    "buried": {
-     "say": "BER-eed",
-     "def": "Hidden deep down under dirt, grass, or city roads.",
-     "zh": "埋藏（喺地底）"
-    },
-    "underground": {
-     "say": "UN-der-grownd",
-     "def": "Beneath the ground, where you cannot see it from above.",
-     "zh": "地底下面"
-    },
-    "stream": {
-     "say": "streem",
-     "def": "A small, narrow river of flowing water.",
-     "zh": "小溪，細細條流動嘅河"
+    "England": {
+     "say": "ING-lund",
+     "def": "The biggest country inside the United Kingdom, next to Wales.",
+     "zh": "英格蘭，英國入面最大嘅地區"
     },
     "wetlands": {
      "say": "WET-landz",
-     "def": "Soft, wet places with water and plants where birds live.",
-     "zh": "濕地，有水有植物、雀仔最鍾意住嘅地方"
-    },
-    "floodwater": {
-     "say": "FLUD-wah-ter",
-     "def": "Extra rainwater that covers land when it rains very hard.",
-     "zh": "洪水／積水，落大雨時多咗出嚟嘅水"
+     "def": "Soft, wet lands full of water and plants where wildlife lives.",
+     "zh": "濕地，有水有植物、好多小動物住嘅地方"
     }
    },
-   "fun_fact": "In one London shopping arcade basement, a small hidden stream still flows with goldfish swimming inside!",
-   "image": "assets/2026-12-29/3-hidden-rivers-under-london-come-back.jpg"
+   "fun_fact": "Since scientists first saw this spider in Britain in 1951, there have been only 33 sightings!",
+   "image": "assets/2026-12-30/3-a-very-rare-spider-found.jpg"
   },
   {
-   "headline": "Bright Fireball Shooting Stars Are Coming!",
-   "emoji": "🌠",
-   "place": "Night Sky",
-   "flag": "🌠",
-   "article_url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
-   "image_query": "meteor shower shooting star night sky",
+   "headline": "Astronauts Fix the Space Station!",
+   "emoji": "🧑‍🚀",
+   "place": "Space",
+   "flag": "🛰️",
+   "article_url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "image_url": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+   "image_query": "astronaut spacewalk International Space Station",
    "body": [
-    "A bright meteor shower is lighting up the night sky!",
-    "It is called the Quadrantid meteor shower, and it lasts until January 12.",
-    "The biggest night is between January 3 and January 4, 2027.",
-    "People may see up to 120 shooting stars in one hour!",
-    "Tiny dust bits like sand grains turn into glowing blue fireballs."
+    "Two astronauts just fixed a big machine outside the space station!",
+    "Anil Menon from NASA and Joshua Kutryk from Canada floated in space.",
+    "They worked for over six hours on a cooling pump.",
+    "They hooked up four tubes to turn the spare pump on.",
+    "Now the International Space Station stays cool and works great again!"
    ],
    "glossary": {
-    "meteor shower": {
-     "say": "MEE-tee-or SHOW-er",
-     "def": "When lots of bright shooting stars zip across the dark sky.",
-     "zh": "流星雨，好多粒發光流星劃過夜空"
+    "astronauts": {
+     "say": "AS-truh-nawts",
+     "def": "Trained explorers who fly in rockets and work in space.",
+     "zh": "太空人，坐火箭上太空工作嘅探險家"
     },
-    "Quadrantid": {
-     "say": "KWOD-run-tid",
-     "def": "The special name of the big shooting star show every January.",
-     "zh": "象限儀座流星雨，每年一月好壯觀嘅流星雨"
+    "Anil Menon": {
+     "say": "uh-NEEL MEN-un",
+     "def": "A NASA astronaut who walked outside to fix the station.",
+     "zh": "阿尼爾·梅農，美國太空總署嘅太空人"
     },
-    "shooting stars": {
-     "say": "SHOO-ting starz",
-     "def": "Quick streaks of light in the sky. They are really burning dust!",
-     "zh": "流星，喺夜空閃過嘅光線"
-    },
-    "sand grains": {
-     "say": "sand graynz",
-     "def": "Super tiny pieces of sand from a beach.",
-     "zh": "沙粒，沙灘上好細好細嘅一粒沙"
-    },
-    "fireballs": {
-     "say": "FY-er-bawlz",
-     "def": "Extra bright and colorful shooting stars that glow longer.",
-     "zh": "火流星，比普通流星更光、停留更耐嘅流星"
-    }
-   },
-   "fun_fact": "This space dust falls from a rock called 2003 EH1 and zooms into our sky at up to 70 kilometres every second!",
-   "image": "assets/2026-12-29/4-bright-fireball-shooting-stars-are-comin.jpg"
-  },
-  {
-   "headline": "Uranus Shows Off Its Rings!",
-   "emoji": "🪐",
-   "place": "Solar System",
-   "flag": "🪐",
-   "article_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-   "image_query": "Uranus rings Webb telescope",
-   "body": [
-    "NASA shared a super clear photo of the planet Uranus!",
-    "The James Webb Space Telescope took this picture far in space.",
-    "Uranus wears thin vertical rings that go straight up and down.",
-    "You can spot nine glowing moons near the bright round planet.",
-    "Uranus is not lonely because it actually has 29 moons!"
-   ],
-   "glossary": {
     "NASA": {
      "say": "NA-suh",
      "def": "The American space team that explores planets, moons, and stars.",
      "zh": "美國太空總署，探索宇宙嘅機構"
     },
-    "planet": {
-     "say": "PLAN-it",
-     "def": "A giant round world in space that moves around the Sun.",
-     "zh": "行星，圍住太陽轉嘅大星球"
+    "Joshua Kutryk": {
+     "say": "JOSH-yoo-uh KOO-trik",
+     "def": "A Canadian astronaut who helped fix the cooling pump.",
+     "zh": "喬舒亞·庫特里克，加拿大嘅太空人"
     },
-    "Uranus": {
-     "say": "YOOR-uh-nus",
-     "def": "A huge, cold faraway planet with rings that stand up sideways.",
-     "zh": "天王星，太陽系入面一粒有豎起光環嘅行星"
+    "Canada": {
+     "say": "KAN-uh-duh",
+     "def": "A very big, snowy country in North America.",
+     "zh": "加拿大，北美洲一個好大嘅國家"
     },
-    "James Webb Space Telescope": {
-     "say": "jaymz WEB spays TEL-uh-skohp",
-     "def": "A giant flying camera in space that sees faraway planets and stars.",
-     "zh": "詹姆斯·韋伯太空望遠鏡，喺太空影遙遠星球嘅大相機"
-    },
-    "vertical": {
-     "say": "VER-tih-kul",
-     "def": "Going straight up and down, like a standing pole.",
-     "zh": "垂直，打直企住嘅方向"
-    },
-    "moons": {
-     "say": "moonz",
-     "def": "Smaller round worlds that fly in circles around a planet.",
-     "zh": "衛星／月亮，圍住行星轉嘅細星球"
+    "International Space Station": {
+     "say": "in-ter-NASH-un-ul spays STAY-shun",
+     "def": "A giant science home flying high above Earth where astronauts live.",
+     "zh": "國際太空站，圍住地球飛嘅大太空實驗室"
     }
    },
-   "fun_fact": "Most of the moons around Uranus are named after characters from famous old plays and poems by Shakespeare and Alexander Pope!",
-   "image": "assets/2026-12-29/5-uranus-shows-off-its-rings.jpg"
+   "fun_fact": "This was the 289th spacewalk ever done to build and take care of the International Space Station!",
+   "image": "assets/2026-12-30/4-astronauts-fix-the-space-station.jpg"
   },
   {
-   "headline": "Twenty Giant Paintings Get a Home!",
-   "emoji": "🎨",
-   "place": "Czechia",
-   "flag": "🇨🇿",
-   "article_url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
-   "image_url": "https://th-thumbnailer.cdn-si-edu.com/WCvri-kKSMzALjkkJ8TffP6aDAI=/1026x684/filters:focal%281891x1333:1892x1334%29/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/30/c030bcda-ccb9-4e7f-bb03-1f045b621edb/zavedeni_slovanske_liturgie_na_velke_morave.jpg",
-   "image_query": "Alphonse Mucha Slav Epic painting",
+   "headline": "Warm Little Beds Help Tiny Babies!",
+   "emoji": "👶",
+   "place": "37 Countries",
+   "flag": "🌍",
+   "article_url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982-1024x623.jpg",
+   "image_query": "hospital baby incubator warmth",
    "body": [
-    "Twenty giant paintings are getting a forever home in Prague!",
-    "Czech painter Alphonse Mucha made them about 100 years ago.",
-    "The biggest painting is over 26 feet wide and 20 feet tall!",
-    "That is taller than a double-decker bus or a tall giraffe.",
-    "Prague plans to fix up a special hall to show them."
+    "A clever new baby bed is keeping tiny newborns warm and safe!",
+    "It is called an IncuNest, and builders make parts with 3D printers.",
+    "It costs much less than usual beds and runs on a car battery.",
+    "Teams sent 305 of these beds to hospitals in 37 countries.",
+    "Over 5,000 little babies got warm help in places like India and Senegal!"
    ],
    "glossary": {
-    "paintings": {
-     "say": "PAYN-tingz",
-     "def": "Big pictures made with brushes and colorful paint.",
-     "zh": "畫作，用畫筆同顏料畫嘅圖畫"
+    "newborns": {
+     "say": "NOO-bornz",
+     "def": "Brand new babies who were just born a short time ago.",
+     "zh": "初生嬰兒，啱啱出世嘅BB"
     },
-    "Prague": {
-     "say": "PRAHG",
-     "def": "A pretty old capital city in Czechia, Europe.",
-     "zh": "布拉格，歐洲捷克嘅首都"
+    "IncuNest": {
+     "say": "IN-kyoo-nest",
+     "def": "A low-cost warm bed that keeps tiny babies cozy and safe.",
+     "zh": "IncuNest，一種平價又保暖嘅初生BB床（保溫箱）"
     },
-    "Czech": {
-     "say": "CHEK",
-     "def": "From the European country of Czechia.",
-     "zh": "捷克嘅"
+    "3D printers": {
+     "say": "three-DEE PRIN-terz",
+     "def": "Smart machines that build real plastic parts layer by layer.",
+     "zh": "3D打印機，可以一層一層印出立體零件嘅機器"
     },
-    "Alphonse Mucha": {
-     "say": "AL-fonz MOO-hah",
-     "def": "A famous artist who painted giant history pictures.",
-     "zh": "阿爾豐斯·慕夏，一位好出名嘅捷克畫家"
+    "hospitals": {
+     "say": "HOS-pih-tulz",
+     "def": "Big places where doctors and nurses help people feel better.",
+     "zh": "醫院，醫生同護士幫人嘅地方"
     },
-    "double-decker": {
-     "say": "DUB-ul DEK-er",
-     "def": "A tall bus with two floors, like the buses in Hong Kong!",
-     "zh": "雙層（巴士），好似香港有上下兩層嘅巴士"
+    "India": {
+     "say": "IN-dee-uh",
+     "def": "A very big country in Asia with lots of busy cities.",
+     "zh": "印度，亞洲一個非常大嘅國家"
     },
-    "hall": {
-     "say": "hawl",
-     "def": "A very big room where people walk in to look at art.",
-     "zh": "大展廳，好大可以畀人入去睇畫嘅房間"
+    "Senegal": {
+     "say": "SEN-uh-gawl",
+     "def": "A sunny country in West Africa by the ocean.",
+     "zh": "塞內加爾，西非一個近海國家"
     }
    },
-   "fun_fact": "These giant paintings even traveled to Chicago, Brooklyn, and Tokyo so people far away could see them!",
-   "image": "assets/2026-12-29/6-twenty-giant-paintings-get-a-home.jpg"
+   "fun_fact": "All the IncuNest beds together have worked for 81,000 hours — that is more than nine whole years!",
+   "image": "assets/2026-12-30/5-warm-little-beds-help-tiny-babies.jpg"
+  },
+  {
+   "headline": "A Giant Number Two in a Lake!",
+   "emoji": "🌊",
+   "place": "Montenegro & Albania",
+   "flag": "🇲🇪",
+   "article_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+   "image_query": "Lake Skadar space view water",
+   "body": [
+    "NASA shared a space photo of a lake showing a giant number 2!",
+    "It is Lake Skadar, the biggest lake on the Balkan Peninsula.",
+    "Swirling mud and sand make the shiny green shape in the water.",
+    "An astronaut snapped this photo from high above in 2020.",
+    "Now NASA shares it as we count down to 2027!",
+    "Both Montenegro and Albania protect the lake for birds, eels, and fish."
+   ],
+   "glossary": {
+    "Lake Skadar": {
+     "say": "layk SKAH-dar",
+     "def": "A very big freshwater lake between Montenegro and Albania.",
+     "zh": "斯庫台湖，歐洲兩個國家之間嘅大湖"
+    },
+    "Balkan Peninsula": {
+     "say": "BAWL-kun puh-NIN-suh-luh",
+     "def": "A big piece of land with mountains and seas in southeast Europe.",
+     "zh": "巴爾幹半島，歐洲東南部一塊好多山嘅陸地"
+    },
+    "Swirling": {
+     "say": "SWUR-ling",
+     "def": "Spinning around and around in soft curves, like milk in cocoa.",
+     "zh": "打轉／漩渦，好似攪拌緊嘅水咁打圈"
+    },
+    "astronaut": {
+     "say": "AS-truh-nawt",
+     "def": "A trained explorer who flies in rockets and lives in space.",
+     "zh": "太空人，上太空工作嘅探險家"
+    },
+    "Montenegro": {
+     "say": "mon-tuh-NEE-groh",
+     "def": "A small country in Europe with tall mountains and a blue coast.",
+     "zh": "黑山（門的內哥羅），歐洲一個有山有海嘅細國家"
+    },
+    "Albania": {
+     "say": "al-BAY-nee-uh",
+     "def": "A sunny European country right next to Montenegro.",
+     "zh": "阿爾巴尼亞，黑山隔籬嘅歐洲國家"
+    }
+   },
+   "fun_fact": "Parts of Lake Skadar are so deep that the bottom sits lower than the sea!",
+   "image": "assets/2026-12-30/6-a-giant-number-two-in-a-lake.jpg"
   }
  ]
 }

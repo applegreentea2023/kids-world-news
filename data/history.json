@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Fast Camera Gate at the Big Bridge!",
+   "Baseball Hits Help Kids!",
+   "A Very Rare Spider Found!",
+   "Astronauts Fix the Space Station!",
+   "Warm Little Beds Help Tiny Babies!",
+   "A Giant Number Two in a Lake!"
+  ],
+  "emoji": [
+   "🚗",
+   "⚾",
+   "🕷️",
+   "🧑‍🚀",
+   "👶",
+   "🌊"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🦕",
    "🦟",
    "🌊"
-  ]
- },
- {
-  "date": "2026-12-16",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "Panda Twins Go Home to China!",
-   "Bugs Sang Songs Long Ago!",
-   "A Cougar Cub Is Back in Michigan!",
-   "A Crocodile as Big as a Cat!",
-   "Europe Wants Its Own Astronauts!",
-   "New Signs for Robot Words!"
-  ],
-  "emoji": [
-   "🐼",
-   "🦗",
-   "🐆",
-   "🐊",
-   "🛰️",
-   "🤟"
   ]
  }
 ]

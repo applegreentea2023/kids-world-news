@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-30</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Wednesday, 30 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Fast Camera Gate at the Big Bridge!. A new smart camera lane opens soon in Hong Kong! It is at the Hong Kong-Zhuhai-Macao Bridge starting January 4. Drivers stop briefly, roll down the window, and look at the camera. No one needs to step out or show papers! Checks take just 20 seconds, six times faster than two minutes before." data-audio="assets/2026-12-30/audio/s1-285761c0.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/1-fast-camera-gate-at-the-big-bridge.jpg" alt="Fast Camera Gate at the Big Bridge!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>🚗 Fast Camera Gate at the Big Bridge!</h2>
+        <p class="txt">A new smart <span class="word" data-w="camera">camera</span> <span class="word" data-w="lane">lane</span> opens soon in <span class="word" data-w="Hong Kong">Hong Kong</span>!</p><p class="txt">It is at the <span class="word" data-w="Hong Kong-Zhuhai-Macao Bridge">Hong Kong-Zhuhai-Macao Bridge</span> starting <span class="word" data-w="January">January</span> 4.</p><p class="txt">Drivers stop briefly, roll down the window, and look at the camera.</p><p class="txt">No one needs to step out or show papers!</p><p class="txt">Checks take just 20 <span class="word" data-w="seconds">seconds</span>, six times faster than two minutes before.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Cars cross this bridge about 13,000 times every day, and the smart cameras even work at night and in heavy rain!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1883114-20261228.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Baseball Hits Help Kids!. A baseball player turns every hit into help for kids! Jung Hoo Lee plays for the San Francisco Giants. He got 149 hits last season, including 10 home runs. He gave about $18,600 to a special hospital in Seoul, South Korea. The hospital uses fun exercises and robot helpers for kids with disabilities." data-audio="assets/2026-12-30/audio/s2-f19da771.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/2-baseball-hits-help-kids.jpg" alt="Baseball Hits Help Kids!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇰🇷</span><span>South Korea</span></div>
+      </div>
+      <div class="body">
+        <h2>⚾ Baseball Hits Help Kids!</h2>
+        <p class="txt">A baseball player turns every hit into help for kids!</p><p class="txt"><span class="word" data-w="Jung Hoo Lee">Jung Hoo Lee</span> plays for the <span class="word" data-w="San Francisco Giants">San Francisco Giants</span>.</p><p class="txt">He got 149 hits last season, including 10 home runs.</p><p class="txt">He gave about $18,600 to a special <span class="word" data-w="hospital">hospital</span> in <span class="word" data-w="Seoul">Seoul</span>, <span class="word" data-w="South Korea">South Korea</span>.</p><p class="txt">The hospital uses fun exercises and robot helpers for kids with <span class="word" data-w="disabilities">disabilities</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This is the eighth year in a row that Jung Hoo Lee has given money to help kids at this hospital!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="A Very Rare Spider Found!. Scientists found a very rare spider in Wales for the first time! The tiny light brown bug is called a Rosser&#x27;s Sac spider. It lives in a wet, grassy home called Crymlyn Bog near Swansea. Before this, people only knew it lived in one place in England. Safe wetlands give rare little creatures a cozy place to grow." data-audio="assets/2026-12-30/audio/s3-3a7546bf.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/3-a-very-rare-spider-found.jpg" alt="A Very Rare Spider Found!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🏴󠁧󠁢󠁷󠁬󠁳󠁿</span><span>Wales</span></div>
+      </div>
+      <div class="body">
+        <h2>🕷️ A Very Rare Spider Found!</h2>
+        <p class="txt">Scientists found a very rare spider in <span class="word" data-w="Wales">Wales</span> for the first time!</p><p class="txt">The tiny light brown bug is called a <span class="word" data-w="Rosser&#x27;s Sac">Rosser&#x27;s Sac</span> spider.</p><p class="txt">It lives in a wet, grassy home called <span class="word" data-w="Crymlyn Bog">Crymlyn Bog</span> near <span class="word" data-w="Swansea">Swansea</span>.</p><p class="txt">Before this, people only knew it lived in one place in <span class="word" data-w="England">England</span>.</p><p class="txt">Safe <span class="word" data-w="wetlands">wetlands</span> give rare little creatures a cozy place to grow.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Since scientists first saw this spider in Britain in 1951, there have been only 33 sightings!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6vg2yjy2ygjo" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Astronauts Fix the Space Station!. Two astronauts just fixed a big machine outside the space station! Anil Menon from NASA and Joshua Kutryk from Canada floated in space. They worked for over six hours on a cooling pump. They hooked up four tubes to turn the spare pump on. Now the International Space Station stays cool and works great again!" data-audio="assets/2026-12-30/audio/s4-6261f4c7.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/4-astronauts-fix-the-space-station.jpg" alt="Astronauts Fix the Space Station!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🛰️</span><span>Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🧑‍🚀 Astronauts Fix the Space Station!</h2>
+        <p class="txt">Two <span class="word" data-w="astronauts">astronauts</span> just fixed a big machine outside the space station!</p><p class="txt"><span class="word" data-w="Anil Menon">Anil Menon</span> from <span class="word" data-w="NASA">NASA</span> and <span class="word" data-w="Joshua Kutryk">Joshua Kutryk</span> from <span class="word" data-w="Canada">Canada</span> floated in space.</p><p class="txt">They worked for over six hours on a cooling pump.</p><p class="txt">They hooked up four tubes to turn the spare pump on.</p><p class="txt">Now the <span class="word" data-w="International Space Station">International Space Station</span> stays cool and works great again!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This was the 289th spacewalk ever done to build and take care of the International Space Station!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Warm Little Beds Help Tiny Babies!. A clever new baby bed is keeping tiny newborns warm and safe! It is called an IncuNest, and builders make parts with 3D printers. It costs much less than usual beds and runs on a car battery. Teams sent 305 of these beds to hospitals in 37 countries. Over 5,000 little babies got warm help in places like India and Senegal!" data-audio="assets/2026-12-30/audio/s5-0969c9fe.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/5-warm-little-beds-help-tiny-babies.jpg" alt="Warm Little Beds Help Tiny Babies!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🌍</span><span>37 Countries</span></div>
+      </div>
+      <div class="body">
+        <h2>👶 Warm Little Beds Help Tiny Babies!</h2>
+        <p class="txt">A clever new baby bed is keeping tiny <span class="word" data-w="newborns">newborns</span> warm and safe!</p><p class="txt">It is called an <span class="word" data-w="IncuNest">IncuNest</span>, and builders make parts with <span class="word" data-w="3D printers">3D printers</span>.</p><p class="txt">It costs much less than usual beds and runs on a car battery.</p><p class="txt">Teams sent 305 of these beds to <span class="word" data-w="hospitals">hospitals</span> in 37 countries.</p><p class="txt">Over 5,000 little babies got warm help in places like <span class="word" data-w="India">India</span> and <span class="word" data-w="Senegal">Senegal</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> All the IncuNest beds together have worked for 81,000 hours — that is more than nine whole years!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="A Giant Number Two in a Lake!. NASA shared a space photo of a lake showing a giant number 2! It is Lake Skadar, the biggest lake on the Balkan Peninsula. Swirling mud and sand make the shiny green shape in the water. An astronaut snapped this photo from high above in 2020. Now NASA shares it as we count down to 2027! Both Montenegro and Albania protect the lake for birds, eels, and fish." data-audio="assets/2026-12-30/audio/s6-c4e5e4c2.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-30/6-a-giant-number-two-in-a-lake.jpg" alt="A Giant Number Two in a Lake!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🇲🇪</span><span>Montenegro &amp; Albania</span></div>
+      </div>
+      <div class="body">
+        <h2>🌊 A Giant Number Two in a Lake!</h2>
+        <p class="txt">NASA shared a space photo of a lake showing a giant number 2!</p><p class="txt">It is <span class="word" data-w="Lake Skadar">Lake Skadar</span>, the biggest lake on the <span class="word" data-w="Balkan Peninsula">Balkan Peninsula</span>.</p><p class="txt"><span class="word" data-w="Swirling">Swirling</span> mud and sand make the shiny green shape in the water.</p><p class="txt">An <span class="word" data-w="astronaut">astronaut</span> snapped this photo from high above in 2020.</p><p class="txt">Now NASA shares it as we count down to 2027!</p><p class="txt">Both <span class="word" data-w="Montenegro">Montenegro</span> and <span class="word" data-w="Albania">Albania</span> protect the lake for birds, eels, and fish.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Parts of Lake Skadar are so deep that the bottom sits lower than the sea!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, Good News Network, BBC Newsround, NASA<br>
+    Made for a six-year-old reader · Wednesday, 30 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"hong kong": {"say": "HONG KONG", "def": "Our busy home city by the sea in southern China.", "zh": "香港，我哋住嘅城市", "audio": "assets/2026-12-30/audio/w-hong-kong-0c3f0c08.mp3"}, "hong kong-zhuhai-macao bridge": {"say": "hong kong joo-HY muh-KOW brij", "def": "A super long sea bridge that links Hong Kong, Zhuhai, and Macao.", "zh": "港珠澳大橋，連接香港、珠海同澳門嘅大橋", "audio": "assets/2026-12-30/audio/w-hong-kong-zhuhai-macao-bridge-a94f266c.mp3"}, "january": {"say": "JAN-yoo-air-ee", "def": "The very first month of every new year.", "zh": "一月，每年嘅第一個月", "audio": "assets/2026-12-30/audio/w-january-ff0f3198.mp3"}, "seconds": {"say": "SEK-undz", "def": "Very short ticks of time. Sixty seconds make one minute!", "zh": "秒，好短嘅時間單位（60秒等於1分鐘）", "audio": "assets/2026-12-30/audio/w-seconds-5048eb2c.mp3"}, "camera": {"say": "KAM-er-uh", "def": "A machine that takes photos to see who is there.", "zh": "相機／鏡頭，用嚟影相嘅機器", "audio": "assets/2026-12-30/audio/w-camera-7ca9f033.mp3"}, "lane": {"say": "layn", "def": "One marked road path for cars to drive through.", "zh": "行車線，馬路上畀車行嘅一條線", "audio": "assets/2026-12-30/audio/w-lane-de133312.mp3"}, "jung hoo lee": {"say": "jung hoo LEE", "def": "A kind baseball player from South Korea who helps children.", "zh": "李政厚，一位好有愛心嘅韓國棒球選手", "audio": "assets/2026-12-30/audio/w-jung-hoo-lee-73cc1cd7.mp3"}, "san francisco giants": {"say": "san fran-SIS-koh JY-unts", "def": "A famous baseball team in California, America.", "zh": "三藩市巨人隊，美國一支好出名嘅棒球隊", "audio": "assets/2026-12-30/audio/w-san-francisco-giants-81123a26.mp3"}, "seoul": {"say": "SOHL", "def": "The big capital city of South Korea.", "zh": "首爾，南韓嘅首都", "audio": "assets/2026-12-30/audio/w-seoul-9b254e96.mp3"}, "south korea": {"say": "sowth kuh-REE-uh", "def": "A country in East Asia famous for tasty food and baseball.", "zh": "南韓，東亞一個國家", "audio": "assets/2026-12-30/audio/w-south-korea-770e9a51.mp3"}, "hospital": {"say": "HOS-pih-tul", "def": "A place where doctors and helpers care for sick or hurt people.", "zh": "醫院，醫生幫人睇病同做治療嘅地方", "audio": "assets/2026-12-30/audio/w-hospital-039b9b4a.mp3"}, "disabilities": {"say": "dis-uh-BIL-ih-teez", "def": "When someone's body or brain works differently and needs extra help.", "zh": "身心障礙，身體或大腦唔同、需要額外幫手嘅情況", "audio": "assets/2026-12-30/audio/w-disabilities-19fff984.mp3"}, "wales": {"say": "WAYLZ", "def": "A green country with hills and coasts in the United Kingdom.", "zh": "威爾斯，英國入面一個好多草地同海岸嘅地方", "audio": "assets/2026-12-30/audio/w-wales-0fb4c8f6.mp3"}, "rosser's sac": {"say": "ROS-erz SAK", "def": "The special name of a tiny, super rare light brown spider.", "zh": "羅瑟氏囊蛛，一種好細好稀有嘅淺啡色蜘蛛", "audio": "assets/2026-12-30/audio/w-rosser-s-sac-e0a4aaa0.mp3"}, "crymlyn bog": {"say": "KRIM-lin BOG", "def": "A protected, wet and grassy nature area in Wales.", "zh": "克林林沼澤，威爾斯一個受保護嘅濕地", "audio": "assets/2026-12-30/audio/w-crymlyn-bog-865dcc1e.mp3"}, "swansea": {"say": "SWON-zee", "def": "A seaside city in Wales close to Crymlyn Bog.", "zh": "斯旺西，威爾斯一個近海城市", "audio": "assets/2026-12-30/audio/w-swansea-f514317c.mp3"}, "england": {"say": "ING-lund", "def": "The biggest country inside the United Kingdom, next to Wales.", "zh": "英格蘭，英國入面最大嘅地區", "audio": "assets/2026-12-30/audio/w-england-14f4988f.mp3"}, "wetlands": {"say": "WET-landz", "def": "Soft, wet lands full of water and plants where wildlife lives.", "zh": "濕地，有水有植物、好多小動物住嘅地方", "audio": "assets/2026-12-30/audio/w-wetlands-0d42d057.mp3"}, "astronauts": {"say": "AS-truh-nawts", "def": "Trained explorers who fly in rockets and work in space.", "zh": "太空人，坐火箭上太空工作嘅探險家", "audio": "assets/2026-12-30/audio/w-astronauts-7a1daf2e.mp3"}, "anil menon": {"say": "uh-NEEL MEN-un", "def": "A NASA astronaut who walked outside to fix the station.", "zh": "阿尼爾·梅農，美國太空總署嘅太空人", "audio": "assets/2026-12-30/audio/w-anil-menon-4eaaaba9.mp3"}, "nasa": {"say": "NA-suh", "def": "The American space team that explores planets, moons, and stars.", "zh": "美國太空總署，探索宇宙嘅機構", "audio": "assets/2026-12-30/audio/w-nasa-b48f6728.mp3"}, "joshua kutryk": {"say": "JOSH-yoo-uh KOO-trik", "def": "A Canadian astronaut who helped fix the cooling pump.", "zh": "喬舒亞·庫特里克，加拿大嘅太空人", "audio": "assets/2026-12-30/audio/w-joshua-kutryk-e0023a1c.mp3"}, "canada": {"say": "KAN-uh-duh", "def": "A very big, snowy country in North America.", "zh": "加拿大，北美洲一個好大嘅國家", "audio": "assets/2026-12-30/audio/w-canada-0cdc1ea7.mp3"}, "international space station": {"say": "in-ter-NASH-un-ul spays STAY-shun", "def": "A giant science home flying high above Earth where astronauts live.", "zh": "國際太空站，圍住地球飛嘅大太空實驗室", "audio": "assets/2026-12-30/audio/w-international-space-station-d413fb5d.mp3"}, "newborns": {"say": "NOO-bornz", "def": "Brand new babies who were just born a short time ago.", "zh": "初生嬰兒，啱啱出世嘅BB", "audio": "assets/2026-12-30/audio/w-newborns-4440a0bb.mp3"}, "incunest": {"say": "IN-kyoo-nest", "def": "A low-cost warm bed that keeps tiny babies cozy and safe.", "zh": "IncuNest，一種平價又保暖嘅初生BB床（保溫箱）", "audio": "assets/2026-12-30/audio/w-incunest-4f579b0d.mp3"}, "3d printers": {"say": "three-DEE PRIN-terz", "def": "Smart machines that build real plastic parts layer by layer.", "zh": "3D打印機，可以一層一層印出立體零件嘅機器", "audio": "assets/2026-12-30/audio/w-3d-printers-ab641b15.mp3"}, "hospitals": {"say": "HOS-pih-tulz", "def": "Big places where doctors and nurses help people feel better.", "zh": "醫院，醫生同護士幫人嘅地方", "audio": "assets/2026-12-30/audio/w-hospitals-2ccdd9bc.mp3"}, "india": {"say": "IN-dee-uh", "def": "A very big country in Asia with lots of busy cities.", "zh": "印度，亞洲一個非常大嘅國家", "audio": "assets/2026-12-30/audio/w-india-f5a6c966.mp3"}, "senegal": {"say": "SEN-uh-gawl", "def": "A sunny country in West Africa by the ocean.", "zh": "塞內加爾，西非一個近海國家", "audio": "assets/2026-12-30/audio/w-senegal-083502a5.mp3"}, "lake skadar": {"say": "layk SKAH-dar", "def": "A very big freshwater lake between Montenegro and Albania.", "zh": "斯庫台湖，歐洲兩個國家之間嘅大湖", "audio": "assets/2026-12-30/audio/w-lake-skadar-dea56ade.mp3"}, "balkan peninsula": {"say": "BAWL-kun puh-NIN-suh-luh", "def": "A big piece of land with mountains and seas in southeast Europe.", "zh": "巴爾幹半島，歐洲東南部一塊好多山嘅陸地", "audio": "assets/2026-12-30/audio/w-balkan-peninsula-0cc88fcf.mp3"}, "swirling": {"say": "SWUR-ling", "def": "Spinning around and around in soft curves, like milk in cocoa.", "zh": "打轉／漩渦，好似攪拌緊嘅水咁打圈", "audio": "assets/2026-12-30/audio/w-swirling-a24ae9f6.mp3"}, "astronaut": {"say": "AS-truh-nawt", "def": "A trained explorer who flies in rockets and lives in space.", "zh": "太空人，上太空工作嘅探險家", "audio": "assets/2026-12-30/audio/w-astronaut-543df662.mp3"}, "montenegro": {"say": "mon-tuh-NEE-groh", "def": "A small country in Europe with tall mountains and a blue coast.", "zh": "黑山（門的內哥羅），歐洲一個有山有海嘅細國家", "audio": "assets/2026-12-30/audio/w-montenegro-bc542fe8.mp3"}, "albania": {"say": "al-BAY-nee-uh", "def": "A sunny European country right next to Montenegro.", "zh": "阿爾巴尼亞，黑山隔籬嘅歐洲國家", "audio": "assets/2026-12-30/audio/w-albania-f8a0572a.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
