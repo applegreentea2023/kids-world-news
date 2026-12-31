@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2026-12-31</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Thursday, 31 December 2026</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Hong Kong Makes Less Rubbish!. People in Hong Kong throw away less rubbish now! In 2025, each person threw away 1.38 kilograms a day. That is the lowest amount in ten years! People throw away less food and plastic, and recycle more. Over 140 companies cut wrapping as heavy as 900 double-decker buses!" data-audio="assets/2026-12-31/audio/s1-2c4d65d8.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/1-hong-kong-makes-less-rubbish.jpg" alt="Hong Kong Makes Less Rubbish!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>♻️ Hong Kong Makes Less Rubbish!</h2>
+        <p class="txt">People in <span class="word" data-w="Hong Kong">Hong Kong</span> throw away less rubbish now!</p><p class="txt">In 2025, each person threw away 1.38 <span class="word" data-w="kilograms">kilograms</span> a day.</p><p class="txt">That is the lowest amount in ten years!</p><p class="txt">People throw away less food and plastic, and <span class="word" data-w="recycle">recycle</span> more.</p><p class="txt">Over 140 <span class="word" data-w="companies">companies</span> cut <span class="word" data-w="wrapping">wrapping</span> as heavy as 900 <span class="word" data-w="double-decker buses">double-decker buses</span>!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Hong Kong recycles 35 percent of its waste now, and that number has gone up five years in a row!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1883510-20261231.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Rare Wild Cats Return to the Desert!. Two rare wild cats are back in the desert of Saudi Arabia! They are Arabian caracals named Aziza and Ater. No one has seen this wild cat there since the 1990s. Caracals have cute black tufts on top of their ears. Their strong back legs help them jump over three meters high!" data-audio="assets/2026-12-31/audio/s2-d37146b4.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/2-rare-wild-cats-return-to-the-desert.jpg" alt="Rare Wild Cats Return to the Desert!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇸🇦</span><span>Saudi Arabia</span></div>
+      </div>
+      <div class="body">
+        <h2>🐱 Rare Wild Cats Return to the Desert!</h2>
+        <p class="txt">Two rare wild cats are back in the <span class="word" data-w="desert">desert</span> of <span class="word" data-w="Saudi Arabia">Saudi Arabia</span>!</p><p class="txt">They are <span class="word" data-w="Arabian caracals">Arabian caracals</span> named <span class="word" data-w="Aziza">Aziza</span> and <span class="word" data-w="Ater">Ater</span>.</p><p class="txt">No one has seen this wild cat there since the 1990s.</p><p class="txt">Caracals have cute black <span class="word" data-w="tufts">tufts</span> on top of their ears.</p><p class="txt">Their strong back legs help them jump over three meters high!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> These desert cats rarely need to drink water because they get water from the food they eat.</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Good News for the Amazon Forest!. Brazil saved more trees in the Amazon rainforest in 2026! Space satellites watch the trees from high above Earth. They show tree loss dropped by 42 percent in one year. That is the lowest tree loss since 1988! People are also helping the nearby Cerrado savannah grow back." data-audio="assets/2026-12-31/audio/s3-7c2dc093.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/3-good-news-for-the-amazon-forest.jpg" alt="Good News for the Amazon Forest!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇧🇷</span><span>Brazil</span></div>
+      </div>
+      <div class="body">
+        <h2>🌳 Good News for the Amazon Forest!</h2>
+        <p class="txt"><span class="word" data-w="Brazil">Brazil</span> saved more trees in the <span class="word" data-w="Amazon">Amazon</span> <span class="word" data-w="rainforest">rainforest</span> in 2026!</p><p class="txt">Space <span class="word" data-w="satellites">satellites</span> watch the trees from high above Earth.</p><p class="txt">They show tree loss dropped by 42 percent in one year.</p><p class="txt">That is the lowest tree loss since 1988!</p><p class="txt">People are also helping the nearby <span class="word" data-w="Cerrado">Cerrado</span> <span class="word" data-w="savannah">savannah</span> grow back.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> In Brazil, the Amazon forest areas being helped to grow back jumped by 61 percent in just one year!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Wood That Glows Like a Firefly!. Scientists in Switzerland made wood that glows bright green! They soak maple and pine wood with a special fungus. This natural light is called foxfire, and it needs no battery. It uses the same tiny glow chemicals as fireflies! The team even made a cool glowing wooden necklace!" data-audio="assets/2026-12-31/audio/s4-287e71d5.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/4-wood-that-glows-like-a-firefly.jpg" alt="Wood That Glows Like a Firefly!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇨🇭</span><span>Switzerland</span></div>
+      </div>
+      <div class="body">
+        <h2>✨ Wood That Glows Like a Firefly!</h2>
+        <p class="txt"><span class="word" data-w="Scientists">Scientists</span> in <span class="word" data-w="Switzerland">Switzerland</span> made wood that glows bright green!</p><p class="txt">They soak maple and pine wood with a special <span class="word" data-w="fungus">fungus</span>.</p><p class="txt">This natural light is called <span class="word" data-w="foxfire">foxfire</span>, and it needs no battery.</p><p class="txt">It uses the same tiny glow <span class="word" data-w="chemicals">chemicals</span> as <span class="word" data-w="fireflies">fireflies</span>!</p><p class="txt">The team even made a cool glowing wooden necklace!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> About 2,400 years ago, people in ancient Greece saw glowing forest wood and called it cold fire!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Giant Lava Fountain in Hawaii!. Kilauea volcano in Hawaii just broke its biggest lava record! This is its 59th eruption in over two years. Hot orange lava shot up about 270 meters into the sky. That is almost like three football pitches stacked on top! The bright lava show lasted two whole hours." data-audio="assets/2026-12-31/audio/s5-d608a09a.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/5-a-giant-lava-fountain-in-hawaii.jpg" alt="A Giant Lava Fountain in Hawaii!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇸</span><span>Hawaii</span></div>
+      </div>
+      <div class="body">
+        <h2>🌋 A Giant Lava Fountain in Hawaii!</h2>
+        <p class="txt"><span class="word" data-w="Kilauea">Kilauea</span> <span class="word" data-w="volcano">volcano</span> in <span class="word" data-w="Hawaii">Hawaii</span> just broke its biggest <span class="word" data-w="lava">lava</span> record!</p><p class="txt">This is its 59th <span class="word" data-w="eruption">eruption</span> in over two years.</p><p class="txt">Hot orange lava shot up about 270 <span class="word" data-w="meters">meters</span> into the sky.</p><p class="txt">That is almost like three football pitches stacked on top!</p><p class="txt">The bright lava show lasted two whole hours.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The lava fountain was nearly as wide as it was tall, and it poured out faster than ever before at Kilauea!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6x22xe9xzpjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="27 Rockets Shine Like New Year Fireworks!. One amazing NASA photo shows 27 rocket trails in one sky! A photographer watched from a rooftop in Orlando, Florida. He snapped every bright rocket launch across all of 2026. Together, the fiery lines look like giant New Year fireworks! Many rockets carried satellites so families can call tonight!" data-audio="assets/2026-12-31/audio/s6-13d36e8a.mp3">
+      <div class="photo">
+        <img src="../assets/2026-12-31/6-27-rockets-shine-like-new-year-fireworks.jpg" alt="27 Rockets Shine Like New Year Fireworks!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🚀</span><span>Space &amp; Florida</span></div>
+      </div>
+      <div class="body">
+        <h2>🚀 27 Rockets Shine Like New Year Fireworks!</h2>
+        <p class="txt">One amazing <span class="word" data-w="NASA">NASA</span> photo shows 27 <span class="word" data-w="rocket">rocket</span> trails in one sky!</p><p class="txt">A <span class="word" data-w="photographer">photographer</span> watched from a rooftop in <span class="word" data-w="Orlando">Orlando</span>, <span class="word" data-w="Florida">Florida</span>.</p><p class="txt">He snapped every bright rocket launch across all of 2026.</p><p class="txt">Together, the fiery lines look like giant New Year fireworks!</p><p class="txt">Many rockets carried <span class="word" data-w="satellites">satellites</span> so families can call tonight!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The launch pads were over 80 kilometers away, and each glowing rocket line took about five minutes to draw across the sky!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, Good News Network, Smithsonian Magazine, BBC Newsround, NASA<br>
+    Made for a six-year-old reader · Thursday, 31 December 2026
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"hong kong": {"say": "HONG KONG", "def": "Our busy home city by the sea in southern China.", "zh": "香港，我哋住嘅城市", "audio": "assets/2026-12-31/audio/w-hong-kong-0c3f0c08.mp3"}, "kilograms": {"say": "KIL-oh-gramz", "def": "Units we use to weigh things, like a bag of rice.", "zh": "公斤，用嚟量度重量嘅單位", "audio": "assets/2026-12-31/audio/w-kilograms-1d4adb87.mp3"}, "recycle": {"say": "ree-SY-kul", "def": "To turn old paper, cans, or bottles into new things.", "zh": "回收，將舊嘢變返新有用嘅嘢", "audio": "assets/2026-12-31/audio/w-recycle-4d77f85d.mp3"}, "companies": {"say": "KUM-puh-neez", "def": "Groups of people who work together to make or sell things.", "zh": "公司，一班人合作做嘢或賣嘢嘅地方", "audio": "assets/2026-12-31/audio/w-companies-a7e63f25.mp3"}, "wrapping": {"say": "RAP-ing", "def": "Paper, boxes, or plastic that cover things we buy.", "zh": "包裝，包住買返嚟啲嘢嘅紙或膠", "audio": "assets/2026-12-31/audio/w-wrapping-2c5455c1.mp3"}, "double-decker buses": {"say": "DUB-ul DEK-er BUS-ez", "def": "Tall city buses with two floors for sitting!", "zh": "雙層巴士，有兩層咁高嘅大巴士", "audio": "assets/2026-12-31/audio/w-double-decker-buses-20952a5b.mp3"}, "desert": {"say": "DEZ-ert", "def": "A very dry, sunny place full of sand and rocks.", "zh": "沙漠，好乾好熱又好多沙嘅地方", "audio": "assets/2026-12-31/audio/w-desert-d8c67129.mp3"}, "saudi arabia": {"say": "SOW-dee uh-RAY-bee-uh", "def": "A big, sunny desert country in West Asia.", "zh": "沙地阿拉伯，西亞一個好多沙漠嘅國家", "audio": "assets/2026-12-31/audio/w-saudi-arabia-620b00b4.mp3"}, "arabian caracals": {"say": "uh-RAY-bee-un KAIR-uh-kalz", "def": "Medium-sized wild desert cats with tall black ear hair.", "zh": "阿拉伯獰貓，耳仔有長黑毛嘅野生沙漠貓", "audio": "assets/2026-12-31/audio/w-arabian-caracals-c31ca4a5.mp3"}, "aziza": {"say": "uh-ZEE-zuh", "def": "The name of the girl wild cat; it means precious.", "zh": "Aziza（阿齊扎），雌性獰貓嘅名，意思係珍貴", "audio": "assets/2026-12-31/audio/w-aziza-e84107aa.mp3"}, "ater": {"say": "AH-ter", "def": "The name of the boy wild cat, named after a tall desert rock.", "zh": "Ater（阿特爾），雄性獰貓嘅名，用當地一座石頭起名", "audio": "assets/2026-12-31/audio/w-ater-b05f51b8.mp3"}, "tufts": {"say": "tuhfts", "def": "Little bunches of soft hair sticking straight up.", "zh": "毛簇／小束毛，一束束豎起嘅毛", "audio": "assets/2026-12-31/audio/w-tufts-7ad33010.mp3"}, "brazil": {"say": "bruh-ZIL", "def": "A huge country in South America with famous rainforests.", "zh": "巴西，南美洲一個好大嘅國家", "audio": "assets/2026-12-31/audio/w-brazil-444f2f24.mp3"}, "amazon": {"say": "AM-uh-zon", "def": "The biggest tropical forest on Earth, full of animals.", "zh": "亞馬遜，地球上面最大嘅熱帶雨林", "audio": "assets/2026-12-31/audio/w-amazon-96b994cf.mp3"}, "rainforest": {"say": "RAYN-for-ist", "def": "A thick, green forest where it rains almost every day.", "zh": "雨林，成日落雨、好多大樹同動物嘅森林", "audio": "assets/2026-12-31/audio/w-rainforest-d4773427.mp3"}, "satellites": {"say": "SAT-uh-lytz", "def": "Space cameras that fly around Earth and take pictures.", "zh": "人造衛星，圍住地球飛、喺太空影相嘅機器", "audio": "assets/2026-12-31/audio/w-satellites-5b755eb4.mp3"}, "cerrado": {"say": "seh-RAH-doh", "def": "A big sunny grassland nature area next to the Amazon.", "zh": "塞拉多，亞馬遜隔籬一片好大嘅熱帶草原", "audio": "assets/2026-12-31/audio/w-cerrado-6f4191b9.mp3"}, "savannah": {"say": "suh-VAN-uh", "def": "A warm, wide grassy land with scattered trees.", "zh": "稀樹大草原，好多草同少量大樹嘅地方", "audio": "assets/2026-12-31/audio/w-savannah-88cad4b0.mp3"}, "scientists": {"say": "SY-un-tists", "def": "Curious helpers who test ideas to learn how nature works.", "zh": "科學家，做實驗研究大自然奧秘嘅人", "audio": "assets/2026-12-31/audio/w-scientists-0c755bbd.mp3"}, "switzerland": {"say": "SWIT-zer-lund", "def": "A pretty country in Europe with tall snowy mountains.", "zh": "瑞士，歐洲一個好多靚雪山嘅國家", "audio": "assets/2026-12-31/audio/w-switzerland-05b95ada.mp3"}, "fungus": {"say": "FUN-gus", "def": "A living thing like a tiny mushroom that grows on wood.", "zh": "真菌，好似好細嘅菇咁生喺木頭上面", "audio": "assets/2026-12-31/audio/w-fungus-7708d355.mp3"}, "foxfire": {"say": "FOKS-fy-er", "def": "A cool green glow that comes from living forest wood.", "zh": "狐火／冷光，森林木頭發出嘅奇妙綠光", "audio": "assets/2026-12-31/audio/w-foxfire-7c209ade.mp3"}, "chemicals": {"say": "KEM-ih-kulz", "def": "Tiny building bits that mix together to make things happen.", "zh": "化學物質，撈埋一齊會有特別反應嘅微細物質", "audio": "assets/2026-12-31/audio/w-chemicals-1310bfa6.mp3"}, "fireflies": {"say": "FY-er-flyz", "def": "Little bugs whose tummies light up at night.", "zh": "螢火蟲，夜晚個肚仔會發光嘅小昆蟲", "audio": "assets/2026-12-31/audio/w-fireflies-886be640.mp3"}, "kilauea": {"say": "kee-low-AY-uh", "def": "A famous active volcano on Hawaii's Big Island.", "zh": "基拉韋厄火山，夏威夷大島上面好出名嘅活火山", "audio": "assets/2026-12-31/audio/w-kilauea-645a6946.mp3"}, "volcano": {"say": "vol-KAY-noh", "def": "A special mountain that sometimes shoots out hot melted rock.", "zh": "火山，有時會噴出好熱熔岩嘅山", "audio": "assets/2026-12-31/audio/w-volcano-aeb91192.mp3"}, "hawaii": {"say": "huh-WY-ee", "def": "Sunny green islands in the middle of the big Pacific Ocean.", "zh": "夏威夷，太平洋中間好靚嘅陽光群島", "audio": "assets/2026-12-31/audio/w-hawaii-00a78b9f.mp3"}, "lava": {"say": "LAH-vuh", "def": "Glowing, super hot melted rock flowing out of a volcano.", "zh": "熔岩，從火山噴出嚟、好熱好光嘅石頭漿", "audio": "assets/2026-12-31/audio/w-lava-ad4e5f76.mp3"}, "eruption": {"say": "ih-RUP-shun", "def": "When a volcano wakes up and pushes lava up into the air.", "zh": "噴發，火山瞓醒噴出熔岩嘅過程", "audio": "assets/2026-12-31/audio/w-eruption-4db936a6.mp3"}, "meters": {"say": "MEE-terz", "def": "A way to measure length; one meter is about one big step.", "zh": "米，量度長度同高度嘅單位", "audio": "assets/2026-12-31/audio/w-meters-194078d2.mp3"}, "nasa": {"say": "NA-suh", "def": "The American space team that sends rockets and explores space.", "zh": "美國太空總署，發射火箭同探索太空嘅機構", "audio": "assets/2026-12-31/audio/w-nasa-b48f6728.mp3"}, "rocket": {"say": "ROK-it", "def": "A tall flying machine that blasts up into space.", "zh": "火箭，可以飛上太空嘅高大飛行器", "audio": "assets/2026-12-31/audio/w-rocket-21ac83d0.mp3"}, "photographer": {"say": "fuh-TOG-ruh-fer", "def": "A person whose job or hobby is taking great pictures.", "zh": "攝影師，專門用相機影靚相嘅人", "audio": "assets/2026-12-31/audio/w-photographer-e446e9f0.mp3"}, "orlando": {"say": "or-LAN-doh", "def": "A sunny city in Florida where many families visit.", "zh": "奧蘭多，美國佛羅里達州一個好出名嘅城市", "audio": "assets/2026-12-31/audio/w-orlando-904c880d.mp3"}, "florida": {"say": "FLOR-ih-duh", "def": "A warm state in America right beside the ocean.", "zh": "佛羅里達州，美國東南部近海嘅一個州", "audio": "assets/2026-12-31/audio/w-florida-f6b4f76b.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

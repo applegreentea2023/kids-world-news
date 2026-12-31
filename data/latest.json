@@ -1,23 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, Good News Network, BBC Newsround, NASA",
+ "credits": "RTHK, Good News Network, Smithsonian Magazine, BBC Newsround, NASA",
  "stories": [
   {
-   "headline": "Fast Camera Gate at the Big Bridge!",
-   "emoji": "🚗",
+   "headline": "Hong Kong Makes Less Rubbish!",
+   "emoji": "♻️",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883114-20261228.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883114_1_M_20261228151919.jpg",
-   "image_query": "Hong Kong Zhuhai Macao Bridge car border",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883510-20261231.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883510_1_L_20261231121542.jpg",
+   "image_query": "Hong Kong recycling bins green",
    "body": [
-    "A new smart camera lane opens soon in Hong Kong!",
-    "It is at the Hong Kong-Zhuhai-Macao Bridge starting January 4.",
-    "Drivers stop briefly, roll down the window, and look at the camera.",
-    "No one needs to step out or show papers!",
-    "Checks take just 20 seconds, six times faster than two minutes before."
+    "People in Hong Kong throw away less rubbish now!",
+    "In 2025, each person threw away 1.38 kilograms a day.",
+    "That is the lowest amount in ten years!",
+    "People throw away less food and plastic, and recycle more.",
+    "Over 140 companies cut wrapping as heavy as 900 double-decker buses!"
    ],
    "glossary": {
     "Hong Kong": {
@@ -25,285 +25,284 @@
      "def": "Our busy home city by the sea in southern China.",
      "zh": "香港，我哋住嘅城市"
     },
-    "Hong Kong-Zhuhai-Macao Bridge": {
-     "say": "hong kong joo-HY muh-KOW brij",
-     "def": "A super long sea bridge that links Hong Kong, Zhuhai, and Macao.",
-     "zh": "港珠澳大橋，連接香港、珠海同澳門嘅大橋"
+    "kilograms": {
+     "say": "KIL-oh-gramz",
+     "def": "Units we use to weigh things, like a bag of rice.",
+     "zh": "公斤，用嚟量度重量嘅單位"
     },
-    "January": {
-     "say": "JAN-yoo-air-ee",
-     "def": "The very first month of every new year.",
-     "zh": "一月，每年嘅第一個月"
+    "recycle": {
+     "say": "ree-SY-kul",
+     "def": "To turn old paper, cans, or bottles into new things.",
+     "zh": "回收，將舊嘢變返新有用嘅嘢"
     },
-    "seconds": {
-     "say": "SEK-undz",
-     "def": "Very short ticks of time. Sixty seconds make one minute!",
-     "zh": "秒，好短嘅時間單位（60秒等於1分鐘）"
+    "companies": {
+     "say": "KUM-puh-neez",
+     "def": "Groups of people who work together to make or sell things.",
+     "zh": "公司，一班人合作做嘢或賣嘢嘅地方"
     },
-    "camera": {
-     "say": "KAM-er-uh",
-     "def": "A machine that takes photos to see who is there.",
-     "zh": "相機／鏡頭，用嚟影相嘅機器"
+    "wrapping": {
+     "say": "RAP-ing",
+     "def": "Paper, boxes, or plastic that cover things we buy.",
+     "zh": "包裝，包住買返嚟啲嘢嘅紙或膠"
     },
-    "lane": {
-     "say": "layn",
-     "def": "One marked road path for cars to drive through.",
-     "zh": "行車線，馬路上畀車行嘅一條線"
+    "double-decker buses": {
+     "say": "DUB-ul DEK-er BUS-ez",
+     "def": "Tall city buses with two floors for sitting!",
+     "zh": "雙層巴士，有兩層咁高嘅大巴士"
     }
    },
-   "fun_fact": "Cars cross this bridge about 13,000 times every day, and the smart cameras even work at night and in heavy rain!",
-   "image": "assets/2026-12-30/1-fast-camera-gate-at-the-big-bridge.jpg"
+   "fun_fact": "Hong Kong recycles 35 percent of its waste now, and that number has gone up five years in a row!",
+   "image": "assets/2026-12-31/1-hong-kong-makes-less-rubbish.jpg"
   },
   {
-   "headline": "Baseball Hits Help Kids!",
-   "emoji": "⚾",
-   "place": "South Korea",
-   "flag": "🇰🇷",
-   "article_url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
-   "image_query": "baseball player batting stadium",
+   "headline": "Rare Wild Cats Return to the Desert!",
+   "emoji": "🐱",
+   "place": "Saudi Arabia",
+   "flag": "🇸🇦",
+   "article_url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal-1024x738.jpg",
+   "image_query": "Arabian caracal wildcat desert",
    "body": [
-    "A baseball player turns every hit into help for kids!",
-    "Jung Hoo Lee plays for the San Francisco Giants.",
-    "He got 149 hits last season, including 10 home runs.",
-    "He gave about $18,600 to a special hospital in Seoul, South Korea.",
-    "The hospital uses fun exercises and robot helpers for kids with disabilities."
+    "Two rare wild cats are back in the desert of Saudi Arabia!",
+    "They are Arabian caracals named Aziza and Ater.",
+    "No one has seen this wild cat there since the 1990s.",
+    "Caracals have cute black tufts on top of their ears.",
+    "Their strong back legs help them jump over three meters high!"
    ],
    "glossary": {
-    "Jung Hoo Lee": {
-     "say": "jung hoo LEE",
-     "def": "A kind baseball player from South Korea who helps children.",
-     "zh": "李政厚，一位好有愛心嘅韓國棒球選手"
+    "desert": {
+     "say": "DEZ-ert",
+     "def": "A very dry, sunny place full of sand and rocks.",
+     "zh": "沙漠，好乾好熱又好多沙嘅地方"
     },
-    "San Francisco Giants": {
-     "say": "san fran-SIS-koh JY-unts",
-     "def": "A famous baseball team in California, America.",
-     "zh": "三藩市巨人隊，美國一支好出名嘅棒球隊"
+    "Saudi Arabia": {
+     "say": "SOW-dee uh-RAY-bee-uh",
+     "def": "A big, sunny desert country in West Asia.",
+     "zh": "沙地阿拉伯，西亞一個好多沙漠嘅國家"
     },
-    "Seoul": {
-     "say": "SOHL",
-     "def": "The big capital city of South Korea.",
-     "zh": "首爾，南韓嘅首都"
+    "Arabian caracals": {
+     "say": "uh-RAY-bee-un KAIR-uh-kalz",
+     "def": "Medium-sized wild desert cats with tall black ear hair.",
+     "zh": "阿拉伯獰貓，耳仔有長黑毛嘅野生沙漠貓"
     },
-    "South Korea": {
-     "say": "sowth kuh-REE-uh",
-     "def": "A country in East Asia famous for tasty food and baseball.",
-     "zh": "南韓，東亞一個國家"
+    "Aziza": {
+     "say": "uh-ZEE-zuh",
+     "def": "The name of the girl wild cat; it means precious.",
+     "zh": "Aziza（阿齊扎），雌性獰貓嘅名，意思係珍貴"
     },
-    "hospital": {
-     "say": "HOS-pih-tul",
-     "def": "A place where doctors and helpers care for sick or hurt people.",
-     "zh": "醫院，醫生幫人睇病同做治療嘅地方"
+    "Ater": {
+     "say": "AH-ter",
+     "def": "The name of the boy wild cat, named after a tall desert rock.",
+     "zh": "Ater（阿特爾），雄性獰貓嘅名，用當地一座石頭起名"
     },
-    "disabilities": {
-     "say": "dis-uh-BIL-ih-teez",
-     "def": "When someone's body or brain works differently and needs extra help.",
-     "zh": "身心障礙，身體或大腦唔同、需要額外幫手嘅情況"
+    "tufts": {
+     "say": "tuhfts",
+     "def": "Little bunches of soft hair sticking straight up.",
+     "zh": "毛簇／小束毛，一束束豎起嘅毛"
     }
    },
-   "fun_fact": "This is the eighth year in a row that Jung Hoo Lee has given money to help kids at this hospital!",
-   "image": "assets/2026-12-30/2-baseball-hits-help-kids.jpg"
+   "fun_fact": "These desert cats rarely need to drink water because they get water from the food they eat.",
+   "image": "assets/2026-12-31/2-rare-wild-cats-return-to-the-desert.jpg"
   },
   {
-   "headline": "A Very Rare Spider Found!",
-   "emoji": "🕷️",
-   "place": "Wales",
-   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6vg2yjy2ygjo",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e012/live/7769d230-f7ae-11f1-a177-cdd300155b36.jpg",
-   "image_query": "small brown spider leaf wetland",
+   "headline": "Good News for the Amazon Forest!",
+   "emoji": "🌳",
+   "place": "Brazil",
+   "flag": "🇧🇷",
+   "article_url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr-1024x680.jpg",
+   "image_query": "Amazon rainforest green trees Brazil",
    "body": [
-    "Scientists found a very rare spider in Wales for the first time!",
-    "The tiny light brown bug is called a Rosser's Sac spider.",
-    "It lives in a wet, grassy home called Crymlyn Bog near Swansea.",
-    "Before this, people only knew it lived in one place in England.",
-    "Safe wetlands give rare little creatures a cozy place to grow."
+    "Brazil saved more trees in the Amazon rainforest in 2026!",
+    "Space satellites watch the trees from high above Earth.",
+    "They show tree loss dropped by 42 percent in one year.",
+    "That is the lowest tree loss since 1988!",
+    "People are also helping the nearby Cerrado savannah grow back."
    ],
    "glossary": {
-    "Wales": {
-     "say": "WAYLZ",
-     "def": "A green country with hills and coasts in the United Kingdom.",
-     "zh": "威爾斯，英國入面一個好多草地同海岸嘅地方"
+    "Brazil": {
+     "say": "bruh-ZIL",
+     "def": "A huge country in South America with famous rainforests.",
+     "zh": "巴西，南美洲一個好大嘅國家"
     },
-    "Rosser's Sac": {
-     "say": "ROS-erz SAK",
-     "def": "The special name of a tiny, super rare light brown spider.",
-     "zh": "羅瑟氏囊蛛，一種好細好稀有嘅淺啡色蜘蛛"
+    "Amazon": {
+     "say": "AM-uh-zon",
+     "def": "The biggest tropical forest on Earth, full of animals.",
+     "zh": "亞馬遜，地球上面最大嘅熱帶雨林"
     },
-    "Crymlyn Bog": {
-     "say": "KRIM-lin BOG",
-     "def": "A protected, wet and grassy nature area in Wales.",
-     "zh": "克林林沼澤，威爾斯一個受保護嘅濕地"
+    "rainforest": {
+     "say": "RAYN-for-ist",
+     "def": "A thick, green forest where it rains almost every day.",
+     "zh": "雨林，成日落雨、好多大樹同動物嘅森林"
     },
-    "Swansea": {
-     "say": "SWON-zee",
-     "def": "A seaside city in Wales close to Crymlyn Bog.",
-     "zh": "斯旺西，威爾斯一個近海城市"
+    "satellites": {
+     "say": "SAT-uh-lytz",
+     "def": "Space cameras that fly around Earth and take pictures.",
+     "zh": "人造衛星，圍住地球飛、喺太空影相嘅機器"
     },
-    "England": {
-     "say": "ING-lund",
-     "def": "The biggest country inside the United Kingdom, next to Wales.",
-     "zh": "英格蘭，英國入面最大嘅地區"
+    "Cerrado": {
+     "say": "seh-RAH-doh",
+     "def": "A big sunny grassland nature area next to the Amazon.",
+     "zh": "塞拉多，亞馬遜隔籬一片好大嘅熱帶草原"
     },
-    "wetlands": {
-     "say": "WET-landz",
-     "def": "Soft, wet lands full of water and plants where wildlife lives.",
-     "zh": "濕地，有水有植物、好多小動物住嘅地方"
+    "savannah": {
+     "say": "suh-VAN-uh",
+     "def": "A warm, wide grassy land with scattered trees.",
+     "zh": "稀樹大草原，好多草同少量大樹嘅地方"
     }
    },
-   "fun_fact": "Since scientists first saw this spider in Britain in 1951, there have been only 33 sightings!",
-   "image": "assets/2026-12-30/3-a-very-rare-spider-found.jpg"
+   "fun_fact": "In Brazil, the Amazon forest areas being helped to grow back jumped by 61 percent in just one year!",
+   "image": "assets/2026-12-31/3-good-news-for-the-amazon-forest.jpg"
   },
   {
-   "headline": "Astronauts Fix the Space Station!",
-   "emoji": "🧑‍🚀",
-   "place": "Space",
-   "flag": "🛰️",
-   "article_url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-   "image_url": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "image_query": "astronaut spacewalk International Space Station",
+   "headline": "Wood That Glows Like a Firefly!",
+   "emoji": "✨",
+   "place": "Switzerland",
+   "flag": "🇨🇭",
+   "article_url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+   "image_url": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg",
+   "image_query": "glowing green bioluminescent wood dark",
    "body": [
-    "Two astronauts just fixed a big machine outside the space station!",
-    "Anil Menon from NASA and Joshua Kutryk from Canada floated in space.",
-    "They worked for over six hours on a cooling pump.",
-    "They hooked up four tubes to turn the spare pump on.",
-    "Now the International Space Station stays cool and works great again!"
+    "Scientists in Switzerland made wood that glows bright green!",
+    "They soak maple and pine wood with a special fungus.",
+    "This natural light is called foxfire, and it needs no battery.",
+    "It uses the same tiny glow chemicals as fireflies!",
+    "The team even made a cool glowing wooden necklace!"
    ],
    "glossary": {
-    "astronauts": {
-     "say": "AS-truh-nawts",
-     "def": "Trained explorers who fly in rockets and work in space.",
-     "zh": "太空人，坐火箭上太空工作嘅探險家"
+    "Scientists": {
+     "say": "SY-un-tists",
+     "def": "Curious helpers who test ideas to learn how nature works.",
+     "zh": "科學家，做實驗研究大自然奧秘嘅人"
     },
-    "Anil Menon": {
-     "say": "uh-NEEL MEN-un",
-     "def": "A NASA astronaut who walked outside to fix the station.",
-     "zh": "阿尼爾·梅農，美國太空總署嘅太空人"
+    "Switzerland": {
+     "say": "SWIT-zer-lund",
+     "def": "A pretty country in Europe with tall snowy mountains.",
+     "zh": "瑞士，歐洲一個好多靚雪山嘅國家"
     },
+    "fungus": {
+     "say": "FUN-gus",
+     "def": "A living thing like a tiny mushroom that grows on wood.",
+     "zh": "真菌，好似好細嘅菇咁生喺木頭上面"
+    },
+    "foxfire": {
+     "say": "FOKS-fy-er",
+     "def": "A cool green glow that comes from living forest wood.",
+     "zh": "狐火／冷光，森林木頭發出嘅奇妙綠光"
+    },
+    "chemicals": {
+     "say": "KEM-ih-kulz",
+     "def": "Tiny building bits that mix together to make things happen.",
+     "zh": "化學物質，撈埋一齊會有特別反應嘅微細物質"
+    },
+    "fireflies": {
+     "say": "FY-er-flyz",
+     "def": "Little bugs whose tummies light up at night.",
+     "zh": "螢火蟲，夜晚個肚仔會發光嘅小昆蟲"
+    }
+   },
+   "fun_fact": "About 2,400 years ago, people in ancient Greece saw glowing forest wood and called it cold fire!",
+   "image": "assets/2026-12-31/4-wood-that-glows-like-a-firefly.jpg"
+  },
+  {
+   "headline": "A Giant Lava Fountain in Hawaii!",
+   "emoji": "🌋",
+   "place": "Hawaii",
+   "flag": "🇺🇸",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c6x22xe9xzpjo?at_medium=RSS&at_campaign=rss",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/f0dc/live/55de7600-043f-11f2-867a-3f6d23f2a099.jpg",
+   "image_query": "Kilauea volcano lava fountain Hawaii",
+   "body": [
+    "Kilauea volcano in Hawaii just broke its biggest lava record!",
+    "This is its 59th eruption in over two years.",
+    "Hot orange lava shot up about 270 meters into the sky.",
+    "That is almost like three football pitches stacked on top!",
+    "The bright lava show lasted two whole hours."
+   ],
+   "glossary": {
+    "Kilauea": {
+     "say": "kee-low-AY-uh",
+     "def": "A famous active volcano on Hawaii's Big Island.",
+     "zh": "基拉韋厄火山，夏威夷大島上面好出名嘅活火山"
+    },
+    "volcano": {
+     "say": "vol-KAY-noh",
+     "def": "A special mountain that sometimes shoots out hot melted rock.",
+     "zh": "火山，有時會噴出好熱熔岩嘅山"
+    },
+    "Hawaii": {
+     "say": "huh-WY-ee",
+     "def": "Sunny green islands in the middle of the big Pacific Ocean.",
+     "zh": "夏威夷，太平洋中間好靚嘅陽光群島"
+    },
+    "lava": {
+     "say": "LAH-vuh",
+     "def": "Glowing, super hot melted rock flowing out of a volcano.",
+     "zh": "熔岩，從火山噴出嚟、好熱好光嘅石頭漿"
+    },
+    "eruption": {
+     "say": "ih-RUP-shun",
+     "def": "When a volcano wakes up and pushes lava up into the air.",
+     "zh": "噴發，火山瞓醒噴出熔岩嘅過程"
+    },
+    "meters": {
+     "say": "MEE-terz",
+     "def": "A way to measure length; one meter is about one big step.",
+     "zh": "米，量度長度同高度嘅單位"
+    }
+   },
+   "fun_fact": "The lava fountain was nearly as wide as it was tall, and it poured out faster than ever before at Kilauea!",
+   "image": "assets/2026-12-31/5-a-giant-lava-fountain-in-hawaii.jpg"
+  },
+  {
+   "headline": "27 Rockets Shine Like New Year Fireworks!",
+   "emoji": "🚀",
+   "place": "Space & Florida",
+   "flag": "🚀",
+   "article_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+   "image_query": "rocket launch night sky trails Florida",
+   "body": [
+    "One amazing NASA photo shows 27 rocket trails in one sky!",
+    "A photographer watched from a rooftop in Orlando, Florida.",
+    "He snapped every bright rocket launch across all of 2026.",
+    "Together, the fiery lines look like giant New Year fireworks!",
+    "Many rockets carried satellites so families can call tonight!"
+   ],
+   "glossary": {
     "NASA": {
      "say": "NA-suh",
-     "def": "The American space team that explores planets, moons, and stars.",
-     "zh": "美國太空總署，探索宇宙嘅機構"
+     "def": "The American space team that sends rockets and explores space.",
+     "zh": "美國太空總署，發射火箭同探索太空嘅機構"
     },
-    "Joshua Kutryk": {
-     "say": "JOSH-yoo-uh KOO-trik",
-     "def": "A Canadian astronaut who helped fix the cooling pump.",
-     "zh": "喬舒亞·庫特里克，加拿大嘅太空人"
+    "rocket": {
+     "say": "ROK-it",
+     "def": "A tall flying machine that blasts up into space.",
+     "zh": "火箭，可以飛上太空嘅高大飛行器"
     },
-    "Canada": {
-     "say": "KAN-uh-duh",
-     "def": "A very big, snowy country in North America.",
-     "zh": "加拿大，北美洲一個好大嘅國家"
+    "photographer": {
+     "say": "fuh-TOG-ruh-fer",
+     "def": "A person whose job or hobby is taking great pictures.",
+     "zh": "攝影師，專門用相機影靚相嘅人"
     },
-    "International Space Station": {
-     "say": "in-ter-NASH-un-ul spays STAY-shun",
-     "def": "A giant science home flying high above Earth where astronauts live.",
-     "zh": "國際太空站，圍住地球飛嘅大太空實驗室"
+    "Orlando": {
+     "say": "or-LAN-doh",
+     "def": "A sunny city in Florida where many families visit.",
+     "zh": "奧蘭多，美國佛羅里達州一個好出名嘅城市"
+    },
+    "Florida": {
+     "say": "FLOR-ih-duh",
+     "def": "A warm state in America right beside the ocean.",
+     "zh": "佛羅里達州，美國東南部近海嘅一個州"
+    },
+    "satellites": {
+     "say": "SAT-uh-lytz",
+     "def": "Space machines that help phones and TVs send messages around Earth.",
+     "zh": "人造衛星，幫電話同電視傳送訊息嘅太空機器"
     }
    },
-   "fun_fact": "This was the 289th spacewalk ever done to build and take care of the International Space Station!",
-   "image": "assets/2026-12-30/4-astronauts-fix-the-space-station.jpg"
-  },
-  {
-   "headline": "Warm Little Beds Help Tiny Babies!",
-   "emoji": "👶",
-   "place": "37 Countries",
-   "flag": "🌍",
-   "article_url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982-1024x623.jpg",
-   "image_query": "hospital baby incubator warmth",
-   "body": [
-    "A clever new baby bed is keeping tiny newborns warm and safe!",
-    "It is called an IncuNest, and builders make parts with 3D printers.",
-    "It costs much less than usual beds and runs on a car battery.",
-    "Teams sent 305 of these beds to hospitals in 37 countries.",
-    "Over 5,000 little babies got warm help in places like India and Senegal!"
-   ],
-   "glossary": {
-    "newborns": {
-     "say": "NOO-bornz",
-     "def": "Brand new babies who were just born a short time ago.",
-     "zh": "初生嬰兒，啱啱出世嘅BB"
-    },
-    "IncuNest": {
-     "say": "IN-kyoo-nest",
-     "def": "A low-cost warm bed that keeps tiny babies cozy and safe.",
-     "zh": "IncuNest，一種平價又保暖嘅初生BB床（保溫箱）"
-    },
-    "3D printers": {
-     "say": "three-DEE PRIN-terz",
-     "def": "Smart machines that build real plastic parts layer by layer.",
-     "zh": "3D打印機，可以一層一層印出立體零件嘅機器"
-    },
-    "hospitals": {
-     "say": "HOS-pih-tulz",
-     "def": "Big places where doctors and nurses help people feel better.",
-     "zh": "醫院，醫生同護士幫人嘅地方"
-    },
-    "India": {
-     "say": "IN-dee-uh",
-     "def": "A very big country in Asia with lots of busy cities.",
-     "zh": "印度，亞洲一個非常大嘅國家"
-    },
-    "Senegal": {
-     "say": "SEN-uh-gawl",
-     "def": "A sunny country in West Africa by the ocean.",
-     "zh": "塞內加爾，西非一個近海國家"
-    }
-   },
-   "fun_fact": "All the IncuNest beds together have worked for 81,000 hours — that is more than nine whole years!",
-   "image": "assets/2026-12-30/5-warm-little-beds-help-tiny-babies.jpg"
-  },
-  {
-   "headline": "A Giant Number Two in a Lake!",
-   "emoji": "🌊",
-   "place": "Montenegro & Albania",
-   "flag": "🇲🇪",
-   "article_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
-   "image_query": "Lake Skadar space view water",
-   "body": [
-    "NASA shared a space photo of a lake showing a giant number 2!",
-    "It is Lake Skadar, the biggest lake on the Balkan Peninsula.",
-    "Swirling mud and sand make the shiny green shape in the water.",
-    "An astronaut snapped this photo from high above in 2020.",
-    "Now NASA shares it as we count down to 2027!",
-    "Both Montenegro and Albania protect the lake for birds, eels, and fish."
-   ],
-   "glossary": {
-    "Lake Skadar": {
-     "say": "layk SKAH-dar",
-     "def": "A very big freshwater lake between Montenegro and Albania.",
-     "zh": "斯庫台湖，歐洲兩個國家之間嘅大湖"
-    },
-    "Balkan Peninsula": {
-     "say": "BAWL-kun puh-NIN-suh-luh",
-     "def": "A big piece of land with mountains and seas in southeast Europe.",
-     "zh": "巴爾幹半島，歐洲東南部一塊好多山嘅陸地"
-    },
-    "Swirling": {
-     "say": "SWUR-ling",
-     "def": "Spinning around and around in soft curves, like milk in cocoa.",
-     "zh": "打轉／漩渦，好似攪拌緊嘅水咁打圈"
-    },
-    "astronaut": {
-     "say": "AS-truh-nawt",
-     "def": "A trained explorer who flies in rockets and lives in space.",
-     "zh": "太空人，上太空工作嘅探險家"
-    },
-    "Montenegro": {
-     "say": "mon-tuh-NEE-groh",
-     "def": "A small country in Europe with tall mountains and a blue coast.",
-     "zh": "黑山（門的內哥羅），歐洲一個有山有海嘅細國家"
-    },
-    "Albania": {
-     "say": "al-BAY-nee-uh",
-     "def": "A sunny European country right next to Montenegro.",
-     "zh": "阿爾巴尼亞，黑山隔籬嘅歐洲國家"
-    }
-   },
-   "fun_fact": "Parts of Lake Skadar are so deep that the bottom sits lower than the sea!",
-   "image": "assets/2026-12-30/6-a-giant-number-two-in-a-lake.jpg"
+   "fun_fact": "The launch pads were over 80 kilometers away, and each glowing rocket line took about five minutes to draw across the sky!",
+   "image": "assets/2026-12-31/6-27-rockets-shine-like-new-year-fireworks.jpg"
   }
  ]
 }

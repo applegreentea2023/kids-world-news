@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-31",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Hong Kong Makes Less Rubbish!",
+   "Rare Wild Cats Return to the Desert!",
+   "Good News for the Amazon Forest!",
+   "Wood That Glows Like a Firefly!",
+   "A Giant Lava Fountain in Hawaii!",
+   "27 Rockets Shine Like New Year Fireworks!"
+  ],
+  "emoji": [
+   "♻️",
+   "🐱",
+   "🌳",
+   "✨",
+   "🌋",
+   "🚀"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🛰️",
    "🪐",
    "📖"
-  ]
- },
- {
-  "date": "2026-12-17",
-  "h1": "News for Me!",
-  "sub": "Six true stories from Hong Kong, Asia, and the world",
-  "headlines": [
-   "A Tiny Train High Above Hong Kong!",
-   "A Brave Old Satellite Says Goodbye!",
-   "A Big Farm Becomes a Wild Home!",
-   "Museums Save 90 Old Bones!",
-   "A Small Country Beats a Big Bug!",
-   "A Jellyfish That Lives Forever!"
-  ],
-  "emoji": [
-   "🚝",
-   "🛰️",
-   "🦘",
-   "🦕",
-   "🦟",
-   "🌊"
   ]
  }
 ]
