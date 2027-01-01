@@ -1,5 +1,26 @@
 [
  {
+  "date": "2027-01-01",
+  "h1": "News for Me!",
+  "sub": "Six true stories from Hong Kong, Asia, and the world",
+  "headlines": [
+   "Hong Kong's First New Year Baby!",
+   "Visitors Love Seoul's Yummy Bakeries!",
+   "Sky Clouds Look Like Ocean Waves!",
+   "Families Save a Giant Flower Kingdom!",
+   "A Cat-Sized Ancient Crocodile Found!",
+   "Hera Snaps Two Space Rocks!"
+  ],
+  "emoji": [
+   "👶",
+   "🥐",
+   "🌊",
+   "🌸",
+   "🐊",
+   "🪐"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "h1": "News for Me!",
   "sub": "Six true stories from Hong Kong, Asia, and the world",
@@ -270,27 +291,6 @@
    "🚁",
    "🏛️",
    "✈️"
-  ]
- },
- {
-  "date": "2026-12-18",
-  "h1": "News for Me!",
-  "sub": "Six true stories from America, Brazil, the UK, and space",
-  "headlines": [
-   "A Tiny New Animal in America!",
-   "Big Cats Get a Big New Home!",
-   "Wales Says No to Plastic Wipes!",
-   "Two Little Spaceships Say Bye to Earth!",
-   "A Far Planet May Glow in the Dark!",
-   "The Gruffalo Lady Gets a Big Honour!"
-  ],
-  "emoji": [
-   "🐭",
-   "🐆",
-   "🧻",
-   "🛰️",
-   "🪐",
-   "📖"
   ]
  }
 ]

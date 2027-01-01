@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2027-01-01</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from Hong Kong, Asia, and the world</div>
+    <div class="datepill">Friday, 1 January 2027</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="Hong Kong&#x27;s First New Year Baby!. A baby boy is the first New Year baby in Hong Kong! He arrives right at midnight at CUHK Medical Centre. He weighs about 3 kilograms, like a big bag of rice. He comes early because his due date was January 21! Two big sisters, aged five and two, welcome him home." data-audio="assets/2027-01-01/audio/s1-7e2e9579.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/1-hong-kong-s-first-new-year-baby.jpg" alt="Hong Kong&#x27;s First New Year Baby!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇭🇰</span><span>Hong Kong</span></div>
+      </div>
+      <div class="body">
+        <h2>👶 Hong Kong&#x27;s First New Year Baby!</h2>
+        <p class="txt">A baby boy is the first New Year baby in <span class="word" data-w="Hong Kong">Hong Kong</span>!</p><p class="txt">He arrives right at <span class="word" data-w="midnight">midnight</span> at <span class="word" data-w="CUHK Medical Centre">CUHK Medical Centre</span>.</p><p class="txt">He weighs about 3 <span class="word" data-w="kilograms">kilograms</span>, like a big bag of rice.</p><p class="txt">He comes early because his <span class="word" data-w="due date">due date</span> was January 21!</p><p class="txt">Two big sisters, aged five and two, welcome him home.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The baby&#x27;s dad plans to save Hong Kong&#x27;s HK$30,000 Newborn Baby Bonus to help pay for his children&#x27;s school!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="Visitors Love Seoul&#x27;s Yummy Bakeries!. Visitors from around the world love bakeries in Seoul! Seoul is the big capital city of South Korea. Many tourists explore small shops in Seongsu for yummy treats. In 2026, visitors spent about 35 million dollars at bakeries! Their bakery spending jumped over 35 percent in one year." data-audio="assets/2027-01-01/audio/s2-afa78b40.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/2-visitors-love-seoul-s-yummy-bakeries.jpg" alt="Visitors Love Seoul&#x27;s Yummy Bakeries!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🇰🇷</span><span>South Korea</span></div>
+      </div>
+      <div class="body">
+        <h2>🥐 Visitors Love Seoul&#x27;s Yummy Bakeries!</h2>
+        <p class="txt">Visitors from around the world love <span class="word" data-w="bakeries">bakeries</span> in <span class="word" data-w="Seoul">Seoul</span>!</p><p class="txt">Seoul is the big capital city of <span class="word" data-w="South Korea">South Korea</span>.</p><p class="txt">Many <span class="word" data-w="tourists">tourists</span> explore small shops in <span class="word" data-w="Seongsu">Seongsu</span> for yummy treats.</p><p class="txt">In 2026, visitors spent about 35 million dollars at bakeries!</p><p class="txt">Their bakery spending jumped over 35 percent in one year.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> From January to November 2026, visitors spent about 7.6 billion US dollars with cards across Seoul!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.scmp.com/news/asia/east-asia/article/3379921/foreign-tourists-craving-seouls-bakeries-whips-us35-million-windfall" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Sky Clouds Look Like Ocean Waves!. Rare clouds shaped like giant sea waves appear in Northern Ireland! People take photos of them by the County Antrim coast. Scientists call them Kelvin-Helmholtz clouds. Fast air moves over slow air and curls the clouds like waves. These wave clouds tell pilots the sky may feel bumpy!" data-audio="assets/2027-01-01/audio/s3-23482ddd.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/3-sky-clouds-look-like-ocean-waves.jpg" alt="Sky Clouds Look Like Ocean Waves!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇬🇧</span><span>Northern Ireland</span></div>
+      </div>
+      <div class="body">
+        <h2>🌊 Sky Clouds Look Like Ocean Waves!</h2>
+        <p class="txt">Rare clouds shaped like giant sea waves appear in <span class="word" data-w="Northern Ireland">Northern Ireland</span>!</p><p class="txt">People take photos of them by the <span class="word" data-w="County Antrim">County Antrim</span> coast.</p><p class="txt"><span class="word" data-w="Scientists">Scientists</span> call them <span class="word" data-w="Kelvin-Helmholtz">Kelvin-Helmholtz</span> clouds.</p><p class="txt">Fast air moves over slow air and curls the clouds like waves.</p><p class="txt">These wave clouds tell <span class="word" data-w="pilots">pilots</span> the sky may feel bumpy!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Similar wave-shaped clouds have also been spotted far away on the giant planets Jupiter and Saturn!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6lyywe327j9o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Families Save a Giant Flower Kingdom!. Landowners in South Africa help save a special flower kingdom! They share their own land to make safe nature reserves. Together, they protect space bigger than 12,000 football pitches! Every year, millions of wildflowers cover the land in color. About 7 out of 10 plants there grow nowhere else on Earth!" data-audio="assets/2027-01-01/audio/s4-d0da4889.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/4-families-save-a-giant-flower-kingdom.jpg" alt="Families Save a Giant Flower Kingdom!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🇿🇦</span><span>South Africa</span></div>
+      </div>
+      <div class="body">
+        <h2>🌸 Families Save a Giant Flower Kingdom!</h2>
+        <p class="txt"><span class="word" data-w="Landowners">Landowners</span> in <span class="word" data-w="South Africa">South Africa</span> help save a special flower kingdom!</p><p class="txt">They share their own land to make safe nature <span class="word" data-w="reserves">reserves</span>.</p><p class="txt">Together, they protect space bigger than 12,000 <span class="word" data-w="football pitches">football pitches</span>!</p><p class="txt">Every year, millions of <span class="word" data-w="wildflowers">wildflowers</span> cover the land in color.</p><p class="txt">About 7 out of 10 plants there grow nowhere else on Earth!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> This Western Cape Floral Region is the smallest of Earth&#x27;s six flower kingdoms, yet it holds about 9,500 kinds of plants!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="A Cat-Sized Ancient Crocodile Found!. Scientists found a new kind of ancient crocodile in Idaho! It lived about 100 million years ago, alongside dinosaurs. It was about as big as a house cat, with long legs. Unlike crocodiles today, it ran fast on dry land! It measured nearly one meter long from nose to tail. Scientists named this rare creature Florencechampsa bobsimoni." data-audio="assets/2027-01-01/audio/s5-9ec798e8.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/5-a-cat-sized-ancient-crocodile-found.jpg" alt="A Cat-Sized Ancient Crocodile Found!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇸</span><span>Idaho, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🐊 A Cat-Sized Ancient Crocodile Found!</h2>
+        <p class="txt"><span class="word" data-w="Scientists">Scientists</span> found a new kind of <span class="word" data-w="ancient">ancient</span> crocodile in <span class="word" data-w="Idaho">Idaho</span>!</p><p class="txt">It lived about 100 million years ago, alongside <span class="word" data-w="dinosaurs">dinosaurs</span>.</p><p class="txt">It was about as big as a house cat, with long legs.</p><p class="txt">Unlike crocodiles today, it ran fast on dry land!</p><p class="txt">It measured nearly one <span class="word" data-w="meter">meter</span> long from nose to tail.</p><p class="txt">Scientists named this rare creature <span class="word" data-w="Florencechampsa bobsimoni">Florencechampsa bobsimoni</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Before this fossil turned up in America, close cousins of this mini crocodile had only been found in China, Mongolia, and Spain!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.bbc.co.uk/newsround/articles/c6vg252471v0o" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Hera Snaps Two Space Rocks!. Europe&#x27;s Hera spacecraft just shared a cool picture of two asteroids! Their names are Didymos and its tiny moon, Dimorphos. Sunlight shines from underneath them, like a flashlight under your chin! The picture was taken from about 25 kilometers away. Soon, Hera will send two shoebox-sized robot helpers even closer!" data-audio="assets/2027-01-01/audio/s6-b06d8e8f.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-01/6-hera-snaps-two-space-rocks.jpg" alt="Hera Snaps Two Space Rocks!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🪐</span><span>Deep Space</span></div>
+      </div>
+      <div class="body">
+        <h2>🪐 Hera Snaps Two Space Rocks!</h2>
+        <p class="txt">Europe&#x27;s <span class="word" data-w="Hera">Hera</span> <span class="word" data-w="spacecraft">spacecraft</span> just shared a cool picture of two <span class="word" data-w="asteroids">asteroids</span>!</p><p class="txt">Their names are <span class="word" data-w="Didymos">Didymos</span> and its tiny moon, <span class="word" data-w="Dimorphos">Dimorphos</span>.</p><p class="txt">Sunlight shines from underneath them, like a flashlight under your chin!</p><p class="txt">The picture was taken from about 25 <span class="word" data-w="kilometers">kilometers</span> away.</p><p class="txt">Soon, Hera will send two shoebox-sized robot helpers even closer!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Hera&#x27;s shoebox-sized helpers are called CubeSats, and one named Juventas will even try to land on the asteroid!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, SCMP, BBC Newsround, Good News Network, ESA<br>
+    Made for a six-year-old reader · Friday, 1 January 2027
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"hong kong": {"say": "HONG KONG", "def": "Our busy home city by the sea in southern China.", "zh": "香港，我哋住嘅城市", "audio": "assets/2027-01-01/audio/w-hong-kong-0c3f0c08.mp3"}, "midnight": {"say": "MID-nyt", "def": "Twelve o'clock at night, when a brand new day starts!", "zh": "午夜十二點，新一日開始嘅時間", "audio": "assets/2027-01-01/audio/w-midnight-616a6b91.mp3"}, "cuhk medical centre": {"say": "see-yoo-aych-kay MED-ih-kul SEN-ter", "def": "A big hospital in Hong Kong where doctors help families.", "zh": "香港中文大學醫院", "audio": "assets/2027-01-01/audio/w-cuhk-medical-centre-8833341a.mp3"}, "kilograms": {"say": "KIL-oh-gramz", "def": "Units we use to weigh things, like a bag of rice.", "zh": "公斤，用嚟量度重量嘅單位", "audio": "assets/2027-01-01/audio/w-kilograms-1d4adb87.mp3"}, "due date": {"say": "DOO dayt", "def": "The day doctors guess a new baby will be born.", "zh": "預產期，醫生預計BB出世嘅日子", "audio": "assets/2027-01-01/audio/w-due-date-43f23081.mp3"}, "bakeries": {"say": "BAY-kuh-reez", "def": "Shops that bake and sell warm bread, cakes, and cookies.", "zh": "麵包店／餅店，整同賣麵包蛋糕嘅舖頭", "audio": "assets/2027-01-01/audio/w-bakeries-579978a8.mp3"}, "seoul": {"say": "SOHL", "def": "The big, busy capital city of South Korea.", "zh": "首爾，南韓最大嘅首都城市", "audio": "assets/2027-01-01/audio/w-seoul-9b254e96.mp3"}, "south korea": {"say": "sowth kuh-REE-uh", "def": "A country in East Asia famous for yummy food and pop music.", "zh": "南韓，東亞一個出名美食同音樂嘅國家", "audio": "assets/2027-01-01/audio/w-south-korea-770e9a51.mp3"}, "tourists": {"say": "TOOR-ists", "def": "People who travel to visit new cities for fun.", "zh": "遊客，去唔同城市旅遊玩嘅人", "audio": "assets/2027-01-01/audio/w-tourists-81b58c00.mp3"}, "seongsu": {"say": "sung-SOO", "def": "A fun neighborhood in Seoul full of trendy cafes and bakeries.", "zh": "聖水洞，首爾一個好多靚咖啡店同麵包店嘅區", "audio": "assets/2027-01-01/audio/w-seongsu-080ea1cd.mp3"}, "northern ireland": {"say": "NOR-thern EYE-er-lund", "def": "A green part of the United Kingdom beside the sea.", "zh": "北愛爾蘭，英國其中一個靠海嘅地方", "audio": "assets/2027-01-01/audio/w-northern-ireland-d80b8d9c.mp3"}, "county antrim": {"say": "KOWN-tee AN-trim", "def": "A pretty area on the north coast of Northern Ireland.", "zh": "安特里姆郡，北愛爾蘭北部好靚嘅海邊地區", "audio": "assets/2027-01-01/audio/w-county-antrim-ff12b904.mp3"}, "scientists": {"say": "SY-un-tists", "def": "Curious helpers who study and test how nature works.", "zh": "科學家，研究大自然奧秘嘅人", "audio": "assets/2027-01-01/audio/w-scientists-0c755bbd.mp3"}, "kelvin-helmholtz": {"say": "KEL-vin HELM-hohlts", "def": "A rare cloud name from two famous weather scientists.", "zh": "開爾文-亥姆霍茲雲，用兩位科學家起名嘅海浪雲", "audio": "assets/2027-01-01/audio/w-kelvin-helmholtz-62742d46.mp3"}, "pilots": {"say": "PY-luts", "def": "People who fly airplanes safely through the sky.", "zh": "機師，負責揸飛機嘅人", "audio": "assets/2027-01-01/audio/w-pilots-c4925be2.mp3"}, "landowners": {"say": "LAND-oh-nerz", "def": "People or families who own a piece of land.", "zh": "地主／土地擁有者，擁有一塊地嘅人", "audio": "assets/2027-01-01/audio/w-landowners-b65eed28.mp3"}, "south africa": {"say": "sowth AF-rih-kuh", "def": "A sunny country at the very bottom tip of Africa.", "zh": "南非，非洲最南面一個好多花同動物嘅國家", "audio": "assets/2027-01-01/audio/w-south-africa-bd4d32e0.mp3"}, "reserves": {"say": "rih-ZERVZ", "def": "Safe outdoor parks where wild plants and animals are protected.", "zh": "自然保護區，保護野生花草同動物嘅安全公園", "audio": "assets/2027-01-01/audio/w-reserves-1b614698.mp3"}, "football pitches": {"say": "FUT-bawl PICH-ez", "def": "Big grassy fields where teams play football games.", "zh": "足球場，踢足球嘅大草地", "audio": "assets/2027-01-01/audio/w-football-pitches-7c351640.mp3"}, "wildflowers": {"say": "WYLD-flow-erz", "def": "Pretty flowers that grow naturally outside all by themselves.", "zh": "野花，唔使人種都自己生喺郊外嘅花", "audio": "assets/2027-01-01/audio/w-wildflowers-0c6a871d.mp3"}, "ancient": {"say": "AYN-shunt", "def": "Super old, from millions of years before today.", "zh": "遠古，好耐好耐以前（幾百萬年前）嘅意思", "audio": "assets/2027-01-01/audio/w-ancient-a9962f17.mp3"}, "idaho": {"say": "EYE-duh-hoh", "def": "A green mountain state in the western United States.", "zh": "愛達荷州，美國西部一個好多山嘅州", "audio": "assets/2027-01-01/audio/w-idaho-6934ff12.mp3"}, "dinosaurs": {"say": "DY-nuh-sorz", "def": "Giant reptiles that walked the Earth millions of years ago.", "zh": "恐龍，幾百萬年前住喺地球嘅大動物", "audio": "assets/2027-01-01/audio/w-dinosaurs-0ef56335.mp3"}, "meter": {"say": "MEE-ter", "def": "A length about as long as one very big step.", "zh": "米，大約一大步咁長嘅單位", "audio": "assets/2027-01-01/audio/w-meter-f610c913.mp3"}, "florencechampsa bobsimoni": {"say": "flor-ens-KAMP-suh bob-sy-MOH-nee", "def": "The special science name for this tiny land crocodile.", "zh": "Florencechampsa bobsimoni，呢種細隻古代陸地鱷魚嘅學名", "audio": "assets/2027-01-01/audio/w-florencechampsa-bobsimoni-441450af.mp3"}, "hera": {"say": "HAIR-uh", "def": "A European space robot flying near two rocky asteroids.", "zh": "Hera（赫拉號），歐洲飛去研究小行星嘅太空船", "audio": "assets/2027-01-01/audio/w-hera-5596ddbd.mp3"}, "spacecraft": {"say": "SPAYS-kraft", "def": "A special machine that travels far away in outer space.", "zh": "太空船，喺太空飛行探索嘅機器", "audio": "assets/2027-01-01/audio/w-spacecraft-a3e9cb74.mp3"}, "asteroids": {"say": "AS-tuh-roydz", "def": "Big rocky balls floating around the Sun in space.", "zh": "小行星，喺太空圍住太陽飄嘅大石頭", "audio": "assets/2027-01-01/audio/w-asteroids-5519ff3d.mp3"}, "didymos": {"say": "DID-ih-mohs", "def": "The bigger rocky asteroid, about seven football pitches wide.", "zh": "迪迪莫斯，較大嗰粒小行星嘅名", "audio": "assets/2027-01-01/audio/w-didymos-0bde7181.mp3"}, "dimorphos": {"say": "dy-MOR-fohs", "def": "The smaller rocky asteroid orbiting right around Didymos.", "zh": "迪莫弗斯，圍住較大小行星轉嘅細小行星", "audio": "assets/2027-01-01/audio/w-dimorphos-3aea43a1.mp3"}, "kilometers": {"say": "kih-LOM-ih-terz", "def": "Long distances used for trips, like a short car ride.", "zh": "公里，量度好遠距離嘅單位", "audio": "assets/2027-01-01/audio/w-kilometers-a93248fe.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>

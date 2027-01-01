@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "h1": "News for Me!",
  "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, Good News Network, Smithsonian Magazine, BBC Newsround, NASA",
+ "credits": "RTHK, SCMP, BBC Newsround, Good News Network, ESA",
  "stories": [
   {
-   "headline": "Hong Kong Makes Less Rubbish!",
-   "emoji": "♻️",
+   "headline": "Hong Kong's First New Year Baby!",
+   "emoji": "👶",
    "place": "Hong Kong",
    "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883510-20261231.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883510_1_L_20261231121542.jpg",
-   "image_query": "Hong Kong recycling bins green",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883678_1_L_20270101134904.jpg",
+   "image_query": "newborn baby feet Hong Kong",
    "body": [
-    "People in Hong Kong throw away less rubbish now!",
-    "In 2025, each person threw away 1.38 kilograms a day.",
-    "That is the lowest amount in ten years!",
-    "People throw away less food and plastic, and recycle more.",
-    "Over 140 companies cut wrapping as heavy as 900 double-decker buses!"
+    "A baby boy is the first New Year baby in Hong Kong!",
+    "He arrives right at midnight at CUHK Medical Centre.",
+    "He weighs about 3 kilograms, like a big bag of rice.",
+    "He comes early because his due date was January 21!",
+    "Two big sisters, aged five and two, welcome him home."
    ],
    "glossary": {
     "Hong Kong": {
@@ -25,284 +25,265 @@
      "def": "Our busy home city by the sea in southern China.",
      "zh": "香港，我哋住嘅城市"
     },
+    "midnight": {
+     "say": "MID-nyt",
+     "def": "Twelve o'clock at night, when a brand new day starts!",
+     "zh": "午夜十二點，新一日開始嘅時間"
+    },
+    "CUHK Medical Centre": {
+     "say": "see-yoo-aych-kay MED-ih-kul SEN-ter",
+     "def": "A big hospital in Hong Kong where doctors help families.",
+     "zh": "香港中文大學醫院"
+    },
     "kilograms": {
      "say": "KIL-oh-gramz",
      "def": "Units we use to weigh things, like a bag of rice.",
      "zh": "公斤，用嚟量度重量嘅單位"
     },
-    "recycle": {
-     "say": "ree-SY-kul",
-     "def": "To turn old paper, cans, or bottles into new things.",
-     "zh": "回收，將舊嘢變返新有用嘅嘢"
-    },
-    "companies": {
-     "say": "KUM-puh-neez",
-     "def": "Groups of people who work together to make or sell things.",
-     "zh": "公司，一班人合作做嘢或賣嘢嘅地方"
-    },
-    "wrapping": {
-     "say": "RAP-ing",
-     "def": "Paper, boxes, or plastic that cover things we buy.",
-     "zh": "包裝，包住買返嚟啲嘢嘅紙或膠"
-    },
-    "double-decker buses": {
-     "say": "DUB-ul DEK-er BUS-ez",
-     "def": "Tall city buses with two floors for sitting!",
-     "zh": "雙層巴士，有兩層咁高嘅大巴士"
+    "due date": {
+     "say": "DOO dayt",
+     "def": "The day doctors guess a new baby will be born.",
+     "zh": "預產期，醫生預計BB出世嘅日子"
     }
    },
-   "fun_fact": "Hong Kong recycles 35 percent of its waste now, and that number has gone up five years in a row!",
-   "image": "assets/2026-12-31/1-hong-kong-makes-less-rubbish.jpg"
+   "fun_fact": "The baby's dad plans to save Hong Kong's HK$30,000 Newborn Baby Bonus to help pay for his children's school!",
+   "image": "assets/2027-01-01/1-hong-kong-s-first-new-year-baby.jpg"
   },
   {
-   "headline": "Rare Wild Cats Return to the Desert!",
-   "emoji": "🐱",
-   "place": "Saudi Arabia",
-   "flag": "🇸🇦",
-   "article_url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal-1024x738.jpg",
-   "image_query": "Arabian caracal wildcat desert",
+   "headline": "Visitors Love Seoul's Yummy Bakeries!",
+   "emoji": "🥐",
+   "place": "South Korea",
+   "flag": "🇰🇷",
+   "article_url": "https://www.scmp.com/news/asia/east-asia/article/3379921/foreign-tourists-craving-seouls-bakeries-whips-us35-million-windfall",
+   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/31/26c09c6a-f961-4520-a49a-455cbf0b0f5e_4f2dfbcd.jpg?itok=1KLawf8D&v=1798700764",
+   "image_query": "bakery pastries Seoul South Korea",
    "body": [
-    "Two rare wild cats are back in the desert of Saudi Arabia!",
-    "They are Arabian caracals named Aziza and Ater.",
-    "No one has seen this wild cat there since the 1990s.",
-    "Caracals have cute black tufts on top of their ears.",
-    "Their strong back legs help them jump over three meters high!"
+    "Visitors from around the world love bakeries in Seoul!",
+    "Seoul is the big capital city of South Korea.",
+    "Many tourists explore small shops in Seongsu for yummy treats.",
+    "In 2026, visitors spent about 35 million dollars at bakeries!",
+    "Their bakery spending jumped over 35 percent in one year."
    ],
    "glossary": {
-    "desert": {
-     "say": "DEZ-ert",
-     "def": "A very dry, sunny place full of sand and rocks.",
-     "zh": "沙漠，好乾好熱又好多沙嘅地方"
+    "bakeries": {
+     "say": "BAY-kuh-reez",
+     "def": "Shops that bake and sell warm bread, cakes, and cookies.",
+     "zh": "麵包店／餅店，整同賣麵包蛋糕嘅舖頭"
     },
-    "Saudi Arabia": {
-     "say": "SOW-dee uh-RAY-bee-uh",
-     "def": "A big, sunny desert country in West Asia.",
-     "zh": "沙地阿拉伯，西亞一個好多沙漠嘅國家"
+    "Seoul": {
+     "say": "SOHL",
+     "def": "The big, busy capital city of South Korea.",
+     "zh": "首爾，南韓最大嘅首都城市"
     },
-    "Arabian caracals": {
-     "say": "uh-RAY-bee-un KAIR-uh-kalz",
-     "def": "Medium-sized wild desert cats with tall black ear hair.",
-     "zh": "阿拉伯獰貓，耳仔有長黑毛嘅野生沙漠貓"
+    "South Korea": {
+     "say": "sowth kuh-REE-uh",
+     "def": "A country in East Asia famous for yummy food and pop music.",
+     "zh": "南韓，東亞一個出名美食同音樂嘅國家"
     },
-    "Aziza": {
-     "say": "uh-ZEE-zuh",
-     "def": "The name of the girl wild cat; it means precious.",
-     "zh": "Aziza（阿齊扎），雌性獰貓嘅名，意思係珍貴"
+    "tourists": {
+     "say": "TOOR-ists",
+     "def": "People who travel to visit new cities for fun.",
+     "zh": "遊客，去唔同城市旅遊玩嘅人"
     },
-    "Ater": {
-     "say": "AH-ter",
-     "def": "The name of the boy wild cat, named after a tall desert rock.",
-     "zh": "Ater（阿特爾），雄性獰貓嘅名，用當地一座石頭起名"
-    },
-    "tufts": {
-     "say": "tuhfts",
-     "def": "Little bunches of soft hair sticking straight up.",
-     "zh": "毛簇／小束毛，一束束豎起嘅毛"
+    "Seongsu": {
+     "say": "sung-SOO",
+     "def": "A fun neighborhood in Seoul full of trendy cafes and bakeries.",
+     "zh": "聖水洞，首爾一個好多靚咖啡店同麵包店嘅區"
     }
    },
-   "fun_fact": "These desert cats rarely need to drink water because they get water from the food they eat.",
-   "image": "assets/2026-12-31/2-rare-wild-cats-return-to-the-desert.jpg"
+   "fun_fact": "From January to November 2026, visitors spent about 7.6 billion US dollars with cards across Seoul!",
+   "image": "assets/2027-01-01/2-visitors-love-seoul-s-yummy-bakeries.jpg"
   },
   {
-   "headline": "Good News for the Amazon Forest!",
-   "emoji": "🌳",
-   "place": "Brazil",
-   "flag": "🇧🇷",
-   "article_url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr-1024x680.jpg",
-   "image_query": "Amazon rainforest green trees Brazil",
+   "headline": "Sky Clouds Look Like Ocean Waves!",
+   "emoji": "🌊",
+   "place": "Northern Ireland",
+   "flag": "🇬🇧",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c6lyywe327j9o",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/8f55/live/0e1d70a0-0511-11f2-8c99-63d4bb1b0bbe.jpg",
+   "image_query": "Kelvin Helmholtz wave clouds sky",
    "body": [
-    "Brazil saved more trees in the Amazon rainforest in 2026!",
-    "Space satellites watch the trees from high above Earth.",
-    "They show tree loss dropped by 42 percent in one year.",
-    "That is the lowest tree loss since 1988!",
-    "People are also helping the nearby Cerrado savannah grow back."
+    "Rare clouds shaped like giant sea waves appear in Northern Ireland!",
+    "People take photos of them by the County Antrim coast.",
+    "Scientists call them Kelvin-Helmholtz clouds.",
+    "Fast air moves over slow air and curls the clouds like waves.",
+    "These wave clouds tell pilots the sky may feel bumpy!"
    ],
    "glossary": {
-    "Brazil": {
-     "say": "bruh-ZIL",
-     "def": "A huge country in South America with famous rainforests.",
-     "zh": "巴西，南美洲一個好大嘅國家"
+    "Northern Ireland": {
+     "say": "NOR-thern EYE-er-lund",
+     "def": "A green part of the United Kingdom beside the sea.",
+     "zh": "北愛爾蘭，英國其中一個靠海嘅地方"
     },
-    "Amazon": {
-     "say": "AM-uh-zon",
-     "def": "The biggest tropical forest on Earth, full of animals.",
-     "zh": "亞馬遜，地球上面最大嘅熱帶雨林"
+    "County Antrim": {
+     "say": "KOWN-tee AN-trim",
+     "def": "A pretty area on the north coast of Northern Ireland.",
+     "zh": "安特里姆郡，北愛爾蘭北部好靚嘅海邊地區"
     },
-    "rainforest": {
-     "say": "RAYN-for-ist",
-     "def": "A thick, green forest where it rains almost every day.",
-     "zh": "雨林，成日落雨、好多大樹同動物嘅森林"
+    "Scientists": {
+     "say": "SY-un-tists",
+     "def": "Curious helpers who study and test how nature works.",
+     "zh": "科學家，研究大自然奧秘嘅人"
     },
-    "satellites": {
-     "say": "SAT-uh-lytz",
-     "def": "Space cameras that fly around Earth and take pictures.",
-     "zh": "人造衛星，圍住地球飛、喺太空影相嘅機器"
+    "Kelvin-Helmholtz": {
+     "say": "KEL-vin HELM-hohlts",
+     "def": "A rare cloud name from two famous weather scientists.",
+     "zh": "開爾文-亥姆霍茲雲，用兩位科學家起名嘅海浪雲"
     },
-    "Cerrado": {
-     "say": "seh-RAH-doh",
-     "def": "A big sunny grassland nature area next to the Amazon.",
-     "zh": "塞拉多，亞馬遜隔籬一片好大嘅熱帶草原"
-    },
-    "savannah": {
-     "say": "suh-VAN-uh",
-     "def": "A warm, wide grassy land with scattered trees.",
-     "zh": "稀樹大草原，好多草同少量大樹嘅地方"
+    "pilots": {
+     "say": "PY-luts",
+     "def": "People who fly airplanes safely through the sky.",
+     "zh": "機師，負責揸飛機嘅人"
     }
    },
-   "fun_fact": "In Brazil, the Amazon forest areas being helped to grow back jumped by 61 percent in just one year!",
-   "image": "assets/2026-12-31/3-good-news-for-the-amazon-forest.jpg"
+   "fun_fact": "Similar wave-shaped clouds have also been spotted far away on the giant planets Jupiter and Saturn!",
+   "image": "assets/2027-01-01/3-sky-clouds-look-like-ocean-waves.jpg"
   },
   {
-   "headline": "Wood That Glows Like a Firefly!",
-   "emoji": "✨",
-   "place": "Switzerland",
-   "flag": "🇨🇭",
-   "article_url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
-   "image_url": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg",
-   "image_query": "glowing green bioluminescent wood dark",
+   "headline": "Families Save a Giant Flower Kingdom!",
+   "emoji": "🌸",
+   "place": "South Africa",
+   "flag": "🇿🇦",
+   "article_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released-1024x614.jpg",
+   "image_query": "South Africa wildflowers nature reserve",
    "body": [
-    "Scientists in Switzerland made wood that glows bright green!",
-    "They soak maple and pine wood with a special fungus.",
-    "This natural light is called foxfire, and it needs no battery.",
-    "It uses the same tiny glow chemicals as fireflies!",
-    "The team even made a cool glowing wooden necklace!"
+    "Landowners in South Africa help save a special flower kingdom!",
+    "They share their own land to make safe nature reserves.",
+    "Together, they protect space bigger than 12,000 football pitches!",
+    "Every year, millions of wildflowers cover the land in color.",
+    "About 7 out of 10 plants there grow nowhere else on Earth!"
+   ],
+   "glossary": {
+    "Landowners": {
+     "say": "LAND-oh-nerz",
+     "def": "People or families who own a piece of land.",
+     "zh": "地主／土地擁有者，擁有一塊地嘅人"
+    },
+    "South Africa": {
+     "say": "sowth AF-rih-kuh",
+     "def": "A sunny country at the very bottom tip of Africa.",
+     "zh": "南非，非洲最南面一個好多花同動物嘅國家"
+    },
+    "reserves": {
+     "say": "rih-ZERVZ",
+     "def": "Safe outdoor parks where wild plants and animals are protected.",
+     "zh": "自然保護區，保護野生花草同動物嘅安全公園"
+    },
+    "football pitches": {
+     "say": "FUT-bawl PICH-ez",
+     "def": "Big grassy fields where teams play football games.",
+     "zh": "足球場，踢足球嘅大草地"
+    },
+    "wildflowers": {
+     "say": "WYLD-flow-erz",
+     "def": "Pretty flowers that grow naturally outside all by themselves.",
+     "zh": "野花，唔使人種都自己生喺郊外嘅花"
+    }
+   },
+   "fun_fact": "This Western Cape Floral Region is the smallest of Earth's six flower kingdoms, yet it holds about 9,500 kinds of plants!",
+   "image": "assets/2027-01-01/4-families-save-a-giant-flower-kingdom.jpg"
+  },
+  {
+   "headline": "A Cat-Sized Ancient Crocodile Found!",
+   "emoji": "🐊",
+   "place": "Idaho, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.bbc.co.uk/newsround/articles/c6vg252471v0o",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/1408/cpsprodpb/9a0c/live/8a756480-f564-11f1-9834-4106e3e29939.jpg",
+   "image_query": "ancient crocodile fossil Idaho",
+   "body": [
+    "Scientists found a new kind of ancient crocodile in Idaho!",
+    "It lived about 100 million years ago, alongside dinosaurs.",
+    "It was about as big as a house cat, with long legs.",
+    "Unlike crocodiles today, it ran fast on dry land!",
+    "It measured nearly one meter long from nose to tail.",
+    "Scientists named this rare creature Florencechampsa bobsimoni."
    ],
    "glossary": {
     "Scientists": {
      "say": "SY-un-tists",
-     "def": "Curious helpers who test ideas to learn how nature works.",
-     "zh": "科學家，做實驗研究大自然奧秘嘅人"
+     "def": "Curious helpers who dig up fossils and learn about the past.",
+     "zh": "科學家，研究化石同古代生物嘅人"
     },
-    "Switzerland": {
-     "say": "SWIT-zer-lund",
-     "def": "A pretty country in Europe with tall snowy mountains.",
-     "zh": "瑞士，歐洲一個好多靚雪山嘅國家"
+    "ancient": {
+     "say": "AYN-shunt",
+     "def": "Super old, from millions of years before today.",
+     "zh": "遠古，好耐好耐以前（幾百萬年前）嘅意思"
     },
-    "fungus": {
-     "say": "FUN-gus",
-     "def": "A living thing like a tiny mushroom that grows on wood.",
-     "zh": "真菌，好似好細嘅菇咁生喺木頭上面"
+    "Idaho": {
+     "say": "EYE-duh-hoh",
+     "def": "A green mountain state in the western United States.",
+     "zh": "愛達荷州，美國西部一個好多山嘅州"
     },
-    "foxfire": {
-     "say": "FOKS-fy-er",
-     "def": "A cool green glow that comes from living forest wood.",
-     "zh": "狐火／冷光，森林木頭發出嘅奇妙綠光"
+    "dinosaurs": {
+     "say": "DY-nuh-sorz",
+     "def": "Giant reptiles that walked the Earth millions of years ago.",
+     "zh": "恐龍，幾百萬年前住喺地球嘅大動物"
     },
-    "chemicals": {
-     "say": "KEM-ih-kulz",
-     "def": "Tiny building bits that mix together to make things happen.",
-     "zh": "化學物質，撈埋一齊會有特別反應嘅微細物質"
+    "meter": {
+     "say": "MEE-ter",
+     "def": "A length about as long as one very big step.",
+     "zh": "米，大約一大步咁長嘅單位"
     },
-    "fireflies": {
-     "say": "FY-er-flyz",
-     "def": "Little bugs whose tummies light up at night.",
-     "zh": "螢火蟲，夜晚個肚仔會發光嘅小昆蟲"
+    "Florencechampsa bobsimoni": {
+     "say": "flor-ens-KAMP-suh bob-sy-MOH-nee",
+     "def": "The special science name for this tiny land crocodile.",
+     "zh": "Florencechampsa bobsimoni，呢種細隻古代陸地鱷魚嘅學名"
     }
    },
-   "fun_fact": "About 2,400 years ago, people in ancient Greece saw glowing forest wood and called it cold fire!",
-   "image": "assets/2026-12-31/4-wood-that-glows-like-a-firefly.jpg"
+   "fun_fact": "Before this fossil turned up in America, close cousins of this mini crocodile had only been found in China, Mongolia, and Spain!",
+   "image": "assets/2027-01-01/5-a-cat-sized-ancient-crocodile-found.jpg"
   },
   {
-   "headline": "A Giant Lava Fountain in Hawaii!",
-   "emoji": "🌋",
-   "place": "Hawaii",
-   "flag": "🇺🇸",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6x22xe9xzpjo?at_medium=RSS&at_campaign=rss",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/f0dc/live/55de7600-043f-11f2-867a-3f6d23f2a099.jpg",
-   "image_query": "Kilauea volcano lava fountain Hawaii",
+   "headline": "Hera Snaps Two Space Rocks!",
+   "emoji": "🪐",
+   "place": "Deep Space",
+   "flag": "🪐",
+   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+   "image_url": "https://media.esa.int/global/public/common/misc/2026/12/403315/image-thumb__403315__fit_large/shadow-cast.e1215d41.webp",
+   "image_query": "Didymos Dimorphos asteroid Hera spacecraft",
    "body": [
-    "Kilauea volcano in Hawaii just broke its biggest lava record!",
-    "This is its 59th eruption in over two years.",
-    "Hot orange lava shot up about 270 meters into the sky.",
-    "That is almost like three football pitches stacked on top!",
-    "The bright lava show lasted two whole hours."
+    "Europe's Hera spacecraft just shared a cool picture of two asteroids!",
+    "Their names are Didymos and its tiny moon, Dimorphos.",
+    "Sunlight shines from underneath them, like a flashlight under your chin!",
+    "The picture was taken from about 25 kilometers away.",
+    "Soon, Hera will send two shoebox-sized robot helpers even closer!"
    ],
    "glossary": {
-    "Kilauea": {
-     "say": "kee-low-AY-uh",
-     "def": "A famous active volcano on Hawaii's Big Island.",
-     "zh": "基拉韋厄火山，夏威夷大島上面好出名嘅活火山"
+    "Hera": {
+     "say": "HAIR-uh",
+     "def": "A European space robot flying near two rocky asteroids.",
+     "zh": "Hera（赫拉號），歐洲飛去研究小行星嘅太空船"
     },
-    "volcano": {
-     "say": "vol-KAY-noh",
-     "def": "A special mountain that sometimes shoots out hot melted rock.",
-     "zh": "火山，有時會噴出好熱熔岩嘅山"
+    "spacecraft": {
+     "say": "SPAYS-kraft",
+     "def": "A special machine that travels far away in outer space.",
+     "zh": "太空船，喺太空飛行探索嘅機器"
     },
-    "Hawaii": {
-     "say": "huh-WY-ee",
-     "def": "Sunny green islands in the middle of the big Pacific Ocean.",
-     "zh": "夏威夷，太平洋中間好靚嘅陽光群島"
+    "asteroids": {
+     "say": "AS-tuh-roydz",
+     "def": "Big rocky balls floating around the Sun in space.",
+     "zh": "小行星，喺太空圍住太陽飄嘅大石頭"
     },
-    "lava": {
-     "say": "LAH-vuh",
-     "def": "Glowing, super hot melted rock flowing out of a volcano.",
-     "zh": "熔岩，從火山噴出嚟、好熱好光嘅石頭漿"
+    "Didymos": {
+     "say": "DID-ih-mohs",
+     "def": "The bigger rocky asteroid, about seven football pitches wide.",
+     "zh": "迪迪莫斯，較大嗰粒小行星嘅名"
     },
-    "eruption": {
-     "say": "ih-RUP-shun",
-     "def": "When a volcano wakes up and pushes lava up into the air.",
-     "zh": "噴發，火山瞓醒噴出熔岩嘅過程"
+    "Dimorphos": {
+     "say": "dy-MOR-fohs",
+     "def": "The smaller rocky asteroid orbiting right around Didymos.",
+     "zh": "迪莫弗斯，圍住較大小行星轉嘅細小行星"
     },
-    "meters": {
-     "say": "MEE-terz",
-     "def": "A way to measure length; one meter is about one big step.",
-     "zh": "米，量度長度同高度嘅單位"
+    "kilometers": {
+     "say": "kih-LOM-ih-terz",
+     "def": "Long distances used for trips, like a short car ride.",
+     "zh": "公里，量度好遠距離嘅單位"
     }
    },
-   "fun_fact": "The lava fountain was nearly as wide as it was tall, and it poured out faster than ever before at Kilauea!",
-   "image": "assets/2026-12-31/5-a-giant-lava-fountain-in-hawaii.jpg"
-  },
-  {
-   "headline": "27 Rockets Shine Like New Year Fireworks!",
-   "emoji": "🚀",
-   "place": "Space & Florida",
-   "flag": "🚀",
-   "article_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
-   "image_query": "rocket launch night sky trails Florida",
-   "body": [
-    "One amazing NASA photo shows 27 rocket trails in one sky!",
-    "A photographer watched from a rooftop in Orlando, Florida.",
-    "He snapped every bright rocket launch across all of 2026.",
-    "Together, the fiery lines look like giant New Year fireworks!",
-    "Many rockets carried satellites so families can call tonight!"
-   ],
-   "glossary": {
-    "NASA": {
-     "say": "NA-suh",
-     "def": "The American space team that sends rockets and explores space.",
-     "zh": "美國太空總署，發射火箭同探索太空嘅機構"
-    },
-    "rocket": {
-     "say": "ROK-it",
-     "def": "A tall flying machine that blasts up into space.",
-     "zh": "火箭，可以飛上太空嘅高大飛行器"
-    },
-    "photographer": {
-     "say": "fuh-TOG-ruh-fer",
-     "def": "A person whose job or hobby is taking great pictures.",
-     "zh": "攝影師，專門用相機影靚相嘅人"
-    },
-    "Orlando": {
-     "say": "or-LAN-doh",
-     "def": "A sunny city in Florida where many families visit.",
-     "zh": "奧蘭多，美國佛羅里達州一個好出名嘅城市"
-    },
-    "Florida": {
-     "say": "FLOR-ih-duh",
-     "def": "A warm state in America right beside the ocean.",
-     "zh": "佛羅里達州，美國東南部近海嘅一個州"
-    },
-    "satellites": {
-     "say": "SAT-uh-lytz",
-     "def": "Space machines that help phones and TVs send messages around Earth.",
-     "zh": "人造衛星，幫電話同電視傳送訊息嘅太空機器"
-    }
-   },
-   "fun_fact": "The launch pads were over 80 kilometers away, and each glowing rocket line took about five minutes to draw across the sky!",
-   "image": "assets/2026-12-31/6-27-rockets-shine-like-new-year-fireworks.jpg"
+   "fun_fact": "Hera's shoebox-sized helpers are called CubeSats, and one named Juventas will even try to land on the asteroid!",
+   "image": "assets/2027-01-01/6-hera-snaps-two-space-rocks.jpg"
   }
  ]
 }
