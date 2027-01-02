@@ -1,289 +1,309 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "h1": "News for Me!",
- "sub": "Six true stories from Hong Kong, Asia, and the world",
- "credits": "RTHK, SCMP, BBC Newsround, Good News Network, ESA",
+ "sub": "Six true stories from China, the world, and space",
+ "credits": "RTHK, Good News Network, Smithsonian Magazine, NASA",
  "stories": [
   {
-   "headline": "Hong Kong's First New Year Baby!",
-   "emoji": "👶",
-   "place": "Hong Kong",
-   "flag": "🇭🇰",
-   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883678-20270101.htm",
-   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883678_1_L_20270101134904.jpg",
-   "image_query": "newborn baby feet Hong Kong",
+   "headline": "New Year Wishes From Space!",
+   "emoji": "🏮",
+   "place": "Tiangong Station",
+   "flag": "🇨🇳",
+   "article_url": "https://news.rthk.hk/rthk/en/component/k2/1883706-20270101.htm",
+   "image_url": "https://newsstatic.rthk.hk/images/mfile_1883706_1_L_20270101194424.jpg",
+   "image_query": "Tiangong space station astronauts",
    "body": [
-    "A baby boy is the first New Year baby in Hong Kong!",
-    "He arrives right at midnight at CUHK Medical Centre.",
-    "He weighs about 3 kilograms, like a big bag of rice.",
-    "He comes early because his due date was January 21!",
-    "Two big sisters, aged five and two, welcome him home."
+    "Three astronauts send New Year wishes from space!",
+    "They live on the Tiangong space station, nearly 400 kilometers above Earth.",
+    "Planes fly about 10 kilometers high, so they are 40 times higher!",
+    "Astronauts Tang Hongbo, Wu Yi, and Zhu Yangzhu share a happy video.",
+    "Zhu even sets a new record for staying in space the longest.",
+    "Now they keep doing cool science tests in the sky."
    ],
    "glossary": {
-    "Hong Kong": {
-     "say": "HONG KONG",
-     "def": "Our busy home city by the sea in southern China.",
-     "zh": "香港，我哋住嘅城市"
+    "astronauts": {
+     "say": "AS-truh-nawts",
+     "def": "Brave people trained to travel, live, and work in outer space.",
+     "zh": "太空人，受過訓練去太空生活同做研究嘅人"
     },
-    "midnight": {
-     "say": "MID-nyt",
-     "def": "Twelve o'clock at night, when a brand new day starts!",
-     "zh": "午夜十二點，新一日開始嘅時間"
-    },
-    "CUHK Medical Centre": {
-     "say": "see-yoo-aych-kay MED-ih-kul SEN-ter",
-     "def": "A big hospital in Hong Kong where doctors help families.",
-     "zh": "香港中文大學醫院"
-    },
-    "kilograms": {
-     "say": "KIL-oh-gramz",
-     "def": "Units we use to weigh things, like a bag of rice.",
-     "zh": "公斤，用嚟量度重量嘅單位"
-    },
-    "due date": {
-     "say": "DOO dayt",
-     "def": "The day doctors guess a new baby will be born.",
-     "zh": "預產期，醫生預計BB出世嘅日子"
-    }
-   },
-   "fun_fact": "The baby's dad plans to save Hong Kong's HK$30,000 Newborn Baby Bonus to help pay for his children's school!",
-   "image": "assets/2027-01-01/1-hong-kong-s-first-new-year-baby.jpg"
-  },
-  {
-   "headline": "Visitors Love Seoul's Yummy Bakeries!",
-   "emoji": "🥐",
-   "place": "South Korea",
-   "flag": "🇰🇷",
-   "article_url": "https://www.scmp.com/news/asia/east-asia/article/3379921/foreign-tourists-craving-seouls-bakeries-whips-us35-million-windfall",
-   "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/31/26c09c6a-f961-4520-a49a-455cbf0b0f5e_4f2dfbcd.jpg?itok=1KLawf8D&v=1798700764",
-   "image_query": "bakery pastries Seoul South Korea",
-   "body": [
-    "Visitors from around the world love bakeries in Seoul!",
-    "Seoul is the big capital city of South Korea.",
-    "Many tourists explore small shops in Seongsu for yummy treats.",
-    "In 2026, visitors spent about 35 million dollars at bakeries!",
-    "Their bakery spending jumped over 35 percent in one year."
-   ],
-   "glossary": {
-    "bakeries": {
-     "say": "BAY-kuh-reez",
-     "def": "Shops that bake and sell warm bread, cakes, and cookies.",
-     "zh": "麵包店／餅店，整同賣麵包蛋糕嘅舖頭"
-    },
-    "Seoul": {
-     "say": "SOHL",
-     "def": "The big, busy capital city of South Korea.",
-     "zh": "首爾，南韓最大嘅首都城市"
-    },
-    "South Korea": {
-     "say": "sowth kuh-REE-uh",
-     "def": "A country in East Asia famous for yummy food and pop music.",
-     "zh": "南韓，東亞一個出名美食同音樂嘅國家"
-    },
-    "tourists": {
-     "say": "TOOR-ists",
-     "def": "People who travel to visit new cities for fun.",
-     "zh": "遊客，去唔同城市旅遊玩嘅人"
-    },
-    "Seongsu": {
-     "say": "sung-SOO",
-     "def": "A fun neighborhood in Seoul full of trendy cafes and bakeries.",
-     "zh": "聖水洞，首爾一個好多靚咖啡店同麵包店嘅區"
-    }
-   },
-   "fun_fact": "From January to November 2026, visitors spent about 7.6 billion US dollars with cards across Seoul!",
-   "image": "assets/2027-01-01/2-visitors-love-seoul-s-yummy-bakeries.jpg"
-  },
-  {
-   "headline": "Sky Clouds Look Like Ocean Waves!",
-   "emoji": "🌊",
-   "place": "Northern Ireland",
-   "flag": "🇬🇧",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6lyywe327j9o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/8f55/live/0e1d70a0-0511-11f2-8c99-63d4bb1b0bbe.jpg",
-   "image_query": "Kelvin Helmholtz wave clouds sky",
-   "body": [
-    "Rare clouds shaped like giant sea waves appear in Northern Ireland!",
-    "People take photos of them by the County Antrim coast.",
-    "Scientists call them Kelvin-Helmholtz clouds.",
-    "Fast air moves over slow air and curls the clouds like waves.",
-    "These wave clouds tell pilots the sky may feel bumpy!"
-   ],
-   "glossary": {
-    "Northern Ireland": {
-     "say": "NOR-thern EYE-er-lund",
-     "def": "A green part of the United Kingdom beside the sea.",
-     "zh": "北愛爾蘭，英國其中一個靠海嘅地方"
-    },
-    "County Antrim": {
-     "say": "KOWN-tee AN-trim",
-     "def": "A pretty area on the north coast of Northern Ireland.",
-     "zh": "安特里姆郡，北愛爾蘭北部好靚嘅海邊地區"
-    },
-    "Scientists": {
-     "say": "SY-un-tists",
-     "def": "Curious helpers who study and test how nature works.",
-     "zh": "科學家，研究大自然奧秘嘅人"
-    },
-    "Kelvin-Helmholtz": {
-     "say": "KEL-vin HELM-hohlts",
-     "def": "A rare cloud name from two famous weather scientists.",
-     "zh": "開爾文-亥姆霍茲雲，用兩位科學家起名嘅海浪雲"
-    },
-    "pilots": {
-     "say": "PY-luts",
-     "def": "People who fly airplanes safely through the sky.",
-     "zh": "機師，負責揸飛機嘅人"
-    }
-   },
-   "fun_fact": "Similar wave-shaped clouds have also been spotted far away on the giant planets Jupiter and Saturn!",
-   "image": "assets/2027-01-01/3-sky-clouds-look-like-ocean-waves.jpg"
-  },
-  {
-   "headline": "Families Save a Giant Flower Kingdom!",
-   "emoji": "🌸",
-   "place": "South Africa",
-   "flag": "🇿🇦",
-   "article_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
-   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released-1024x614.jpg",
-   "image_query": "South Africa wildflowers nature reserve",
-   "body": [
-    "Landowners in South Africa help save a special flower kingdom!",
-    "They share their own land to make safe nature reserves.",
-    "Together, they protect space bigger than 12,000 football pitches!",
-    "Every year, millions of wildflowers cover the land in color.",
-    "About 7 out of 10 plants there grow nowhere else on Earth!"
-   ],
-   "glossary": {
-    "Landowners": {
-     "say": "LAND-oh-nerz",
-     "def": "People or families who own a piece of land.",
-     "zh": "地主／土地擁有者，擁有一塊地嘅人"
-    },
-    "South Africa": {
-     "say": "sowth AF-rih-kuh",
-     "def": "A sunny country at the very bottom tip of Africa.",
-     "zh": "南非，非洲最南面一個好多花同動物嘅國家"
-    },
-    "reserves": {
-     "say": "rih-ZERVZ",
-     "def": "Safe outdoor parks where wild plants and animals are protected.",
-     "zh": "自然保護區，保護野生花草同動物嘅安全公園"
-    },
-    "football pitches": {
-     "say": "FUT-bawl PICH-ez",
-     "def": "Big grassy fields where teams play football games.",
-     "zh": "足球場，踢足球嘅大草地"
-    },
-    "wildflowers": {
-     "say": "WYLD-flow-erz",
-     "def": "Pretty flowers that grow naturally outside all by themselves.",
-     "zh": "野花，唔使人種都自己生喺郊外嘅花"
-    }
-   },
-   "fun_fact": "This Western Cape Floral Region is the smallest of Earth's six flower kingdoms, yet it holds about 9,500 kinds of plants!",
-   "image": "assets/2027-01-01/4-families-save-a-giant-flower-kingdom.jpg"
-  },
-  {
-   "headline": "A Cat-Sized Ancient Crocodile Found!",
-   "emoji": "🐊",
-   "place": "Idaho, USA",
-   "flag": "🇺🇸",
-   "article_url": "https://www.bbc.co.uk/newsround/articles/c6vg252471v0o",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/1408/cpsprodpb/9a0c/live/8a756480-f564-11f1-9834-4106e3e29939.jpg",
-   "image_query": "ancient crocodile fossil Idaho",
-   "body": [
-    "Scientists found a new kind of ancient crocodile in Idaho!",
-    "It lived about 100 million years ago, alongside dinosaurs.",
-    "It was about as big as a house cat, with long legs.",
-    "Unlike crocodiles today, it ran fast on dry land!",
-    "It measured nearly one meter long from nose to tail.",
-    "Scientists named this rare creature Florencechampsa bobsimoni."
-   ],
-   "glossary": {
-    "Scientists": {
-     "say": "SY-un-tists",
-     "def": "Curious helpers who dig up fossils and learn about the past.",
-     "zh": "科學家，研究化石同古代生物嘅人"
-    },
-    "ancient": {
-     "say": "AYN-shunt",
-     "def": "Super old, from millions of years before today.",
-     "zh": "遠古，好耐好耐以前（幾百萬年前）嘅意思"
-    },
-    "Idaho": {
-     "say": "EYE-duh-hoh",
-     "def": "A green mountain state in the western United States.",
-     "zh": "愛達荷州，美國西部一個好多山嘅州"
-    },
-    "dinosaurs": {
-     "say": "DY-nuh-sorz",
-     "def": "Giant reptiles that walked the Earth millions of years ago.",
-     "zh": "恐龍，幾百萬年前住喺地球嘅大動物"
-    },
-    "meter": {
-     "say": "MEE-ter",
-     "def": "A length about as long as one very big step.",
-     "zh": "米，大約一大步咁長嘅單位"
-    },
-    "Florencechampsa bobsimoni": {
-     "say": "flor-ens-KAMP-suh bob-sy-MOH-nee",
-     "def": "The special science name for this tiny land crocodile.",
-     "zh": "Florencechampsa bobsimoni，呢種細隻古代陸地鱷魚嘅學名"
-    }
-   },
-   "fun_fact": "Before this fossil turned up in America, close cousins of this mini crocodile had only been found in China, Mongolia, and Spain!",
-   "image": "assets/2027-01-01/5-a-cat-sized-ancient-crocodile-found.jpg"
-  },
-  {
-   "headline": "Hera Snaps Two Space Rocks!",
-   "emoji": "🪐",
-   "place": "Deep Space",
-   "flag": "🪐",
-   "article_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
-   "image_url": "https://media.esa.int/global/public/common/misc/2026/12/403315/image-thumb__403315__fit_large/shadow-cast.e1215d41.webp",
-   "image_query": "Didymos Dimorphos asteroid Hera spacecraft",
-   "body": [
-    "Europe's Hera spacecraft just shared a cool picture of two asteroids!",
-    "Their names are Didymos and its tiny moon, Dimorphos.",
-    "Sunlight shines from underneath them, like a flashlight under your chin!",
-    "The picture was taken from about 25 kilometers away.",
-    "Soon, Hera will send two shoebox-sized robot helpers even closer!"
-   ],
-   "glossary": {
-    "Hera": {
-     "say": "HAIR-uh",
-     "def": "A European space robot flying near two rocky asteroids.",
-     "zh": "Hera（赫拉號），歐洲飛去研究小行星嘅太空船"
-    },
-    "spacecraft": {
-     "say": "SPAYS-kraft",
-     "def": "A special machine that travels far away in outer space.",
-     "zh": "太空船，喺太空飛行探索嘅機器"
-    },
-    "asteroids": {
-     "say": "AS-tuh-roydz",
-     "def": "Big rocky balls floating around the Sun in space.",
-     "zh": "小行星，喺太空圍住太陽飄嘅大石頭"
-    },
-    "Didymos": {
-     "say": "DID-ih-mohs",
-     "def": "The bigger rocky asteroid, about seven football pitches wide.",
-     "zh": "迪迪莫斯，較大嗰粒小行星嘅名"
-    },
-    "Dimorphos": {
-     "say": "dy-MOR-fohs",
-     "def": "The smaller rocky asteroid orbiting right around Didymos.",
-     "zh": "迪莫弗斯，圍住較大小行星轉嘅細小行星"
+    "Tiangong": {
+     "say": "tee-en-GONG",
+     "def": "China's big home and science lab flying high in outer space.",
+     "zh": "天宮太空站，中國喺太空嘅家同科學實驗室"
     },
     "kilometers": {
      "say": "kih-LOM-ih-terz",
      "def": "Long distances used for trips, like a short car ride.",
      "zh": "公里，量度好遠距離嘅單位"
+    },
+    "Tang Hongbo": {
+     "say": "TAHNG hong-BOH",
+     "def": "A Chinese astronaut celebrating his second New Year in space.",
+     "zh": "湯洪波，第二次喺太空過新年嘅中國太空人"
+    },
+    "Wu Yi": {
+     "say": "WOO YEE",
+     "def": "A Chinese space engineer flying on his very first space trip.",
+     "zh": "武毅，第一次執行太空任務嘅航天飛行工程師"
+    },
+    "Zhu Yangzhu": {
+     "say": "JOO yahng-JOO",
+     "def": "A Chinese astronaut who set a record for living longest in space.",
+     "zh": "朱楊柱，創下中國太空人在軌停留最久紀錄嘅太空人"
     }
    },
-   "fun_fact": "Hera's shoebox-sized helpers are called CubeSats, and one named Juventas will even try to land on the asteroid!",
-   "image": "assets/2027-01-01/6-hera-snaps-two-space-rocks.jpg"
+   "fun_fact": "Last November, a Pakistani astronaut named Muhammad Zeeshan Ali flew up with Tang and Wu for a short visit on the Shenzhou-24 spaceship!",
+   "image": "assets/2027-01-02/1-new-year-wishes-from-space.jpg"
+  },
+  {
+   "headline": "A Mini Boat Crosses the Ocean!",
+   "emoji": "⛵",
+   "place": "USA to England",
+   "flag": "🌊",
+   "article_url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg",
+   "image_query": "mini sailboat beach",
+   "body": [
+    "A tiny student boat sails across a huge ocean!",
+    "Students in North Carolina build the mini sailboat, called Mr. Boat-Jangles.",
+    "A fishing boat drops it out at sea, 40 miles from shore.",
+    "It floats for 197 days, more than six whole months!",
+    "A London family finds it on a beach in Cornwall, England.",
+    "Now the family can say hello to the students far away."
+   ],
+   "glossary": {
+    "sailboat": {
+     "say": "SAYL-boht",
+     "def": "A boat that uses big sails to catch the wind and move on water.",
+     "zh": "帆船，靠風吹動帆喺水面航行嘅船"
+    },
+    "North Carolina": {
+     "say": "north kair-uh-LY-nuh",
+     "def": "A sunny state by the ocean in the eastern United States.",
+     "zh": "北卡羅來納州，美國東部靠海嘅一個州"
+    },
+    "Boat-Jangles": {
+     "say": "BOHT JANG-gulz",
+     "def": "The fun nickname students gave their tiny ocean boat, Mr. Boat-Jangles.",
+     "zh": "學生幫呢隻迷你帆船起嘅有趣花名"
+    },
+    "London": {
+     "say": "LUN-dun",
+     "def": "The big capital city of England, far across the sea.",
+     "zh": "倫敦，英國最大嘅首都城市"
+    },
+    "Cornwall": {
+     "say": "KORN-wawl",
+     "def": "A pretty area with sandy beaches in southwest England.",
+     "zh": "康沃爾，英國西南部好多靚沙灘嘅地方"
+    },
+    "England": {
+     "say": "ING-glund",
+     "def": "A country in the United Kingdom across the ocean from America.",
+     "zh": "英格蘭，英國嘅一部分，喺大西洋對岸"
+    }
+   },
+   "fun_fact": "A group called Educational Passages helps kids send mini sailboats across oceans, just like a message in a bottle!",
+   "image": "assets/2027-01-02/2-a-mini-boat-crosses-the-ocean.jpg"
+  },
+  {
+   "headline": "Meet Max, the Fluffy Puppy!",
+   "emoji": "🐶",
+   "place": "Vatican City",
+   "flag": "🇻🇦",
+   "article_url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+   "image_url": "https://th-thumbnailer.cdn-si-edu.com/LBUhI8dZanFc9O-UDRrAeD2_Sl4=/fit-in/1600x0/filters:focal(540x676:541x677)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f9/8a/f98ada90-331e-446e-adc2-d4ed79b4b36c/989854916_2400814550674880_3060825523852526180_n.png",
+   "image_query": "white chow chow puppy",
+   "body": [
+    "A fluffy white puppy named Max lives at the Vatican!",
+    "He is a six-month-old chow chow with fur like a tiny lion.",
+    "A kind person gives Max to Pope Leo and his team.",
+    "Max belongs to the whole household, not just one person.",
+    "Secretaries and five sisters feed him, walk him, and play together.",
+    "Grown-up chow chows weigh about 20 to 32 kilograms."
+   ],
+   "glossary": {
+    "Max": {
+     "say": "MAKS",
+     "def": "The cute white puppy's name, inspired by an old Latin title.",
+     "zh": "麥斯，呢隻白色毛茸茸小狗嘅名"
+    },
+    "Vatican": {
+     "say": "VAT-ih-kun",
+     "def": "A tiny country inside Rome where the Pope lives and works.",
+     "zh": "梵蒂岡，喺羅馬入面、教宗住同做嘢嘅細國家"
+    },
+    "chow chow": {
+     "say": "CHOW chow",
+     "def": "A fluffy dog breed with thick fur that looks like a little lion.",
+     "zh": "鬆獅犬，一種源自中國古代、毛茸茸似細獅子嘅狗"
+    },
+    "Pope Leo": {
+     "say": "pohp LEE-oh",
+     "def": "The leader of the Catholic Church who lives at the Vatican.",
+     "zh": "教宗良十四世，住喺梵蒂岡嘅天主教領袖"
+    },
+    "household": {
+     "say": "HOWS-hohld",
+     "def": "A group of people who live together and share a home like family.",
+     "zh": "大家庭／同住嘅一班人，好似一家人咁一齊住"
+    },
+    "kilograms": {
+     "say": "KIL-oh-gramz",
+     "def": "Units we use to weigh things, like a bag of rice.",
+     "zh": "公斤，用嚟量度重量嘅單位"
+    }
+   },
+   "fun_fact": "Chow chows come from ancient China, and in 2025 the Pope also got a white horse named Proton!",
+   "image": "assets/2027-01-02/3-meet-max-the-fluffy-puppy.jpg"
+  },
+  {
+   "headline": "Trees Breathe In More Carbon!",
+   "emoji": "🌳",
+   "place": "Worldwide",
+   "flag": "🌍",
+   "article_url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+   "image_query": "tree rings forest wood",
+   "body": [
+    "Trees around the world now take in more carbon gas!",
+    "Scientists check old tree rings from 500 forests on Earth.",
+    "They look at 144 kinds of trees going back to 1901.",
+    "Today, leaves catch 25 percent more carbon dioxide than 100 years ago.",
+    "Trees use that gas, water, and sunlight to make food.",
+    "Saving green forests helps keep Earth healthy and clean."
+   ],
+   "glossary": {
+    "Scientists": {
+     "say": "SY-un-tists",
+     "def": "Curious helpers who study and test how nature works.",
+     "zh": "科學家，研究大自然點運作嘅人"
+    },
+    "tree rings": {
+     "say": "TREE ringz",
+     "def": "Circles inside a tree trunk that show each year it grew.",
+     "zh": "年輪，樹幹入面一圈圈顯示樹齡嘅圓圈"
+    },
+    "forests": {
+     "say": "FOR-ists",
+     "def": "Big areas full of lots of tall trees and wild animals.",
+     "zh": "森林，好多大樹同野生動物住嘅地方"
+    },
+    "carbon dioxide": {
+     "say": "KAR-bun dy-OK-syd",
+     "def": "A gas in the air that green plants breathe in to make food.",
+     "zh": "二氧化碳，空氣中綠色植物用嚟整食物嘅氣體"
+    },
+    "Earth": {
+     "say": "ERTH",
+     "def": "Our big blue and green home planet with air, land, and oceans.",
+     "zh": "地球，我哋住嘅行星"
+    }
+   },
+   "fun_fact": "Every year, forests soak up about one quarter of all the carbon gas that humans send into the sky!",
+   "image": "assets/2027-01-02/4-trees-breathe-in-more-carbon.jpg"
+  },
+  {
+   "headline": "Teen Fixes a 136-Year-Old Organ!",
+   "emoji": "🎹",
+   "place": "Tennessee, USA",
+   "flag": "🇺🇸",
+   "article_url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "image_url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
+   "image_query": "church organ keyboard music",
+   "body": [
+    "A 16-year-old boy helps fix a giant old organ!",
+    "The 136-year-old organ sits inside a church in Bell Buckle, Tennessee.",
+    "Since 2019, it made no music at Sunday church services.",
+    "Dominic Botea reads lots of books to learn how it works.",
+    "He teams up with Jeff Milnar, a friendly organ fixer.",
+    "They fix the broken strings and tune the keys."
+   ],
+   "glossary": {
+    "organ": {
+     "say": "OR-gun",
+     "def": "A huge musical instrument with keys, like a giant piano.",
+     "zh": "管風琴／風琴，好大部、有琴鍵嘅樂器"
+    },
+    "church": {
+     "say": "CHERCH",
+     "def": "A building where neighbors meet together to sing and pray.",
+     "zh": "教堂，大家一齊聚會、唱歌同祈禱嘅地方"
+    },
+    "Bell Buckle": {
+     "say": "bell BUK-ul",
+     "def": "A cozy little town in the American state of Tennessee.",
+     "zh": "貝爾巴克爾，美國田納西州一個細小鎮"
+    },
+    "Tennessee": {
+     "say": "ten-uh-SEE",
+     "def": "A green state in the United States famous for great music.",
+     "zh": "田納西州，美國一個出名音樂嘅州"
+    },
+    "Dominic Botea": {
+     "say": "DOM-ih-nik boh-TAY-uh",
+     "def": "The 16-year-old student who taught himself to play the organ.",
+     "zh": "多米尼克，自學彈琴同幫手整返好古董風琴嘅 16 歲學生"
+    },
+    "Jeff Milnar": {
+     "say": "jef MIL-nar",
+     "def": "A skilled craft helper who knows how to fix old organs.",
+     "zh": "傑夫，專門整舊風琴嘅師傅"
+    }
+   },
+   "fun_fact": "The music sounded so lovely that several people in the church cried happy tears when they heard it again!",
+   "image": "assets/2027-01-02/5-teen-fixes-a-136-year-old-organ.jpg"
+  },
+  {
+   "headline": "Look Up! January Sky Shows!",
+   "emoji": "🌠",
+   "place": "Night Sky",
+   "flag": "🌠",
+   "article_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=1024&h=682&fit=clip",
+   "image_query": "meteor shower shooting star night sky",
+   "body": [
+    "NASA shares four fun sky shows for January!",
+    "On January 3 before sunrise, Venus shines near the crescent Moon.",
+    "Over January 3 and 4, Quadrantid shooting stars streak by.",
+    "On January 22, see the closest supermoon of 2027.",
+    "From January 23 to 25, Comet Encke glows after sunset.",
+    "Ask a grown-up for a telescope to spot it!"
+   ],
+   "glossary": {
+    "NASA": {
+     "say": "NAH-suh",
+     "def": "The United States space team that studies rockets, planets, and stars.",
+     "zh": "美國太空總署，研究火箭、星星同太空嘅機構"
+    },
+    "Venus": {
+     "say": "VEE-nus",
+     "def": "Our bright neighbor planet that shines like a big morning star.",
+     "zh": "金星，喺太空好光亮、離地球最近嘅鄰居行星"
+    },
+    "crescent Moon": {
+     "say": "KRES-unt MOON",
+     "def": "A thin curved Moon shaped just like a banana or smile!",
+     "zh": "彎月／眉月，彎彎地似香蕉或者笑臉嘅月亮"
+    },
+    "Quadrantid": {
+     "say": "KWAH-drun-tid",
+     "def": "The first bright shower of shooting stars in every new year.",
+     "zh": "象限儀座流星雨，每年年初第一場流星雨"
+    },
+    "supermoon": {
+     "say": "SOO-per-moon",
+     "def": "A big bright full Moon that sits closer to Earth than usual.",
+     "zh": "超級月亮，比平時離地球近、睇落又大又光嘅滿月"
+    },
+    "Comet Encke": {
+     "say": "KOM-it EN-kee",
+     "def": "A fuzzy icy space rock that visits near the Sun every three years.",
+     "zh": "恩克彗星，大約每三年圍住太陽轉一圈嘅冰石彗星"
+    }
+   },
+   "fun_fact": "Shooting stars happen when tiny bits of dust from an asteroid called 2003 EH1 zoom into Earth's air and flash bright!",
+   "image": "assets/2027-01-02/6-look-up-january-sky-shows.jpg"
   }
  ]
 }

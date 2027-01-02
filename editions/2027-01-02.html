@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="theme-color" content="#7ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>World News for Kids · 2027-01-02</title>
+<style>
+  :root{
+    --sky1:#8fd6ff; --sky2:#c9ecff; --paper:#fffdf7;
+    --ink:#2b3a55; --ink-soft:#5a6b88;
+    --sun:#ffcf4d; --coral:#ff8a72; --leaf:#5fcf8b; --grape:#a78bfa;
+    --shadow:0 10px 0 rgba(43,58,85,.10), 0 16px 30px rgba(43,58,85,.14);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 34%,#f2f9ff 70%,var(--paper) 100%);
+    background-attachment:fixed;
+    -webkit-text-size-adjust:100%;
+    padding-bottom:64px;
+  }
+  .clouds{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:52px;opacity:.55;animation:drift 60s linear infinite}
+  .cloud:nth-child(1){top:4%;left:-14%;animation-duration:70s}
+  .cloud:nth-child(2){top:16%;left:-30%;font-size:38px;animation-duration:95s;animation-delay:-20s}
+  .cloud:nth-child(3){top:2%;left:-50%;font-size:66px;animation-duration:120s;animation-delay:-60s}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(160vw)}}
+
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:16px 14px 0}
+
+  header{text-align:center;padding:14px 6px 6px}
+  .kicker{
+    display:inline-block;background:#fff;border-radius:999px;padding:6px 16px;
+    font-size:15px;font-weight:800;letter-spacing:.06em;color:var(--ink-soft);
+    box-shadow:0 4px 0 rgba(43,58,85,.08)
+  }
+  h1{
+    margin:10px 0 2px;font-size:clamp(34px,10vw,54px);line-height:1.02;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg,#fff 20%,#ffe9a8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #2b3a55) drop-shadow(0 8px 12px rgba(43,58,85,.28));
+  }
+  .sub{font-size:17px;font-weight:700;color:#3d5170;margin:6px 0 4px}
+  .datepill{font-size:15px;font-weight:800;color:#fff;background:var(--coral);
+    display:inline-block;padding:5px 14px;border-radius:999px;margin-top:6px;
+    box-shadow:0 4px 0 rgba(0,0,0,.12)}
+
+  .story{
+    background:var(--paper);border-radius:30px;padding:0 0 18px;margin:26px 0;
+    box-shadow:var(--shadow);overflow:hidden;position:relative;
+    animation:pop .45s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+  .story:nth-of-type(2){animation-delay:.05s}
+  .story:nth-of-type(3){animation-delay:.1s}
+  .story:nth-of-type(4){animation-delay:.15s}
+
+  .photo{position:relative;width:100%;aspect-ratio:16/10;background:#e8f4ff;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{
+    position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;
+    padding:6px 14px 6px 10px;font-size:15px;font-weight:800;color:var(--ink);
+    box-shadow:0 4px 10px rgba(0,0,0,.18);display:flex;align-items:center;gap:6px
+  }
+  .num{
+    position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;
+    background:var(--sun);color:#5a4300;font-size:22px;font-weight:900;
+    display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.14)
+  }
+
+  .body{padding:16px 20px 0}
+  h2{
+    margin:2px 0 10px;font-size:clamp(25px,7vw,32px);line-height:1.12;letter-spacing:-.3px
+  }
+  p.txt{font-size:clamp(19px,5.2vw,22px);line-height:1.62;margin:0 0 14px;color:#31405c}
+  p.txt:last-of-type{margin-bottom:8px}
+
+  .word{
+    color:#0b6fa4;font-weight:800;cursor:pointer;
+    background:linear-gradient(180deg,transparent 62%,#bfe6ff 62%);
+    border-radius:5px;padding:0 1px;
+    border-bottom:2px dotted #59b6e6;
+  }
+  .word:active{background:#bfe6ff}
+
+  .fact{
+    margin:12px 20px 0;background:#fff6dd;border:3px dashed #ffd479;border-radius:20px;
+    padding:12px 14px;font-size:17px;line-height:1.5;color:#6b4c00;font-weight:700
+  }
+  .fact b{color:#a06b00}
+
+  .tools{display:flex;gap:10px;padding:14px 20px 0}
+  .btn{
+    flex:1;border:0;border-radius:18px;padding:13px 8px;font-size:17px;font-weight:800;
+    font-family:inherit;color:#22314a;background:#e6f4ff;cursor:pointer;
+    box-shadow:0 4px 0 rgba(43,58,85,.14);transition:transform .08s
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,58,85,.14)}
+  .btn.play{background:#d8f7e3;color:#146b3a}
+  .btn.play.on{background:var(--leaf);color:#fff}
+  .btn.link{background:#ffe7e1;color:#a63c22}
+
+  footer{text-align:center;padding:28px 10px 10px;color:#4a5f80;font-size:14px;font-weight:700;line-height:1.7}
+  footer a{color:#0b6fa4}
+
+  /* ---- word popup ---- */
+  .sheet-bg{
+    position:fixed;inset:0;background:rgba(24,36,58,.45);backdrop-filter:blur(3px);
+    opacity:0;pointer-events:none;transition:opacity .18s;z-index:40
+  }
+  .sheet-bg.show{opacity:1;pointer-events:auto}
+  .sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:41;
+    background:#fff;border-radius:28px 28px 0 0;padding:22px 22px 30px;
+    transform:translateY(102%);transition:transform .26s cubic-bezier(.2,1,.3,1);
+    max-width:720px;margin:0 auto;box-shadow:0 -8px 40px rgba(0,0,0,.28);
+    padding-bottom:calc(30px + env(safe-area-inset-bottom))
+  }
+  .sheet.show{transform:translateY(0)}
+  .sheet .grab{width:56px;height:6px;border-radius:99px;background:#dbe6f5;margin:-6px auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:32px;color:#0b6fa4;letter-spacing:-.5px}
+  .sheet .say{font-size:15px;font-weight:800;color:#8899b5;margin-bottom:12px}
+  .sheet p{margin:0 0 10px;font-size:20px;line-height:1.55;color:#2b3a55}
+  .sheet .zh{font-size:17px;color:#6b7a95;font-weight:700}
+  .sheet .close{
+    width:100%;margin-top:8px;border:0;border-radius:18px;padding:15px;
+    background:var(--sun);color:#5a4300;font-size:19px;font-weight:900;font-family:inherit;
+    box-shadow:0 5px 0 #e0ae1f
+  }
+  .sheet .close:active{transform:translateY(3px);box-shadow:0 2px 0 #e0ae1f}
+
+  .nav{display:flex;gap:10px;justify-content:center;margin:6px 0 0}
+  .nav a{
+    text-decoration:none;background:#fff;color:#2b3a55;font-weight:800;font-size:15px;
+    padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(43,58,85,.1)
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="clouds"><div class="cloud">☁️</div><div class="cloud">☁️</div><div class="cloud">☁️</div></div>
+
+<div class="wrap">
+  <header>
+    <span class="kicker">🌍 WORLD NEWS FOR KIDS</span>
+    <h1>News for Me!</h1>
+    <div class="sub">Six true stories from China, the world, and space</div>
+    <div class="datepill">Saturday, 2 January 2027</div>
+    <div class="nav"><a href="../index.html">🏠 Today</a><a href="../archive.html">📚 Past news</a></div>
+  </header>
+  <main id="stories">
+    <article class="story" id="s1" data-read="New Year Wishes From Space!. Three astronauts send New Year wishes from space! They live on the Tiangong space station, nearly 400 kilometers above Earth. Planes fly about 10 kilometers high, so they are 40 times higher! Astronauts Tang Hongbo, Wu Yi, and Zhu Yangzhu share a happy video. Zhu even sets a new record for staying in space the longest. Now they keep doing cool science tests in the sky." data-audio="assets/2027-01-02/audio/s1-fe8a71b7.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/1-new-year-wishes-from-space.jpg" alt="New Year Wishes From Space!" loading="eager" decoding="async">
+        <div class="num">1</div>
+        <div class="badge"><span>🇨🇳</span><span>Tiangong Station</span></div>
+      </div>
+      <div class="body">
+        <h2>🏮 New Year Wishes From Space!</h2>
+        <p class="txt">Three <span class="word" data-w="astronauts">astronauts</span> send New Year wishes from space!</p><p class="txt">They live on the <span class="word" data-w="Tiangong">Tiangong</span> space station, nearly 400 <span class="word" data-w="kilometers">kilometers</span> above Earth.</p><p class="txt">Planes fly about 10 kilometers high, so they are 40 times higher!</p><p class="txt">Astronauts <span class="word" data-w="Tang Hongbo">Tang Hongbo</span>, <span class="word" data-w="Wu Yi">Wu Yi</span>, and <span class="word" data-w="Zhu Yangzhu">Zhu Yangzhu</span> share a happy video.</p><p class="txt">Zhu even sets a new record for staying in space the longest.</p><p class="txt">Now they keep doing cool science tests in the sky.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Last November, a Pakistani astronaut named Muhammad Zeeshan Ali flew up with Tang and Wu for a short visit on the Shenzhou-24 spaceship!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s1">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://news.rthk.hk/rthk/en/component/k2/1883706-20270101.htm" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s2" data-read="A Mini Boat Crosses the Ocean!. A tiny student boat sails across a huge ocean! Students in North Carolina build the mini sailboat, called Mr. Boat-Jangles. A fishing boat drops it out at sea, 40 miles from shore. It floats for 197 days, more than six whole months! A London family finds it on a beach in Cornwall, England. Now the family can say hello to the students far away." data-audio="assets/2027-01-02/audio/s2-d9773ac1.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/2-a-mini-boat-crosses-the-ocean.jpg" alt="A Mini Boat Crosses the Ocean!" loading="lazy" decoding="async">
+        <div class="num">2</div>
+        <div class="badge"><span>🌊</span><span>USA to England</span></div>
+      </div>
+      <div class="body">
+        <h2>⛵ A Mini Boat Crosses the Ocean!</h2>
+        <p class="txt">A tiny student boat sails across a huge ocean!</p><p class="txt">Students in <span class="word" data-w="North Carolina">North Carolina</span> build the mini <span class="word" data-w="sailboat">sailboat</span>, called Mr. <span class="word" data-w="Boat-Jangles">Boat-Jangles</span>.</p><p class="txt">A fishing boat drops it out at sea, 40 miles from shore.</p><p class="txt">It floats for 197 days, more than six whole months!</p><p class="txt">A <span class="word" data-w="London">London</span> family finds it on a beach in <span class="word" data-w="Cornwall">Cornwall</span>, <span class="word" data-w="England">England</span>.</p><p class="txt">Now the family can say hello to the students far away.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> A group called Educational Passages helps kids send mini sailboats across oceans, just like a message in a bottle!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s2">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s3" data-read="Meet Max, the Fluffy Puppy!. A fluffy white puppy named Max lives at the Vatican! He is a six-month-old chow chow with fur like a tiny lion. A kind person gives Max to Pope Leo and his team. Max belongs to the whole household, not just one person. Secretaries and five sisters feed him, walk him, and play together. Grown-up chow chows weigh about 20 to 32 kilograms." data-audio="assets/2027-01-02/audio/s3-a336aeef.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/3-meet-max-the-fluffy-puppy.jpg" alt="Meet Max, the Fluffy Puppy!" loading="lazy" decoding="async">
+        <div class="num">3</div>
+        <div class="badge"><span>🇻🇦</span><span>Vatican City</span></div>
+      </div>
+      <div class="body">
+        <h2>🐶 Meet Max, the Fluffy Puppy!</h2>
+        <p class="txt">A fluffy white puppy named <span class="word" data-w="Max">Max</span> lives at the <span class="word" data-w="Vatican">Vatican</span>!</p><p class="txt">He is a six-month-old <span class="word" data-w="chow chow">chow chow</span> with fur like a tiny lion.</p><p class="txt">A kind person gives Max to <span class="word" data-w="Pope Leo">Pope Leo</span> and his team.</p><p class="txt">Max belongs to the whole <span class="word" data-w="household">household</span>, not just one person.</p><p class="txt">Secretaries and five sisters feed him, walk him, and play together.</p><p class="txt">Grown-up chow chows weigh about 20 to 32 <span class="word" data-w="kilograms">kilograms</span>.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Chow chows come from ancient China, and in 2025 the Pope also got a white horse named Proton!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s3">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s4" data-read="Trees Breathe In More Carbon!. Trees around the world now take in more carbon gas! Scientists check old tree rings from 500 forests on Earth. They look at 144 kinds of trees going back to 1901. Today, leaves catch 25 percent more carbon dioxide than 100 years ago. Trees use that gas, water, and sunlight to make food. Saving green forests helps keep Earth healthy and clean." data-audio="assets/2027-01-02/audio/s4-bac04b81.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/4-trees-breathe-in-more-carbon.jpg" alt="Trees Breathe In More Carbon!" loading="lazy" decoding="async">
+        <div class="num">4</div>
+        <div class="badge"><span>🌍</span><span>Worldwide</span></div>
+      </div>
+      <div class="body">
+        <h2>🌳 Trees Breathe In More Carbon!</h2>
+        <p class="txt">Trees around the world now take in more carbon gas!</p><p class="txt"><span class="word" data-w="Scientists">Scientists</span> check old <span class="word" data-w="tree rings">tree rings</span> from 500 <span class="word" data-w="forests">forests</span> on <span class="word" data-w="Earth">Earth</span>.</p><p class="txt">They look at 144 kinds of trees going back to 1901.</p><p class="txt">Today, leaves catch 25 percent more <span class="word" data-w="carbon dioxide">carbon dioxide</span> than 100 years ago.</p><p class="txt">Trees use that gas, water, and sunlight to make food.</p><p class="txt">Saving green forests helps keep Earth healthy and clean.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Every year, forests soak up about one quarter of all the carbon gas that humans send into the sky!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s4">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s5" data-read="Teen Fixes a 136-Year-Old Organ!. A 16-year-old boy helps fix a giant old organ! The 136-year-old organ sits inside a church in Bell Buckle, Tennessee. Since 2019, it made no music at Sunday church services. Dominic Botea reads lots of books to learn how it works. He teams up with Jeff Milnar, a friendly organ fixer. They fix the broken strings and tune the keys." data-audio="assets/2027-01-02/audio/s5-08d041fd.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/5-teen-fixes-a-136-year-old-organ.jpg" alt="Teen Fixes a 136-Year-Old Organ!" loading="lazy" decoding="async">
+        <div class="num">5</div>
+        <div class="badge"><span>🇺🇸</span><span>Tennessee, USA</span></div>
+      </div>
+      <div class="body">
+        <h2>🎹 Teen Fixes a 136-Year-Old Organ!</h2>
+        <p class="txt">A 16-year-old boy helps fix a giant old <span class="word" data-w="organ">organ</span>!</p><p class="txt">The 136-year-old organ sits inside a <span class="word" data-w="church">church</span> in <span class="word" data-w="Bell Buckle">Bell Buckle</span>, <span class="word" data-w="Tennessee">Tennessee</span>.</p><p class="txt">Since 2019, it made no music at Sunday church services.</p><p class="txt"><span class="word" data-w="Dominic Botea">Dominic Botea</span> reads lots of books to learn how it works.</p><p class="txt">He teams up with <span class="word" data-w="Jeff Milnar">Jeff Milnar</span>, a friendly organ fixer.</p><p class="txt">They fix the broken strings and tune the keys.</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> The music sounded so lovely that several people in the church cried happy tears when they heard it again!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s5">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article>
+    <article class="story" id="s6" data-read="Look Up! January Sky Shows!. NASA shares four fun sky shows for January! On January 3 before sunrise, Venus shines near the crescent Moon. Over January 3 and 4, Quadrantid shooting stars streak by. On January 22, see the closest supermoon of 2027. From January 23 to 25, Comet Encke glows after sunset. Ask a grown-up for a telescope to spot it!" data-audio="assets/2027-01-02/audio/s6-012c1214.mp3">
+      <div class="photo">
+        <img src="../assets/2027-01-02/6-look-up-january-sky-shows.jpg" alt="Look Up! January Sky Shows!" loading="lazy" decoding="async">
+        <div class="num">6</div>
+        <div class="badge"><span>🌠</span><span>Night Sky</span></div>
+      </div>
+      <div class="body">
+        <h2>🌠 Look Up! January Sky Shows!</h2>
+        <p class="txt"><span class="word" data-w="NASA">NASA</span> shares four fun sky shows for January!</p><p class="txt">On January 3 before sunrise, <span class="word" data-w="Venus">Venus</span> shines near the <span class="word" data-w="crescent Moon">crescent Moon</span>.</p><p class="txt">Over January 3 and 4, <span class="word" data-w="Quadrantid">Quadrantid</span> shooting stars streak by.</p><p class="txt">On January 22, see the closest <span class="word" data-w="supermoon">supermoon</span> of 2027.</p><p class="txt">From January 23 to 25, <span class="word" data-w="Comet Encke">Comet Encke</span> glows after sunset.</p><p class="txt">Ask a grown-up for a telescope to spot it!</p>
+      </div>
+      <div class="fact"><b>🌟 Did you know?</b> Shooting stars happen when tiny bits of dust from an asteroid called 2003 EH1 zoom into Earth&#x27;s air and flash bright!</div>
+      <div class="tools">
+        <button class="btn play" data-for="s6">🔊 Read to me</button>
+        <a class="btn link" style="text-align:center;text-decoration:none;display:grid;place-items:center" href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/" target="_blank" rel="noopener">🔎 Real story</a>
+      </div>
+    </article></main>
+  <footer>
+    Pictures from RTHK, Good News Network, Smithsonian Magazine, NASA<br>
+    Made for a six-year-old reader · Saturday, 2 January 2027
+  </footer>
+</div>
+
+<div class="sheet-bg" id="bg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+    <h3 id="wWord" style="margin:0">word</h3>
+    <button type="button" id="wHear" style="border:0;border-radius:999px;padding:8px 14px;background:#d8f7e3;color:#146b3a;font-size:15px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 3px 0 rgba(20,107,58,.18)">🔊 Hear it</button>
+  </div>
+  <div class="say" id="wSay" style="margin-top:4px"></div>
+  <p id="wDef"></p>
+  <p class="zh" id="wZh"></p>
+  <button class="close" id="wClose">Got it! 👍</button>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<script>
+const GLOSSARY = {"astronauts": {"say": "AS-truh-nawts", "def": "Brave people trained to travel, live, and work in outer space.", "zh": "太空人，受過訓練去太空生活同做研究嘅人", "audio": "assets/2027-01-02/audio/w-astronauts-7a1daf2e.mp3"}, "tiangong": {"say": "tee-en-GONG", "def": "China's big home and science lab flying high in outer space.", "zh": "天宮太空站，中國喺太空嘅家同科學實驗室", "audio": "assets/2027-01-02/audio/w-tiangong-b0127490.mp3"}, "kilometers": {"say": "kih-LOM-ih-terz", "def": "Long distances used for trips, like a short car ride.", "zh": "公里，量度好遠距離嘅單位", "audio": "assets/2027-01-02/audio/w-kilometers-a93248fe.mp3"}, "tang hongbo": {"say": "TAHNG hong-BOH", "def": "A Chinese astronaut celebrating his second New Year in space.", "zh": "湯洪波，第二次喺太空過新年嘅中國太空人", "audio": "assets/2027-01-02/audio/w-tang-hongbo-e5c016d4.mp3"}, "wu yi": {"say": "WOO YEE", "def": "A Chinese space engineer flying on his very first space trip.", "zh": "武毅，第一次執行太空任務嘅航天飛行工程師", "audio": "assets/2027-01-02/audio/w-wu-yi-37829bd5.mp3"}, "zhu yangzhu": {"say": "JOO yahng-JOO", "def": "A Chinese astronaut who set a record for living longest in space.", "zh": "朱楊柱，創下中國太空人在軌停留最久紀錄嘅太空人", "audio": "assets/2027-01-02/audio/w-zhu-yangzhu-7c005027.mp3"}, "sailboat": {"say": "SAYL-boht", "def": "A boat that uses big sails to catch the wind and move on water.", "zh": "帆船，靠風吹動帆喺水面航行嘅船", "audio": "assets/2027-01-02/audio/w-sailboat-4bcb61d4.mp3"}, "north carolina": {"say": "north kair-uh-LY-nuh", "def": "A sunny state by the ocean in the eastern United States.", "zh": "北卡羅來納州，美國東部靠海嘅一個州", "audio": "assets/2027-01-02/audio/w-north-carolina-ff815c9d.mp3"}, "boat-jangles": {"say": "BOHT JANG-gulz", "def": "The fun nickname students gave their tiny ocean boat, Mr. Boat-Jangles.", "zh": "學生幫呢隻迷你帆船起嘅有趣花名", "audio": "assets/2027-01-02/audio/w-boat-jangles-893b71d4.mp3"}, "london": {"say": "LUN-dun", "def": "The big capital city of England, far across the sea.", "zh": "倫敦，英國最大嘅首都城市", "audio": "assets/2027-01-02/audio/w-london-3423bebb.mp3"}, "cornwall": {"say": "KORN-wawl", "def": "A pretty area with sandy beaches in southwest England.", "zh": "康沃爾，英國西南部好多靚沙灘嘅地方", "audio": "assets/2027-01-02/audio/w-cornwall-5e078154.mp3"}, "england": {"say": "ING-glund", "def": "A country in the United Kingdom across the ocean from America.", "zh": "英格蘭，英國嘅一部分，喺大西洋對岸", "audio": "assets/2027-01-02/audio/w-england-14f4988f.mp3"}, "max": {"say": "MAKS", "def": "The cute white puppy's name, inspired by an old Latin title.", "zh": "麥斯，呢隻白色毛茸茸小狗嘅名", "audio": "assets/2027-01-02/audio/w-max-ea66a5ea.mp3"}, "vatican": {"say": "VAT-ih-kun", "def": "A tiny country inside Rome where the Pope lives and works.", "zh": "梵蒂岡，喺羅馬入面、教宗住同做嘢嘅細國家", "audio": "assets/2027-01-02/audio/w-vatican-f1a64045.mp3"}, "chow chow": {"say": "CHOW chow", "def": "A fluffy dog breed with thick fur that looks like a little lion.", "zh": "鬆獅犬，一種源自中國古代、毛茸茸似細獅子嘅狗", "audio": "assets/2027-01-02/audio/w-chow-chow-5aee385f.mp3"}, "pope leo": {"say": "pohp LEE-oh", "def": "The leader of the Catholic Church who lives at the Vatican.", "zh": "教宗良十四世，住喺梵蒂岡嘅天主教領袖", "audio": "assets/2027-01-02/audio/w-pope-leo-3374dddb.mp3"}, "household": {"say": "HOWS-hohld", "def": "A group of people who live together and share a home like family.", "zh": "大家庭／同住嘅一班人，好似一家人咁一齊住", "audio": "assets/2027-01-02/audio/w-household-f5a258d9.mp3"}, "kilograms": {"say": "KIL-oh-gramz", "def": "Units we use to weigh things, like a bag of rice.", "zh": "公斤，用嚟量度重量嘅單位", "audio": "assets/2027-01-02/audio/w-kilograms-1d4adb87.mp3"}, "scientists": {"say": "SY-un-tists", "def": "Curious helpers who study and test how nature works.", "zh": "科學家，研究大自然點運作嘅人", "audio": "assets/2027-01-02/audio/w-scientists-0c755bbd.mp3"}, "tree rings": {"say": "TREE ringz", "def": "Circles inside a tree trunk that show each year it grew.", "zh": "年輪，樹幹入面一圈圈顯示樹齡嘅圓圈", "audio": "assets/2027-01-02/audio/w-tree-rings-7d4d2cb6.mp3"}, "forests": {"say": "FOR-ists", "def": "Big areas full of lots of tall trees and wild animals.", "zh": "森林，好多大樹同野生動物住嘅地方", "audio": "assets/2027-01-02/audio/w-forests-aad40553.mp3"}, "carbon dioxide": {"say": "KAR-bun dy-OK-syd", "def": "A gas in the air that green plants breathe in to make food.", "zh": "二氧化碳，空氣中綠色植物用嚟整食物嘅氣體", "audio": "assets/2027-01-02/audio/w-carbon-dioxide-f4791572.mp3"}, "earth": {"say": "ERTH", "def": "Our big blue and green home planet with air, land, and oceans.", "zh": "地球，我哋住嘅行星", "audio": "assets/2027-01-02/audio/w-earth-fd5614c0.mp3"}, "organ": {"say": "OR-gun", "def": "A huge musical instrument with keys, like a giant piano.", "zh": "管風琴／風琴，好大部、有琴鍵嘅樂器", "audio": "assets/2027-01-02/audio/w-organ-edfa3f6d.mp3"}, "church": {"say": "CHERCH", "def": "A building where neighbors meet together to sing and pray.", "zh": "教堂，大家一齊聚會、唱歌同祈禱嘅地方", "audio": "assets/2027-01-02/audio/w-church-f53c5e50.mp3"}, "bell buckle": {"say": "bell BUK-ul", "def": "A cozy little town in the American state of Tennessee.", "zh": "貝爾巴克爾，美國田納西州一個細小鎮", "audio": "assets/2027-01-02/audio/w-bell-buckle-42b651ff.mp3"}, "tennessee": {"say": "ten-uh-SEE", "def": "A green state in the United States famous for great music.", "zh": "田納西州，美國一個出名音樂嘅州", "audio": "assets/2027-01-02/audio/w-tennessee-c5d8ab60.mp3"}, "dominic botea": {"say": "DOM-ih-nik boh-TAY-uh", "def": "The 16-year-old student who taught himself to play the organ.", "zh": "多米尼克，自學彈琴同幫手整返好古董風琴嘅 16 歲學生", "audio": "assets/2027-01-02/audio/w-dominic-botea-88ab4783.mp3"}, "jeff milnar": {"say": "jef MIL-nar", "def": "A skilled craft helper who knows how to fix old organs.", "zh": "傑夫，專門整舊風琴嘅師傅", "audio": "assets/2027-01-02/audio/w-jeff-milnar-6ee8542b.mp3"}, "nasa": {"say": "NAH-suh", "def": "The United States space team that studies rockets, planets, and stars.", "zh": "美國太空總署，研究火箭、星星同太空嘅機構", "audio": "assets/2027-01-02/audio/w-nasa-b48f6728.mp3"}, "venus": {"say": "VEE-nus", "def": "Our bright neighbor planet that shines like a big morning star.", "zh": "金星，喺太空好光亮、離地球最近嘅鄰居行星", "audio": "assets/2027-01-02/audio/w-venus-bab8bb6a.mp3"}, "crescent moon": {"say": "KRES-unt MOON", "def": "A thin curved Moon shaped just like a banana or smile!", "zh": "彎月／眉月，彎彎地似香蕉或者笑臉嘅月亮", "audio": "assets/2027-01-02/audio/w-crescent-moon-816b562f.mp3"}, "quadrantid": {"say": "KWAH-drun-tid", "def": "The first bright shower of shooting stars in every new year.", "zh": "象限儀座流星雨，每年年初第一場流星雨", "audio": "assets/2027-01-02/audio/w-quadrantid-d7348102.mp3"}, "supermoon": {"say": "SOO-per-moon", "def": "A big bright full Moon that sits closer to Earth than usual.", "zh": "超級月亮，比平時離地球近、睇落又大又光嘅滿月", "audio": "assets/2027-01-02/audio/w-supermoon-f31e48d0.mp3"}, "comet encke": {"say": "KOM-it EN-kee", "def": "A fuzzy icy space rock that visits near the Sun every three years.", "zh": "恩克彗星，大約每三年圍住太陽轉一圈嘅冰石彗星", "audio": "assets/2027-01-02/audio/w-comet-encke-a0df4dc1.mp3"}};
+const ASSET_PREFIX = "../";
+
+const bg = document.getElementById('bg');
+const sheet = document.getElementById('sheet');
+const player = document.getElementById('player');
+let currentWordKey = null;
+
+function openWord(word){
+  const key = String(word).toLowerCase();
+  const g = GLOSSARY[word] || GLOSSARY[key];
+  if(!g) return;
+  currentWordKey = key;
+  document.getElementById('wWord').textContent = word;
+  document.getElementById('wSay').textContent = g.say ? 'say it: ' + g.say : '';
+  document.getElementById('wDef').textContent = g.def || '';
+  document.getElementById('wZh').textContent = g.zh || '';
+  bg.classList.add('show');
+  sheet.classList.add('show');
+  speakWord(word, g);
+}
+function closeWord(){
+  bg.classList.remove('show');
+  sheet.classList.remove('show');
+  stopSpeak();
+}
+document.getElementById('wClose').addEventListener('click', closeWord);
+bg.addEventListener('click', closeWord);
+document.getElementById('wHear').addEventListener('click', function(){
+  if(!currentWordKey) return;
+  const g = GLOSSARY[currentWordKey];
+  if(g) speakWord(document.getElementById('wWord').textContent, g);
+});
+
+document.querySelectorAll('.word').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.stopPropagation();
+    openWord(el.dataset.w);
+  });
+});
+
+/* ---------- read aloud (natural neural MP3 + speechSynthesis fallback) ---------- */
+let utter = null;
+let playSeq = 0;
+function pickVoice(){
+  const vs = (typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices()) || [];
+  const prefer = ['Ava','Samantha','Google US English','Karen','Moira','Daniel','Microsoft Aria'];
+  for(const p of prefer){
+    const v = vs.find(x=>x.name.indexOf(p) > -1);
+    if(v) return v;
+  }
+  return vs.find(x=>/^en/i.test(x.lang)) || null;
+}
+function resetButtons(){
+  document.querySelectorAll('.btn.play').forEach(b=>{
+    b.classList.remove('on'); b.textContent = '🔊 Read to me';
+  });
+}
+function stopSpeak(){
+  playSeq++;
+  try{ player.pause(); player.currentTime = 0; }catch(e){}
+  try{ if(typeof speechSynthesis !== 'undefined') speechSynthesis.cancel(); }catch(e){}
+  resetButtons();
+}
+function speakFallback(text, onDone){
+  try{
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = 0.88;
+    utter.pitch = 1.04;
+    const v = pickVoice();
+    if(v) utter.voice = v;
+    utter.onend = function(){ resetButtons(); if(onDone) onDone(); };
+    utter.onerror = function(){ resetButtons(); };
+    speechSynthesis.speak(utter);
+  }catch(e){ resetButtons(); }
+}
+function playMp3(relPath, fallbackText, activeBtn){
+  stopSpeak();
+  const seq = playSeq;
+  if(activeBtn){
+    activeBtn.classList.add('on');
+    activeBtn.textContent = '⏳ Loading...';
+  }
+  if(!relPath){
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+    return;
+  }
+  const src = ASSET_PREFIX + relPath;
+  player.onplaying = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+  };
+  player.onended = function(){
+    if(seq !== playSeq) return;
+    resetButtons();
+  };
+  player.onerror = function(){
+    if(seq !== playSeq) return;
+    if(activeBtn) activeBtn.textContent = '⏹ Stop';
+    speakFallback(fallbackText);
+  };
+  player.src = src;
+  player.load();
+  const p = player.play();
+  if(p && typeof p.catch === 'function'){
+    p.catch(function(){
+      if(seq !== playSeq) return;
+      if(activeBtn) activeBtn.textContent = '⏹ Stop';
+      speakFallback(fallbackText);
+    });
+  }
+}
+function speakWord(word, g){
+  if(g && g.audio){
+    playMp3(g.audio, word, null);
+  }else{
+    stopSpeak();
+    speakFallback(word);
+  }
+}
+document.querySelectorAll('.btn.play').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    const id = btn.dataset.for;
+    const card = document.getElementById(id);
+    if(!card) return;
+    if(btn.classList.contains('on')){ stopSpeak(); return; }
+    const t = card.dataset.read || card.innerText;
+    const mp3 = card.dataset.audio || '';
+    playMp3(mp3, t, btn);
+  });
+});
+if(typeof speechSynthesis !== 'undefined'){
+  speechSynthesis.onvoiceschanged = function(){};
+}
+</script>
+</body>
+</html>
